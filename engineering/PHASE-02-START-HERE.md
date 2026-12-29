@@ -14,3 +14,6 @@ Start with [ASTRA-IMPLEMENTATION-PROMPT.md](ASTRA-IMPLEMENTATION-PROMPT.md). Cop
 - [Archive and original research](../archive/expanded-2026-12-29/README.md)
 
 Package ready for authorized engineering use; not a release certification. Remaining original archive gaps, individual source audits, full licensing, independent worker access and actual runtime/hardware validation remain open. Do not mistake a proposed opportunity for an implemented feature. Review via PR #1; no merge performed.
+
+## Supplemental research
+- [Windows and inference primitives — R-201–208](RESEARCH-WINDOWS-INFERENCE-20261229.md)
