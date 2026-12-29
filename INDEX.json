@@ -1,12 +1,20 @@
 {
-  "version": 4,
+  "version": 5,
   "status": "incomplete",
-  "entrypoint": "START_HERE.md",
+  "entrypoint": "START-HERE.md",
   "records": [
+    {
+      "id": "engineering",
+      "default": true,
+      "path": "INDEX.md",
+      "lookup": "tools/lookup.py",
+      "topics": "routing/topics.json",
+      "priorities": "routing/current-priorities.md",
+      "tests": "tools/check.py"
+    },
     {
       "id": "expanded",
       "path": "archive/expanded-2026-12-29/README.md",
-      "default": true,
       "pages": 285,
       "figures": 47,
       "topics": 16,

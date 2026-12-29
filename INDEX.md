@@ -1,0 +1,20 @@
+# Engineering index
+
+[Priorities](routing/current-priorities.md) · [Run ledger](evidence/RUNS.md) · [Recipes](engineering/RECIPES.md) · [Research](archive/expanded-2026-12-29/README.md)
+
+| ID | Owner | Question | Evidence scope |
+|---|---|---|---|
+| [WHISPER](knowledge/WHISPER.md) | Luna | Whisper model loader or reset failure | UNVERIFIED |
+| [AUDIO](knowledge/AUDIO.md) | Luna | Named endpoint lost or silently changed | VERIFIED IN GODVIEW |
+| [ASR](knowledge/ASR.md) | Luna | Parakeet failures and rejected controls | EXPERIMENTALLY TESTED |
+| [PLAYBACK](knowledge/PLAYBACK.md) | Luna | Silent playback and natural interruption | PROPOSED |
+| [INSTALL](knowledge/INSTALL.md) | Luna | Model downloads and runtime integrity | PROPOSED |
+| [UPDATE](knowledge/UPDATE.md) | Luna | Verified staging and rollback blocker | PROPOSED |
+| [PREFS](knowledge/PREFS.md) | Luna | WPF settings close and persistence regression | VERIFIED IN GODVIEW |
+| [STARTUP](knowledge/STARTUP.md) | Luna | Windows startup, idle and restart | EXPERIMENTALLY TESTED |
+| [SCROLL](knowledge/SCROLL.md) | Astra | Slow native scrolling and stale continuation | EXPERIMENTALLY TESTED |
+| [BROWSER](knowledge/BROWSER.md) | Astra | Wrong tab, cancelled search or false success | EXPERIMENTALLY TESTED |
+| [VISION](knowledge/VISION.md) | Astra | Duration disagreement and mixed-DPI targeting | EXPERIMENTALLY TESTED |
+| [TURN](knowledge/TURN.md) | Astra | Cancellation, conflicting speech and duplicate actions | PROPOSED |
+| [INFER](knowledge/INFER.md) | Astra | Local llama.cpp model startup and allocation pressure | EXPERIMENTALLY TESTED |
+| [PERF](knowledge/PERF.md) | Astra | Profile latency without losing accuracy | PROPOSED |

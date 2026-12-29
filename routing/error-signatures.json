@@ -1,0 +1,84 @@
+{
+  "Failed to reset the whisper model loader": [
+    "WHISPER"
+  ],
+  "This Whisper model is missing or incomplete": [
+    "WHISPER"
+  ],
+  "This Whisper model failed SHA-256 verification": [
+    "WHISPER"
+  ],
+  "English-only model requires English": [
+    "WHISPER"
+  ],
+  "Unsupported Whisper model": [
+    "WHISPER"
+  ],
+  "Selected microphone unavailable": [
+    "AUDIO"
+  ],
+  "Selected speakers unavailable": [
+    "AUDIO"
+  ],
+  "The Parakeet speech model pack is incomplete": [
+    "ASR"
+  ],
+  "The verified Silero speech gate is missing or damaged": [
+    "ASR"
+  ],
+  "saved voice unavailable": [
+    "PLAYBACK"
+  ],
+  "The local llama.cpp engine is not installed": [
+    "INSTALL",
+    "INFER"
+  ],
+  "Whisper model is not in the verified model catalog": [
+    "INSTALL"
+  ],
+  "unsafe staging path": [
+    "UPDATE"
+  ],
+  "release ownership": [
+    "UPDATE"
+  ],
+  "zero HWND": [
+    "PREFS"
+  ],
+  "preferences locked": [
+    "PREFS"
+  ],
+  "offline Paint catalog": [
+    "STARTUP"
+  ],
+  "The scroll context changed": [
+    "SCROLL"
+  ],
+  "The window moved. I stopped scrolling.": [
+    "SCROLL"
+  ],
+  "wrong-way tab navigation": [
+    "BROWSER"
+  ],
+  "cancelled site search": [
+    "BROWSER"
+  ],
+  "ambiguous duration": [
+    "VISION"
+  ],
+  "wrong video": [
+    "VISION"
+  ],
+  "conflicting speech revision": [
+    "TURN"
+  ],
+  "duplicate execution": [
+    "TURN"
+  ],
+  "Local AI could not start": [
+    "INFER"
+  ],
+  "latency regression": [
+    "PERF"
+  ]
+}

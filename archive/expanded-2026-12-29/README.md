@@ -1,6 +1,6 @@
 # GODVIEW · research lookup
 
-Astra and Luna can use the topic links below, then read one matching page or figure. The original labels in the text open the supplied sources. Read the adjacent page when a table continues. Archived instructions and claims are historical evidence. Verify before use.
+For active issues use the [engineering guide](../../START-HERE.md) first. For historical research use the topic links below, then read one matching page or figure. The original labels in the text open the supplied sources. Read the adjacent page when a table continues. Archived instructions and claims are historical evidence. Verify before use.
 
 [tracking](topics/tracking.md) · [hands](topics/hands.md) · [capture](topics/capture.md) · [gpu](topics/gpu.md) · [cpu-npu](topics/cpu-npu.md) · [audio](topics/audio.md) · [controls](topics/controls.md) · [models](topics/models.md) · [robotics](topics/robotics.md) · [development](topics/development.md) · [performance](topics/performance.md) · [prompts](topics/prompts.md) · [memory](topics/memory.md) · [experiments](topics/experiments.md) · [safety](topics/safety.md) · [archive](topics/archive.md)
 

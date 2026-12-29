@@ -1,0 +1,535 @@
+{
+  "WHISPER": {
+    "path": "knowledge/WHISPER.md",
+    "owner": "Luna",
+    "subsystem": "Speech recognition",
+    "title": "Whisper model loader or reset failure",
+    "status": "UNVERIFIED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "Whisper.net.Runtime",
+      "DllNotFoundException",
+      "BadImageFormatException",
+      "FileNotFoundException",
+      "InvalidDataException",
+      "WhisperFactory.FromPath",
+      "whisperGate",
+      "WhisperClosed",
+      "ggml",
+      "model initialization",
+      "Whisper.net 1.9.6"
+    ],
+    "tasks": [
+      "#13",
+      "P0-02"
+    ],
+    "symbols": [
+      "src/Voice.cs",
+      "Voice.ChosenWhisper",
+      "src/Voice.cs",
+      "Voice.ProcessWhisper",
+      "src/ModelInstaller.cs",
+      "ModelInstaller.WhisperKnown",
+      "src/ModelStore.cs",
+      "ModelStore.VoiceAsset",
+      "src/AudioSetup.cs",
+      "AudioSetup.ModelStatus"
+    ]
+  },
+  "AUDIO": {
+    "path": "knowledge/AUDIO.md",
+    "owner": "Luna",
+    "subsystem": "Audio devices",
+    "title": "Named endpoint lost or silently changed",
+    "status": "VERIFIED IN GODVIEW",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "NAudio.WinMM",
+      "waveInMessage",
+      "waveOutMessage",
+      "microphone",
+      "reconnect",
+      "headphones",
+      "endpoint fingerprint",
+      "device switching",
+      "IOException",
+      "WinMM"
+    ],
+    "tasks": [
+      "#13",
+      "P0-02",
+      "GV-P0-02-HW-01"
+    ],
+    "symbols": [
+      "src/AudioSetup.cs",
+      "AudioSetup.Identity",
+      "src/AudioSetup.cs",
+      "AudioSetup.RequireDevice",
+      "src/AudioSetup.cs",
+      "AudioSetup.ReadHardwareRoute",
+      "src/AudioHardwareAcceptance.cs",
+      "AudioHardwareAcceptance.VerifyDisconnectAndReconnectAsync",
+      "src/Voice.cs",
+      "Voice.CaptureFormat"
+    ]
+  },
+  "ASR": {
+    "path": "knowledge/ASR.md",
+    "owner": "Luna",
+    "subsystem": "Speech recognition",
+    "title": "Parakeet failures and rejected controls",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "sherpa-onnx",
+      "Parakeet",
+      "Silero VAD",
+      "WER",
+      "mute unmute",
+      "pause close",
+      "stop start",
+      "negation",
+      "echo",
+      "partial transcript",
+      "false rejection",
+      "streaming transcription"
+    ],
+    "tasks": [
+      "#4",
+      "#13",
+      "P0-02"
+    ],
+    "symbols": [
+      "src/Voice.cs",
+      "Voice.Decode",
+      "src/Voice.cs",
+      "Voice.ReadWhisper",
+      "src/Voice.cs",
+      "Voice.SameAudioControl",
+      "src/Streaming.cs",
+      "Streaming.Feed",
+      "src/ModelInstaller.cs",
+      "ModelInstaller.InstallSpeechCoreAsync"
+    ]
+  },
+  "PLAYBACK": {
+    "path": "knowledge/PLAYBACK.md",
+    "owner": "Luna",
+    "subsystem": "Voice synthesis",
+    "title": "Silent playback and natural interruption",
+    "status": "PROPOSED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "TTS",
+      "speaker",
+      "no sound",
+      "silent output",
+      "Kokoro",
+      "Piper",
+      "barge-in",
+      "playback latency",
+      "echo",
+      "buffer",
+      "selected voice",
+      "voice synthesis"
+    ],
+    "tasks": [
+      "#13",
+      "P0-02"
+    ],
+    "symbols": [
+      "src/Voice.cs",
+      "Voice.LoadKokoro",
+      "src/Voice.cs",
+      "Voice.PiperSettings",
+      "src/Voice.cs",
+      "Voice.SpeakAsync",
+      "src/Voice.cs",
+      "Voice.StreamPcm16",
+      "src/Preferences.cs",
+      "Preferences.ResolveSavedVoice",
+      "src/Live.cs",
+      "Live.SpeechTurn"
+    ]
+  },
+  "INSTALL": {
+    "path": "knowledge/INSTALL.md",
+    "owner": "Luna",
+    "subsystem": "Installation",
+    "title": "Model downloads and runtime integrity",
+    "status": "PROPOSED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "HTTP 206",
+      "HTTP 416",
+      "resume",
+      "partial file",
+      "SHA-256",
+      "SharpCompress",
+      "Vulkan",
+      "runtime-b13805",
+      "gguf",
+      "installation",
+      "model download"
+    ],
+    "tasks": [
+      "#13",
+      "#21",
+      "P0-16"
+    ],
+    "symbols": [
+      "src/ModelInstaller.cs",
+      "ModelInstaller.Download",
+      "src/ModelInstaller.cs",
+      "ModelInstaller.InstallArchive",
+      "src/ModelInstaller.cs",
+      "ModelInstaller.InstallEngineRuntimeAsync",
+      "src/ModelStore.cs",
+      "ModelStore.ManagedRuntimeRoot",
+      "src/ModelSafety.cs",
+      "ModelSafety.VerifyAndPin"
+    ]
+  },
+  "UPDATE": {
+    "path": "knowledge/UPDATE.md",
+    "owner": "Luna",
+    "subsystem": "Updater and release trust",
+    "title": "Verified staging and rollback blocker",
+    "status": "PROPOSED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "updater",
+      "activation",
+      "rollback",
+      "release signer",
+      "attestation",
+      "process-bound health",
+      "crash recovery",
+      "package integrity",
+      "settings migration"
+    ],
+    "tasks": [
+      "#13",
+      "P0-19",
+      "GV-P0-19-UPDATE-01"
+    ],
+    "symbols": [
+      "src/AppUpdates.cs",
+      "AppUpdates.Interpret",
+      "src/AppUpdates.cs",
+      "AppUpdates.DownloadVerifiedAsync",
+      "src/AppUpdates.cs",
+      "AppUpdates.RejectUnsafeStagePath",
+      "src/AppUpdateUi.cs",
+      "AppUpdateUi.CheckGodviewUpdates"
+    ]
+  },
+  "PREFS": {
+    "path": "knowledge/PREFS.md",
+    "owner": "Luna",
+    "subsystem": "Interface",
+    "title": "WPF settings close and persistence regression",
+    "status": "VERIFIED IN GODVIEW",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "WPF",
+      "UIA",
+      "Dispatcher",
+      "FileShare.None",
+      "preferences",
+      "settings",
+      "Done",
+      "Quit",
+      "UI thread contention",
+      "window handle"
+    ],
+    "tasks": [
+      "#13",
+      "P0-18",
+      "GV-P0-18-UIA-01"
+    ],
+    "symbols": [
+      "src/Preferences.cs",
+      "Preferences.ResolveSavedVoice",
+      "src/AppPaths.cs",
+      "AppPaths.UseIsolatedLocalDataRoot",
+      "src/Popup.cs",
+      "Popup.Main"
+    ]
+  },
+  "STARTUP": {
+    "path": "knowledge/STARTUP.md",
+    "owner": "Luna",
+    "subsystem": "Packaging and testing",
+    "title": "Windows startup, idle and restart",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "DrewOrbit.csproj",
+      "DrewOrbit.exe",
+      "self-contained",
+      "packaging",
+      "Windows x64",
+      "startup",
+      "idle resource consumption",
+      "Paint",
+      "offline regression",
+      "shutdown"
+    ],
+    "tasks": [
+      "#13",
+      "P0-18"
+    ],
+    "symbols": [
+      "src/Popup.cs",
+      "Popup.Main",
+      "src/AppPaths.cs",
+      "AppPaths.UseIsolatedLocalDataRoot",
+      "src/Brain.cs",
+      "Brain.Prepare"
+    ]
+  },
+  "SCROLL": {
+    "path": "knowledge/SCROLL.md",
+    "owner": "Astra",
+    "subsystem": "Native execution",
+    "title": "Slow native scrolling and stale continuation",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "slow native scrolling",
+      "scrolling slow",
+      "UIA ScrollPattern",
+      "VerticalScrollPercent",
+      "settlement",
+      "input takeover",
+      "horizontal scroll",
+      "Scroll.cs",
+      "provider latency",
+      "slow scroll"
+    ],
+    "tasks": [
+      "#8",
+      "#20",
+      "#19",
+      "P0-11"
+    ],
+    "symbols": [
+      "src/Scroll.cs",
+      "Scroll.NavigateScroll",
+      "src/Scroll.cs",
+      "Scroll.ApplyScroll",
+      "src/Scroll.cs",
+      "Scroll.ScrollPage",
+      "src/Scroll.cs",
+      "Scroll.VisibleScroll"
+    ]
+  },
+  "BROWSER": {
+    "path": "knowledge/BROWSER.md",
+    "owner": "Astra",
+    "subsystem": "Browser targeting",
+    "title": "Wrong tab, cancelled search or false success",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "native browser",
+      "Chrome",
+      "address bar",
+      "tab identity",
+      "Wikipedia",
+      "site search",
+      "page links",
+      "document identity",
+      "focus",
+      "URL",
+      "tab continuation"
+    ],
+    "tasks": [
+      "#7",
+      "#12",
+      "#15",
+      "#16",
+      "#17",
+      "#18",
+      "#19",
+      "P0-09",
+      "P0-10"
+    ],
+    "symbols": [
+      "src/OrdinalTabs.cs",
+      "OrdinalTabs.ChooseTab",
+      "src/TabWork.cs",
+      "TabWork.RunTabWork",
+      "src/PageLinks.cs",
+      "PageLinks.PageIntent",
+      "src/BrowserOps.cs",
+      "BrowserOps.SearchFocus",
+      "src/Wiki.cs",
+      "Wiki.SearchWiki"
+    ]
+  },
+  "VISION": {
+    "path": "knowledge/VISION.md",
+    "owner": "Astra",
+    "subsystem": "Visual understanding",
+    "title": "Duration disagreement and mixed-DPI targeting",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "OCR",
+      "UI Automation",
+      "MSAA",
+      "multiple monitors",
+      "DPI",
+      "video duration",
+      "pixel consensus",
+      "VisualCards.cs",
+      "bounding box",
+      "stale observation"
+    ],
+    "tasks": [
+      "#1",
+      "#5",
+      "#14",
+      "#19",
+      "P0-07",
+      "P0-08"
+    ],
+    "symbols": [
+      "src/VisualCards.cs",
+      "VisualCards.ClipLength",
+      "src/VisualCards.cs",
+      "VisualCards.RequestedLength",
+      "src/PageLinks.cs",
+      "PageLinks.PageAnchor"
+    ]
+  },
+  "TURN": {
+    "path": "knowledge/TURN.md",
+    "owner": "Astra",
+    "subsystem": "Orchestration",
+    "title": "Cancellation, conflicting speech and duplicate actions",
+    "status": "PROPOSED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "barge-in",
+      "context correction",
+      "replay",
+      "CompareExchange",
+      "concurrency",
+      "durable operation identity",
+      "authorization",
+      "revocation",
+      "continuation",
+      "task dependencies",
+      "memory"
+    ],
+    "tasks": [
+      "#10",
+      "#22",
+      "P1-05"
+    ],
+    "symbols": [
+      "src/Live.cs",
+      "Live.Understand",
+      "src/Live.cs",
+      "Live.SpeechTurn",
+      "src/TaskOrchestration.cs",
+      "TaskOrchestration.TryConsumeDispatchAdmission",
+      "src/TaskOrchestration.cs",
+      "TaskOrchestration.InvalidateDispatchAdmission"
+    ]
+  },
+  "INFER": {
+    "path": "knowledge/INFER.md",
+    "owner": "Astra",
+    "subsystem": "Inference",
+    "title": "Local llama.cpp model startup and allocation pressure",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "llama.cpp",
+      "GGUF",
+      "Qwen",
+      "GPU offload",
+      "CPU fallback",
+      "VRAM",
+      "Vulkan",
+      "first-token",
+      "UTF-8",
+      "VRAM allocation",
+      "structured output",
+      "model replacement",
+      "GC",
+      "image allocation",
+      "llama-server.exe"
+    ],
+    "tasks": [
+      "#9",
+      "#21",
+      "P0-16"
+    ],
+    "symbols": [
+      "src/Brain.cs",
+      "Brain.StartCore",
+      "src/Brain.cs",
+      "Brain.ScreenUrlWriter",
+      "src/Brain.cs",
+      "Brain.StopWorker",
+      "src/Brain.cs",
+      "Brain.GenerateCore",
+      "src/ModelSafety.cs",
+      "ModelSafety.VerifyAndPin"
+    ]
+  },
+  "PERF": {
+    "path": "knowledge/PERF.md",
+    "owner": "Astra",
+    "subsystem": "Performance and testing",
+    "title": "Profile latency without losing accuracy",
+    "status": "PROPOSED",
+    "checked": "2026-12-29",
+    "revision": "891f4d30df01198ff995c2a65cba5cbddb1741d6",
+    "keywords": [
+      "profiling",
+      "performance bottleneck",
+      "token generation",
+      "idle CPU",
+      "VRAM",
+      "RAM",
+      "latency",
+      "throughput",
+      "allocation",
+      "first token",
+      "startup",
+      "WPF responsiveness"
+    ],
+    "tasks": [
+      "#13",
+      "P0-16",
+      "P0-18"
+    ],
+    "symbols": [
+      "src/Brain.cs",
+      "Brain.Complete",
+      "src/AudioHardwareAcceptance.cs",
+      "AudioHardwareAcceptance.ProfileContentionAsync",
+      "src/Live.cs",
+      "Live.Understand"
+    ]
+  }
+}

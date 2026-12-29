@@ -1,0 +1,127 @@
+{
+  "WHISPER": {
+    "status": "UNVERIFIED",
+    "decision": "Separate model selection, file integrity, native load and disposal. The reset wording is a routing example. No stack trace establishes its cause.",
+    "related": [
+      "INSTALL",
+      "ASR"
+    ]
+  },
+  "AUDIO": {
+    "status": "VERIFIED IN GODVIEW",
+    "decision": "Keep named input and output independent. Verified scope is the source path and unnamed-endpoint refusal. Live device recovery remains open.",
+    "related": [
+      "ASR",
+      "PLAYBACK",
+      "STARTUP"
+    ]
+  },
+  "ASR": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Separate acoustic errors from rejected commands. The historical Parakeet job failed even though the speech job passed. Its per-input cause is unverified.",
+    "related": [
+      "WHISPER",
+      "AUDIO",
+      "TURN"
+    ]
+  },
+  "PLAYBACK": {
+    "status": "PROPOSED",
+    "decision": "Diagnose voice availability, generation and device output separately. An available speaker cannot establish that the saved voice exists.",
+    "related": [
+      "AUDIO",
+      "TURN",
+      "INSTALL"
+    ]
+  },
+  "INSTALL": {
+    "status": "PROPOSED",
+    "decision": "Resolve managed and legacy paths before replacing files. Separate speech weights, voice packs and the local generation runtime.",
+    "related": [
+      "WHISPER",
+      "INFER",
+      "UPDATE"
+    ]
+  },
+  "UPDATE": {
+    "status": "PROPOSED",
+    "decision": "Keep staging separate from activation. Discovery and verified download exist. Activation and rollback remain blocked on owner inputs.",
+    "related": [
+      "INSTALL",
+      "STARTUP",
+      "PREFS"
+    ]
+  },
+  "PREFS": {
+    "status": "VERIFIED IN GODVIEW",
+    "decision": "Use the known WPF HWND and a bounded dispatcher barrier before reading close state. Verified scope is the isolated preferences fixture.",
+    "related": [
+      "STARTUP",
+      "PLAYBACK",
+      "UPDATE"
+    ]
+  },
+  "STARTUP": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Distinguish a framework-dependent build, a self-contained candidate and an installed model environment. Compare baseline and candidate under the same fixture.",
+    "related": [
+      "PREFS",
+      "AUDIO",
+      "UPDATE"
+    ]
+  },
+  "SCROLL": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Instrument ownership lookup, native dispatch and settlement separately. PR #20 improved checks but its reported candidate median was 943.5 ms versus 939.2 ms historical. This is not a speed improvement.",
+    "related": [
+      "BROWSER",
+      "TURN",
+      "PERF"
+    ]
+  },
+  "BROWSER": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Revalidate the active tab, document and intended editable field before each mutation. Check the requested result in that document after submission.",
+    "related": [
+      "VISION",
+      "SCROLL",
+      "TURN"
+    ]
+  },
+  "VISION": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Associate text, pixels and accessible elements with one visible target at one observation generation. Reject disagreement before invocation.",
+    "related": [
+      "BROWSER",
+      "SCROLL",
+      "PERF"
+    ]
+  },
+  "TURN": {
+    "status": "PROPOSED",
+    "decision": "Keep a durable operation ID and plan revision through verification. Do not replay uncertain side effects. TaskOrchestration.cs here is the #22 candidate only.",
+    "related": [
+      "BROWSER",
+      "ASR",
+      "SCROLL"
+    ]
+  },
+  "INFER": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Separate missing runtime, failed file verification, worker replacement and device capacity. The canonical source contains ScreenUrlWriter and the verifier pin path.",
+    "related": [
+      "INSTALL",
+      "PERF",
+      "TURN"
+    ]
+  },
+  "PERF": {
+    "status": "PROPOSED",
+    "decision": "Compare matching workloads. Attribute queue age, service time and effect verification separately before optimizing any stage.",
+    "related": [
+      "INFER",
+      "SCROLL",
+      "AUDIO"
+    ]
+  }
+}

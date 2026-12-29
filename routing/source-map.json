@@ -1,0 +1,504 @@
+{
+  "src/Voice.cs": [
+    "WHISPER",
+    "AUDIO",
+    "ASR",
+    "PLAYBACK"
+  ],
+  "Voice.cs": [
+    "WHISPER",
+    "AUDIO",
+    "ASR",
+    "PLAYBACK"
+  ],
+  "Voice.ChosenWhisper": [
+    "WHISPER"
+  ],
+  "ChosenWhisper": [
+    "WHISPER"
+  ],
+  "Voice.ProcessWhisper": [
+    "WHISPER"
+  ],
+  "ProcessWhisper": [
+    "WHISPER"
+  ],
+  "src/ModelInstaller.cs": [
+    "WHISPER",
+    "ASR",
+    "INSTALL"
+  ],
+  "ModelInstaller.cs": [
+    "WHISPER",
+    "ASR",
+    "INSTALL"
+  ],
+  "ModelInstaller.WhisperKnown": [
+    "WHISPER"
+  ],
+  "WhisperKnown": [
+    "WHISPER"
+  ],
+  "src/ModelStore.cs": [
+    "WHISPER",
+    "INSTALL"
+  ],
+  "ModelStore.cs": [
+    "WHISPER",
+    "INSTALL"
+  ],
+  "ModelStore.VoiceAsset": [
+    "WHISPER"
+  ],
+  "VoiceAsset": [
+    "WHISPER"
+  ],
+  "src/AudioSetup.cs": [
+    "WHISPER",
+    "AUDIO"
+  ],
+  "AudioSetup.cs": [
+    "WHISPER",
+    "AUDIO"
+  ],
+  "AudioSetup.ModelStatus": [
+    "WHISPER"
+  ],
+  "ModelStatus": [
+    "WHISPER"
+  ],
+  "AudioSetup.Identity": [
+    "AUDIO"
+  ],
+  "Identity": [
+    "AUDIO"
+  ],
+  "AudioSetup.RequireDevice": [
+    "AUDIO"
+  ],
+  "RequireDevice": [
+    "AUDIO"
+  ],
+  "AudioSetup.ReadHardwareRoute": [
+    "AUDIO"
+  ],
+  "ReadHardwareRoute": [
+    "AUDIO"
+  ],
+  "src/AudioHardwareAcceptance.cs": [
+    "AUDIO",
+    "PERF"
+  ],
+  "AudioHardwareAcceptance.cs": [
+    "AUDIO",
+    "PERF"
+  ],
+  "AudioHardwareAcceptance.VerifyDisconnectAndReconnectAsync": [
+    "AUDIO"
+  ],
+  "VerifyDisconnectAndReconnectAsync": [
+    "AUDIO"
+  ],
+  "Voice.CaptureFormat": [
+    "AUDIO"
+  ],
+  "CaptureFormat": [
+    "AUDIO"
+  ],
+  "Voice.Decode": [
+    "ASR"
+  ],
+  "Decode": [
+    "ASR"
+  ],
+  "Voice.ReadWhisper": [
+    "ASR"
+  ],
+  "ReadWhisper": [
+    "ASR"
+  ],
+  "Voice.SameAudioControl": [
+    "ASR"
+  ],
+  "SameAudioControl": [
+    "ASR"
+  ],
+  "src/Streaming.cs": [
+    "ASR"
+  ],
+  "Streaming.cs": [
+    "ASR"
+  ],
+  "Streaming.Feed": [
+    "ASR"
+  ],
+  "Feed": [
+    "ASR"
+  ],
+  "ModelInstaller.InstallSpeechCoreAsync": [
+    "ASR"
+  ],
+  "InstallSpeechCoreAsync": [
+    "ASR"
+  ],
+  "Voice.LoadKokoro": [
+    "PLAYBACK"
+  ],
+  "LoadKokoro": [
+    "PLAYBACK"
+  ],
+  "Voice.PiperSettings": [
+    "PLAYBACK"
+  ],
+  "PiperSettings": [
+    "PLAYBACK"
+  ],
+  "Voice.SpeakAsync": [
+    "PLAYBACK"
+  ],
+  "SpeakAsync": [
+    "PLAYBACK"
+  ],
+  "Voice.StreamPcm16": [
+    "PLAYBACK"
+  ],
+  "StreamPcm16": [
+    "PLAYBACK"
+  ],
+  "src/Preferences.cs": [
+    "PLAYBACK",
+    "PREFS"
+  ],
+  "Preferences.cs": [
+    "PLAYBACK",
+    "PREFS"
+  ],
+  "Preferences.ResolveSavedVoice": [
+    "PLAYBACK",
+    "PREFS"
+  ],
+  "ResolveSavedVoice": [
+    "PLAYBACK",
+    "PREFS"
+  ],
+  "src/Live.cs": [
+    "PLAYBACK",
+    "TURN",
+    "PERF"
+  ],
+  "Live.cs": [
+    "PLAYBACK",
+    "TURN",
+    "PERF"
+  ],
+  "Live.SpeechTurn": [
+    "PLAYBACK",
+    "TURN"
+  ],
+  "SpeechTurn": [
+    "PLAYBACK",
+    "TURN"
+  ],
+  "ModelInstaller.Download": [
+    "INSTALL"
+  ],
+  "Download": [
+    "INSTALL"
+  ],
+  "ModelInstaller.InstallArchive": [
+    "INSTALL"
+  ],
+  "InstallArchive": [
+    "INSTALL"
+  ],
+  "ModelInstaller.InstallEngineRuntimeAsync": [
+    "INSTALL"
+  ],
+  "InstallEngineRuntimeAsync": [
+    "INSTALL"
+  ],
+  "ModelStore.ManagedRuntimeRoot": [
+    "INSTALL"
+  ],
+  "ManagedRuntimeRoot": [
+    "INSTALL"
+  ],
+  "src/ModelSafety.cs": [
+    "INSTALL",
+    "INFER"
+  ],
+  "ModelSafety.cs": [
+    "INSTALL",
+    "INFER"
+  ],
+  "ModelSafety.VerifyAndPin": [
+    "INSTALL",
+    "INFER"
+  ],
+  "VerifyAndPin": [
+    "INSTALL",
+    "INFER"
+  ],
+  "src/AppUpdates.cs": [
+    "UPDATE"
+  ],
+  "AppUpdates.cs": [
+    "UPDATE"
+  ],
+  "AppUpdates.Interpret": [
+    "UPDATE"
+  ],
+  "Interpret": [
+    "UPDATE"
+  ],
+  "AppUpdates.DownloadVerifiedAsync": [
+    "UPDATE"
+  ],
+  "DownloadVerifiedAsync": [
+    "UPDATE"
+  ],
+  "AppUpdates.RejectUnsafeStagePath": [
+    "UPDATE"
+  ],
+  "RejectUnsafeStagePath": [
+    "UPDATE"
+  ],
+  "src/AppUpdateUi.cs": [
+    "UPDATE"
+  ],
+  "AppUpdateUi.cs": [
+    "UPDATE"
+  ],
+  "AppUpdateUi.CheckGodviewUpdates": [
+    "UPDATE"
+  ],
+  "CheckGodviewUpdates": [
+    "UPDATE"
+  ],
+  "src/AppPaths.cs": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "AppPaths.cs": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "AppPaths.UseIsolatedLocalDataRoot": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "UseIsolatedLocalDataRoot": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "src/Popup.cs": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "Popup.cs": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "Popup.Main": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "Main": [
+    "PREFS",
+    "STARTUP"
+  ],
+  "src/Brain.cs": [
+    "STARTUP",
+    "INFER",
+    "PERF"
+  ],
+  "Brain.cs": [
+    "STARTUP",
+    "INFER",
+    "PERF"
+  ],
+  "Brain.Prepare": [
+    "STARTUP"
+  ],
+  "Prepare": [
+    "STARTUP"
+  ],
+  "src/Scroll.cs": [
+    "SCROLL"
+  ],
+  "Scroll.cs": [
+    "SCROLL"
+  ],
+  "Scroll.NavigateScroll": [
+    "SCROLL"
+  ],
+  "NavigateScroll": [
+    "SCROLL"
+  ],
+  "Scroll.ApplyScroll": [
+    "SCROLL"
+  ],
+  "ApplyScroll": [
+    "SCROLL"
+  ],
+  "Scroll.ScrollPage": [
+    "SCROLL"
+  ],
+  "ScrollPage": [
+    "SCROLL"
+  ],
+  "Scroll.VisibleScroll": [
+    "SCROLL"
+  ],
+  "VisibleScroll": [
+    "SCROLL"
+  ],
+  "src/OrdinalTabs.cs": [
+    "BROWSER"
+  ],
+  "OrdinalTabs.cs": [
+    "BROWSER"
+  ],
+  "OrdinalTabs.ChooseTab": [
+    "BROWSER"
+  ],
+  "ChooseTab": [
+    "BROWSER"
+  ],
+  "src/TabWork.cs": [
+    "BROWSER"
+  ],
+  "TabWork.cs": [
+    "BROWSER"
+  ],
+  "TabWork.RunTabWork": [
+    "BROWSER"
+  ],
+  "RunTabWork": [
+    "BROWSER"
+  ],
+  "src/PageLinks.cs": [
+    "BROWSER",
+    "VISION"
+  ],
+  "PageLinks.cs": [
+    "BROWSER",
+    "VISION"
+  ],
+  "PageLinks.PageIntent": [
+    "BROWSER"
+  ],
+  "PageIntent": [
+    "BROWSER"
+  ],
+  "src/BrowserOps.cs": [
+    "BROWSER"
+  ],
+  "BrowserOps.cs": [
+    "BROWSER"
+  ],
+  "BrowserOps.SearchFocus": [
+    "BROWSER"
+  ],
+  "SearchFocus": [
+    "BROWSER"
+  ],
+  "src/Wiki.cs": [
+    "BROWSER"
+  ],
+  "Wiki.cs": [
+    "BROWSER"
+  ],
+  "Wiki.SearchWiki": [
+    "BROWSER"
+  ],
+  "SearchWiki": [
+    "BROWSER"
+  ],
+  "src/VisualCards.cs": [
+    "VISION"
+  ],
+  "VisualCards.cs": [
+    "VISION"
+  ],
+  "VisualCards.ClipLength": [
+    "VISION"
+  ],
+  "ClipLength": [
+    "VISION"
+  ],
+  "VisualCards.RequestedLength": [
+    "VISION"
+  ],
+  "RequestedLength": [
+    "VISION"
+  ],
+  "PageLinks.PageAnchor": [
+    "VISION"
+  ],
+  "PageAnchor": [
+    "VISION"
+  ],
+  "Live.Understand": [
+    "TURN",
+    "PERF"
+  ],
+  "Understand": [
+    "TURN",
+    "PERF"
+  ],
+  "src/TaskOrchestration.cs": [
+    "TURN"
+  ],
+  "TaskOrchestration.cs": [
+    "TURN"
+  ],
+  "TaskOrchestration.TryConsumeDispatchAdmission": [
+    "TURN"
+  ],
+  "TryConsumeDispatchAdmission": [
+    "TURN"
+  ],
+  "TaskOrchestration.InvalidateDispatchAdmission": [
+    "TURN"
+  ],
+  "InvalidateDispatchAdmission": [
+    "TURN"
+  ],
+  "Brain.StartCore": [
+    "INFER"
+  ],
+  "StartCore": [
+    "INFER"
+  ],
+  "Brain.ScreenUrlWriter": [
+    "INFER"
+  ],
+  "ScreenUrlWriter": [
+    "INFER"
+  ],
+  "Brain.StopWorker": [
+    "INFER"
+  ],
+  "StopWorker": [
+    "INFER"
+  ],
+  "Brain.GenerateCore": [
+    "INFER"
+  ],
+  "GenerateCore": [
+    "INFER"
+  ],
+  "Brain.Complete": [
+    "PERF"
+  ],
+  "Complete": [
+    "PERF"
+  ],
+  "AudioHardwareAcceptance.ProfileContentionAsync": [
+    "PERF"
+  ],
+  "ProfileContentionAsync": [
+    "PERF"
+  ]
+}
