@@ -1,4 +1,4 @@
-# INFER · Local llama.cpp model startup and allocation pressure
+# INFER · Local llama.cpp startup, DXGI headroom and verified paths
 
 **Separate missing runtime, failed file verification, worker replacement and device capacity. The canonical source contains ScreenUrlWriter and the verifier pin path.**
 
@@ -24,3 +24,9 @@ Managed bytes/request fell from 4,311,728 to 1,515,340 on synthetic HTTP. Tail p
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Figure 24](../archive/expanded-2026-12-29/figures/01-24.md)
 
 Related · [INSTALL](INSTALL.md) · [PERF](PERF.md) · [TURN](TURN.md)
+
+## Windows inference and verified paths · 2026-12-29
+
+[LOCAL-02 evidence](../evidence/RUNS.md#local-02) covers the actual local build. Compare Vulkan free memory with DXGI local budget minus current process usage for one matching adapter. Use the smaller available estimate. Duplicate names and missing budgets cannot establish identity. The child process has a different budget. Keep automatic fitting for constrained loads and measure actual first content separately from cold start.
+
+Pass the paths from the verified file handles to llama.cpp. Resolving a path again after verification can select a newly installed managed copy. Reject split shards across directories because the engine infers sibling paths. The file lease must survive transfer to the worker. Next check low-headroom contention and cold-cache behavior on another adapter.

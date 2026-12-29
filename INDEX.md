@@ -16,5 +16,5 @@
 | [BROWSER](knowledge/BROWSER.md) | Astra | Wrong tab, cancelled search or false success | EXPERIMENTALLY TESTED |
 | [VISION](knowledge/VISION.md) | Astra | Duration disagreement and mixed-DPI targeting | EXPERIMENTALLY TESTED |
 | [TURN](knowledge/TURN.md) | Astra | Cancellation, conflicting speech and duplicate actions | PROPOSED |
-| [INFER](knowledge/INFER.md) | Astra | Local llama.cpp model startup and allocation pressure | EXPERIMENTALLY TESTED |
+| [INFER](knowledge/INFER.md) | Astra | Local llama.cpp startup, DXGI headroom and verified paths | EXPERIMENTALLY TESTED |
 | [PERF](knowledge/PERF.md) | Astra | Profile latency without losing accuracy | PROPOSED |

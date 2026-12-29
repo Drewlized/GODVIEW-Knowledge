@@ -8,5 +8,5 @@ Start with scroll dispatch, browser identity and speech revision fencing. Work o
 - [BROWSER](../knowledge/BROWSER.md) · Wrong tab, cancelled search or false success
 - [VISION](../knowledge/VISION.md) · Duration disagreement and mixed-DPI targeting
 - [TURN](../knowledge/TURN.md) · Cancellation, conflicting speech and duplicate actions
-- [INFER](../knowledge/INFER.md) · Local llama.cpp model startup and allocation pressure
+- [INFER](../knowledge/INFER.md) · Local llama.cpp startup, DXGI headroom and verified paths
 - [PERF](../knowledge/PERF.md) · Profile latency without losing accuracy

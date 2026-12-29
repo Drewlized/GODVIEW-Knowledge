@@ -20,3 +20,19 @@
 - [19 exact overlay instructions](https://github.com/Drewlized/Godview/blob/290a933e4e8b388779bc4eb9267d5becbf48dd44/.github/workflows/browser-matrix.yml) · [five successful jobs](https://github.com/Drewlized/Godview/actions/runs/52590108993). Reported 60 browser and 625 duration controls. Retain the hosted Paint discrepancy despite matched 121/121. PRs 19 and 20 open at inspection.
 - [21 source](https://github.com/Drewlized/Godview/blob/dacbc5d71390248a2a3f3ac2ba1ebcad8b33faa5/src/Brain.cs) · [Windows passed](https://github.com/Drewlized/Godview/actions/runs/52589202103), merged. Managed allocation fell 64.9% per request, Gen2 collections 5 → 3, CPU 1187.5 ms both. Tail latency increased. No conclusion about token throughput.
 - [22 source](https://github.com/Drewlized/Godview/blob/54e9a5df6eaec48d158de61d0ef04ec5b002e56e/src/TaskOrchestration.cs) · [PR](https://github.com/Drewlized/Godview/pull/22) open. No run returned for this head at inspection. [Regression source](https://github.com/Drewlized/Godview/blob/54e9a5df6eaec48d158de61d0ef04ec5b002e56e/tests/orchestration/p1-05/Orchestration.cs). Keep historical #10 recovery separate from integrated acceptance.
+
+## LOCAL-02
+
+[Astra · 2026-12-29 · application 45828ca](https://github.com/Drewlized/Godview/commit/45828ca70bfab3cfc868f5f38095f344549aaac7) · Windows x64 Release, .NET 10, GodviewLocal=true. Run --local-large and --verify-local separately with verified local assets. No public model distribution.
+
+| Model | Startup through reply, ms | First content after request, ms |
+|---|---:|---:|
+| 8B | 10189 | 159 |
+| 27B | 21597 | 1469 |
+| 35B MoE | 35491 | 12634 |
+
+One arithmetic trial per model, all correct. Both memory probes reported 15235 MiB at startup. The first 27B attempt timed out. Increasing fitting reserve, moving the projector to CPU, reducing microbatch size and extending the deadline allowed a 177873 ms run before the final run above. Cache and contention varied. No causal speedup or tail latency established. The 2B arithmetic and 4B synthetic JPEG checks also passed.
+
+Two English Kokoro fixtures decoded once each with four recognition routes. Turbo used full context with Whisper.net Vulkan 1.9.6. Load-inclusive times were 2049 and 2019 ms versus approximately 7700 ms previously on CPU. Six resident decodes ranged from 268 to 305 ms. These are decode timings, not end-to-end microphone latency. Recheck multilingual accuracy and CPU fallback.
+
+The hardware candidate recognized the operator phrase exactly and delivered 106 output levels. The first microphone packet took 346 ms. The owner confirmed audible playback separately. Simultaneous acoustic loopback failed the phrase comparison. Camera worker returned 12 valid frames and exited. Chrome switched to tab two and refused tab nine on a two-tab loopback HTTP fixture. File URLs were unsuitable for production web document guards. Two private desktop startup cycles and 121 offline checks passed. No deployment, named-device reconnect or unrestricted desktop acceptance.
