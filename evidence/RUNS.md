@@ -93,3 +93,11 @@ Run pwsh -NoProfile -File tests/Offline.ps1 for the standard build (161 passed).
 | Windows fixture capture to display label | 6.519 | 9.424 | 11.819 |
 
 Nearest-rank p99 is the maximum here. Synthesized Windows PCM and injected transcripts exclude microphone, ASR and physical playback latency. The small WinForms window provided real pixels on a private desktop with a fixed target and forced refresh. Times exclude the 240 ms timer, model and compositor presentation. No speedup claim. Test physical barge-in, actual mixed-DPI focus changes, full-size windows and GPU contention separately. Mute and unmute recall remains open.
+
+## Three-display pointer validation
+
+2026-12-29 · Local Windows x64 application cc877db023390f7d7d16e912698338a5d997092c, GV-05. Presence.cs binds speech-time pointing and image history to process and window DPI in addition to handle and geometry. Read DPI before and after capture and recheck the window before click dispatch. [GetDpiForWindow](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getdpiforwindow) reports according to the window awareness mode. GODVIEW uses PerMonitorV2 and already imports this Windows API. No dependency changes.
+
+Verify.cs moved a disposable WinForms window with the production Desktop.Place command on the private desktop. Confirmed display label, process, new capture, obsolete frame rejection and actual JPEG marker position on each display. Top left coordinates were (-1488,681), (1072,601) and (3072,1601). All three reported 96 DPI, including the left and portrait displays. Same-geometry wrong DPI and process are synthetic rejection tests. A genuine transition across unequal scales, physical clicking and foreground takeover remain unverified.
+
+Packaged application passed 240 checks including the optional speech and capture fixtures above. 527 SHA256 hashes matched. In Diagnostics/dpi-app.log, 32 callback-to-silent-player measurements gave p50/p95/p99 0.707/0.923/1.371 ms. 32 captures of the 416 by 189 fixture gave 5.664/7.796/15.053 ms to label assignment. These are absolute instrumented timings with the same limitations as the previous run. No deployment.

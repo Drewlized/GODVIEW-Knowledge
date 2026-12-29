@@ -24,3 +24,5 @@ For silent audio distinguish packets below the meter threshold from missing pack
 ## [Live interruption and view freshness](../evidence/RUNS.md#live-interruption-and-view-freshness)
 
 For stop ending a conversation, stale pointer answers or overlapping capture after timeout, use the packaged fixture evidence above. Next measure physical interruption and mixed-DPI windows. Keep the speech polarity negatives and verify window identity before dispatch.
+
+[Three-display pointer validation](../evidence/RUNS.md#three-display-pointer-validation) covers equal-scale monitor moves and marker alignment. Unequal-scale hardware remains open.
