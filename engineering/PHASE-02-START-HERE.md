@@ -1,3 +1,5 @@
+> Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
+
 # GODVIEW Phase 02 — Astra implementation package
 
 Start with [ASTRA-IMPLEMENTATION-PROMPT.md](ASTRA-IMPLEMENTATION-PROMPT.md). Copy its complete contents into Astra and provide this branch URL. Then use:
