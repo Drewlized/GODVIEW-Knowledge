@@ -1,8 +1,10 @@
+> Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
+
 # GODVIEW master engineering specification — Phase 02 baseline
 2026-12-29 · Candidate for owner and Luna review · Existing application, not a rewrite.
 
 ## 1. Authority and scope
-The owner authorized Phase 02 while original research recovery remains incomplete. [Phase 01 completeness gate](../archive/COMPLETENESS_GATE.md) remains open. Preserve all original bytes and distinguish reconstructed research from recovered text. Application [Godview](https://github.com/Drewlized/Godview) is authoritative for implementation; this repository is the engineering knowledge base. Historical inspected revision [891f4d30](https://github.com/Drewlized/Godview/commit/891f4d30df01198ff995c2a65cba5cbddb1741d6); refresh before work. Luna owns integration, Astra isolated assignments; follow [handoff](HANDOFF.md). No automatic merge, deployment or new dependency approval.
+The owner authorized Phase 02 while original research recovery remains incomplete. [Phase 01 completeness gate](../archive/COMPLETENESS_GATE.md) remains open. Preserve all original bytes and distinguish reconstructed research from recovered text. Application [Godview](https://github.com/Drewlized/Godview) is authoritative for implementation; this repository is the engineering knowledge base. Historical inspected revision [891f4d30](https://github.com/Drewlized/Godview/commit/891f4d30df01198ff995c2a65cba5cbddb1741d6); refresh before work. Astra owns application-wide engineering and integration; follow [handoff](HANDOFF.md). No automatic merge, deployment or new dependency approval.
 
 ## 2. Mission
 A responsive Windows assistant that observes permitted desktop context, listens and speaks, understands intent, plans and executes authorized actions, verifies effects, remembers permitted information and recovers safely. Preserve existing capabilities and improve measurable correctness, responsiveness and resource use.
@@ -51,7 +53,7 @@ Provisional investigation budgets, not release gates until validated on referenc
 Required scenarios: CPU-only startup; missing/corrupt models; named mic and speaker disconnect/reconnect; mute/unmute and negation; silence and stale partials; playback interruption; moved target and mixed DPI; duplicate tabs; malicious screen instructions; cancellation during verification; unknown outcome; concurrent inference and memory pressure; offline mode; persistence and restart; permission revocation; sustained load and shutdown. Zero wrong actions on frozen control fixtures is a necessary but not sufficient safety condition. Require positive legitimate control coverage. Record actual evidence in [run ledger](../evidence/RUNS.md).
 
 ## 9. Delivery and change control
-Use existing [recipes](RECIPES.md), isolated reservations and Windows CI. Inspect current source, reproduce, implement minimal change, run positive/negative regression and paired benchmark, publish candidate with exact SHA, record limitations, hand to Luna. Preserve prior verified improvements. No merge or deployment by research workers. Update activation remains disabled pending release trust and ownership evidence. Physical device acceptance requires operator consent.
+Use existing [recipes](RECIPES.md), candidate branches and Windows CI. Inspect current source, reproduce, implement minimal change, run positive/negative regression and paired benchmark, publish candidate with exact SHA, record limitations, integrate reviewed changes. Preserve prior verified improvements. No merge or deployment by research workers. Update activation remains disabled pending release trust and ownership evidence. Physical device acceptance requires operator consent.
 
 ## 10. Completion audit
 Published: integration baseline, 200-entry routing, 13 calculator equations and measurement bridge, hardware/model policy, this master reference.
