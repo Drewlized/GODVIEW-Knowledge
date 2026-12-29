@@ -1,0 +1,16 @@
+%% Reconstructed from conversation; not original visual asset.
+sequenceDiagram
+ participant P as Continuous perception
+ participant R as Reasoning
+ participant V as Independent validation
+ participant A as Actions
+ P->>R: Fresh state
+ R->>V: Candidate A
+ V->>A: Authorized A
+ par Prepare next candidate
+ R->>V: Candidate B
+ and Execute current action
+ A->>P: Observe outcome A
+ end
+ P->>V: Revalidate state and intent
+ V->>A: Authorized B or cancel
