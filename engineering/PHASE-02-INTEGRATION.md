@@ -1,3 +1,5 @@
+> Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
+
 # Phase 02 — research application baseline
 Owner authorized proceeding with Phase 02 while Phase 01 recovery remains open. This is not a lossless archive certification. Preserve [completeness gate](../archive/COMPLETENESS_GATE.md), [coverage](../archive/expanded-2026-12-29/COVERAGE.md) and original bytes. Do not replace the existing application.
 
