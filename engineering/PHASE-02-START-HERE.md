@@ -17,3 +17,5 @@ Package ready for authorized engineering use; not a release certification. Remai
 
 ## Supplemental research
 - [Windows and inference primitives — R-201–208](RESEARCH-WINDOWS-INFERENCE-20261229.md)
+
+- [Continuous perception and compatibility — R-209–216](RESEARCH-PERCEPTION-COMPATIBILITY.md)
