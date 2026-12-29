@@ -26,3 +26,7 @@ For silent audio distinguish packets below the meter threshold from missing pack
 For stop ending a conversation, stale pointer answers or overlapping capture after timeout, use the packaged fixture evidence above. Next measure physical interruption and mixed-DPI windows. Keep the speech polarity negatives and verify window identity before dispatch.
 
 [Three-display pointer validation](../evidence/RUNS.md#three-display-pointer-validation) covers equal-scale monitor moves and marker alignment. Unequal-scale hardware remains open.
+
+## [Broad real-time interaction](../evidence/RUNS.md#speech-routing-and-live-integration)
+
+Prioritize simultaneous listening, speech, desktop context, general conversation and verified application effects. Avoid optimizing isolated tokens at the expense of that experience. The latest owner instruction stops tests during implementation. Keep unverified candidates separate from the active build.
