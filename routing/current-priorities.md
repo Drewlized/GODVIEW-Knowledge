@@ -16,3 +16,7 @@ Record evidence in [run ledger](../evidence/RUNS.md). Prior snapshot preserved i
 1. [INFER](../knowledge/INFER.md) and [PREFS](../knowledge/PREFS.md) · For a missing or damaged b13805 DLL run the pinned installer again. A marker and server alone cannot establish readiness. Exercise concurrent loads and measure DXGI headroom, first content and cancellation before changing placement.
 2. [AUDIO](../knowledge/AUDIO.md), [ASR](../knowledge/ASR.md) and [TURN](../knowledge/TURN.md) · Separate capture, decoder disagreement and action refusal. Retest physical interruption during speech and before native input. Keep opposite-polarity, negation, echo and focus-loss cases in the acceptance set.
 3. [BROWSER](../knowledge/BROWSER.md) and [SCROLL](../knowledge/SCROLL.md) · Verify focus takeover and mixed-DPI routing separately from tab selection. Keep [UPDATE](../knowledge/UPDATE.md) activation disabled pending release trust and owner approval.
+
+## [LOCAL-04 follow-up](../evidence/RUNS.md#local-04)
+
+For silent audio distinguish packets below the meter threshold from missing packets. For browser requests distinguish an ambiguous target from a foreground refusal. For model admission test both missing estimates and low headroom under real contention. Keep device and focus safeguards intact.
