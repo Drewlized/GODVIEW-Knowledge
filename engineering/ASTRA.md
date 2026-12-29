@@ -1,12 +1,5 @@
-# Astra
+# Astra — single lead engineer
 
-Start with scroll dispatch, browser identity and speech revision fencing. Work on isolated task branches. Hand Luna a pinned commit, tests, limitations and dependencies. Never write the integration branch.
+[Current authority](CURRENT-AUTHORITY.md) · [Implementation package](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/PHASE-02-START-HERE.md) · [Research application playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
 
-[Shared blockers](../routing/current-priorities.md) · [All topics](../INDEX.md) · [Handoff](HANDOFF.md)
-
-- [SCROLL](../knowledge/SCROLL.md) · Slow native scrolling and stale continuation
-- [BROWSER](../knowledge/BROWSER.md) · Wrong tab, cancelled search or false success
-- [VISION](../knowledge/VISION.md) · Duration disagreement and mixed-DPI targeting
-- [TURN](../knowledge/TURN.md) · Cancellation, conflicting speech and duplicate actions
-- [INFER](../knowledge/INFER.md) · Local llama.cpp model startup and allocation pressure
-- [PERF](../knowledge/PERF.md) · Profile latency without losing accuracy
+Application-wide implementation and reviewed integration are authorized. No per-file reservations. Preserve history and stop concurrent writers. Use the entire [engineering index](../INDEX.md), not a partitioned subset. Refresh source and evidence before work.
