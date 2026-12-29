@@ -1,0 +1,10 @@
+%% Reconstructed from conversation; not original visual asset.
+flowchart LR
+ A[Selected physical or virtual endpoint] --> B[WASAPI capture]
+ B --> C[Essential format conversion]
+ C --> D[Streaming ASR and endpointing]
+ D --> E[Intent validation and intelligence]
+ E --> F[Streaming TTS]
+ F --> G[Selected playback endpoint]
+ H[User interruption] --> I[Cancel playback generation]
+ I --> F
