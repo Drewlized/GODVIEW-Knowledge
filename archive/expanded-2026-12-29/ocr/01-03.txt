@@ -1,0 +1,26 @@
+These are additional research candidates for building more accurate perception and computer interaction.
+
+DO1. Object detection and recognition
+
+RT-DETR
+
+Real-time transformer-based object detection.
+
+Source code
+
+YOLO
+Fast object recognition and localization. Licensing requires careful evaluation.
+
+~ Documentation
+
+Grounding DINO
+Detects objects using natural-language descriptions.
+
+Source code
+
+Segment Anything 2
+Detailed object segmentation and video tracking.
+
+Source code
+
+D02. Advanced tracking algorithms

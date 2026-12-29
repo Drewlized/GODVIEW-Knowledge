@@ -1,0 +1,12 @@
+different things. (@ ovens)
+
+Skydive performance improvements
+
+Visual response — Default 17x
+Visual response — Fastest 26x
+Complete desktop tasks 55x
+
+Compared with Opend's previous computer-use implementation, not with GODVIEW.
+
+This establishes an important principle for our engineering directive: optimize the entire perception-to-
+

@@ -1,0 +1,6 @@
+FPS:29.73 q
+Finger Gesture:Stop
+
+MODE:Logging Key Point
+NUM:0. 2
+

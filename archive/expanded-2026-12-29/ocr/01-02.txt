@@ -1,0 +1,28 @@
+How much data could we avoid transferring?
+
+Interactive screen-processing calculator
+Assumes uncompressed 32-bit pixels and one full-frame transfer per frame.
+Screen resolution
+1080p — 1920 x 1080
+© 1440p — 2560 x 1440
+4K — 3840 x 2160
+
+Capture rate 60 FPS
+
+Screen area requiring processing 20%
+
+Full-frame data rate Selected-region data rate
+
+0.88 GB/s 0.18 GB/s
+
+Full-frame processing
+
+———rrrrr eee
+Selected-region processing
+
+ed
+
+80% theoretical reduction in processed pixel volume
+
+This is a data-volume calculation, not a measured application speedup. Actual capture and inference overhead may
+remait

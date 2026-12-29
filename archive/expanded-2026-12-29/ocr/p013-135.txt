@@ -1,0 +1,43 @@
+Three Al Engines in
+
+Intel® Core™ Ultra processor
+
+The right balance of power and performance for building
+
+and deploying Al models with the OpenVINO™ toolkit
+
+cs
+
+Power Efficiency
+
+Fast Response
+
+High Throughput
+
+Ideal for sustained Al workloads:
+
+Ideal for low-latency
+
+Ideal for Al-accelerated digital
+
+and Al offload for battery life
+
+Al workloads
+
+content creation and gaming
+
+intel.
+
+intel
+
+intel
+
+Boe:
+
+CORE
+
+ARC
+
+ULTRA
+
+Intel, the intel logo, and intel Core ore trademarks of intel Corporation or its subsidiaries.

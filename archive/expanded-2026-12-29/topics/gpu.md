@@ -1,0 +1,96 @@
+# gpu · pages and figures ranked by matching lines
+
+- [012](../pages/012.md) TensorRT · Optimized neural network inference
+- [165](../pages/165.md) Tensor cores · Accelerated matrix operations · AI inference
+- [013](../pages/013.md) A04. NVIDIA hardware optical flow
+- [073](../pages/073.md) CUDA–Direct3D interoperability · GPU-resident desktop processing · CUDA documentation
+- [084](../pages/084.md) CUDA C++ · NVIDIA GPU computation
+- [164](../pages/164.md) SIMD / AVX · CUDA cores · Neural engines
+- [179](../pages/179.md) 1. NVIDIA ShadowPlay — how it actually works
+- [214](../pages/214.md) The first areas to address are NVIDIA hardware compatibility, Windows GPU recovery, real-time audio 
+- [011](../pages/011.md) A02. NVIDIA acceleration technology collection
+- [041](../pages/041.md) CUDA · GPU parallel computing · NVIDIA
+- [053](../pages/053.md) NVIDIA · Intel · AMD / other
+- [167](../pages/167.md) CUDA Graphs · Reduce repeated kernel submission overhead
+- [168](../pages/168.md) This could simplify GODVIEW's support for NVIDIA, Intel, AMD and Qualcomm hardware without maintaini
+- [173](../pages/173.md) NVIDIA hardware diagnostics
+- [180](../pages/180.md) NVIDIA's Capture SDK documentation explicitly states that NvFBC is deprecated on Windows 10 and newe
+- [181](../pages/181.md) MEMORY CONTROLLERS / VRAM
+- [231](../pages/231.md) VRAM · GPU-resident frames and model tensors
+- [003](../pages/003.md) NVIDIA Developer · GPU acceleration
+- [094](../pages/094.md) NVIDIA GPU architecture and tensor-core generations · Critical
+- [163](../pages/163.md) can do it. You can do absolutely everything. Try to find everything. Also anything that's related to
+- [178](../pages/178.md) GPU microarchitecture differences between NVIDIA generations, hardware support matrices, WDDM schedu
+- [182](../pages/182.md) NVIDIA confirms that NVENC and NVDEC operate on dedicated hardware separate from CUDA computation. T
+- [189](../pages/189.md) NVIDIA's own CUDA optimization methodology similarly emphasizes iterative assessment, optimization a
+- [190](../pages/190.md) NVIDIA capture compatibility · Verified documentation
+- [230](../pages/230.md) 1. NVIDIA ShadowPlay-inspired optimization
+- [236](../pages/236.md) GPU · Kernel fusion, asynchronous transfers, CUDA graphs, tensor acceleration
+- [016](../pages/016.md) CUDA Graphs · Reduces repeated GPU launch overhead
+- [017](../pages/017.md) NVIDIA reports approximately 30% performance improvement from CUDA Graphs in particular LLM benchmar
+- [020](../pages/020.md) Evaluate CPU, integrated GPU, discrete GPU, dedicated neural processing units, tensor cores, optical
+- [031](../pages/031.md) NVIDIA Parakeet · Speech recognition
+- [032](../pages/032.md) NVIDIA TensorRT · ONNX CUDA · Best measured NVIDIA inference
+- [039](../pages/039.md) NVIDIA Developer
+- [054](../pages/054.md) CUDA streams · Concurrent compatible GPU workloads
+- [066](../pages/066.md) TensorRT-LLM · NVIDIA-optimized LLM inference · GitHub
+- [070](../pages/070.md) For example, researching GPU acceleration does not mean simply finding CUDA and TensorRT. It means i
+- [074](../pages/074.md) Latency · VRAM · utilization · temperature
+- [126](../pages/126.md) Specialized CUDA and GPU engineering resources, lectures, kernel implementations, optimization techn
+- [166](../pages/166.md) NVIDIA's official best-practices guide emphasizes minimizing CPU-to-GPU transfers, keeping intermedi
+- [184](../pages/184.md) NVIDIA Model Optimizer is particularly relevant because it combines several advanced model-compressi
+- [220](../pages/220.md) Hardware consumption · CPU, GPU, RAM and VRAM
+- [p011-99](../figures/p011-99.md) NVIDIA Ada Lovelace architecture
+- [009](../pages/009.md) what I told you about the GPU, CPU, GPU acceleration, the NVIDIA Shadow, the AI NPU boost, you know?
+- [010](../pages/010.md) Windows ML provides a common framework for running AI inference across supported hardware from NVIDI
+- [014](../pages/014.md) Microsoft supports hardware-specific execution providers including Intel OpenVINO, AMD VitisAI, Qual
+- [015](../pages/015.md) CUDA C++ Best Practices
+- [026](../pages/026.md) CPU · GPU · NPU · CUDA · TensorRT
+- [028](../pages/028.md) Motion tracking · NVIDIA Optical Flow · OpenCV optical flow
+- [029](../pages/029.md) NVIDIA Optical Flow · Hardware-assisted motion analysis
+- [037](../pages/037.md) CPU, GPU, NPU, NVIDIA RTX, optical flow and memory efficiency.
+- [038](../pages/038.md) NVIDIA Research
+- [040](../pages/040.md) DXGI / WGC · CUDA / TensorRT
+- [050](../pages/050.md) TensorRT compatibility discussion
+- [057](../pages/057.md) TensorRT-LLM, llama.cpp, vLLM, MLC-LLM, ExecuTorch, OpenVINO GenAI, ONNX Runtime GenAI.
+- [063](../pages/063.md) Resources: OpenCV image pyramids, NVIDIA Variable Rate Shading.
+- [078](../pages/078.md) CUDA C++ · NVIDIA GPU kernels · NVIDIA
+- [080](../pages/080.md) CUDA C++ · HLSL · DirectML · SIMD
+- [085](../pages/085.md) NVIDIA NeMo · Speech and generative AI · GitHub
+- [089](../pages/089.md) NVCC · CUDA compilation · NVIDIA
+- [091](../pages/091.md) Evaluate modern C++, C#, Rust, C, Python, CUDA C++, HLSL, SIMD, native Windows APIs and heterogeneou
+- [093](../pages/093.md) NVIDIA dedicated hardware engines · Expanded
+- [111](../pages/111.md) DXGI + Direct3D textures + CUDA interoperability + TensorRT + optical flow.
+- [114](../pages/114.md) NVIDIA ShadowPlay-inspired capture and GPU texture processing.
+- [117](../pages/117.md) NVIDIA Optical Flow · Dedicated hardware motion estimation · NVIDIA SDK
+- [119](../pages/119.md) ByteTrack's original research reported approximately 30 FPS on an NVIDIA V100 GPU, with 80.3 MOTA, 7
+- [124](../pages/124.md) Hardware: NVIDIA capture and media engines, GPU scheduling, CPU architecture, NPU acceleration and s
+- [127](../pages/127.md) CUDA Handbook · GPU architecture and programming · Custom GPU computation
+- [131](../pages/131.md) NVIDIA Developer Forums · CUDA, GPU and driver problems
+- [144](../pages/144.md) NVIDIA GPU and NPU integration · Incomplete
+- [147](../pages/147.md) NVIDIA Robotics Research · Generalist embodied intelligence
+- [152](../pages/152.md) CUDA-only algorithm · Investigate HLSL, HIP or CPU implementation
+- [169](../pages/169.md) 7. NVIDIA ShadowPlay-inspired architecture
+- [170](../pages/170.md) Direct3D 12 video overview · NVIDIA Video Codec SDK · OBS Studio source code · FFmpeg · Sunshine str
+- [177](../pages/177.md) NVIDIA GPU architecture · Expanded
+- [183](../pages/183.md) NVIDIA CUDA Best Practices · GPU optimization methodology
+- [185](../pages/185.md) NVIDIA Model Optimizer · Model compression and acceleration
+- [186](../pages/186.md) models, allocating VRAM, coordinating concurrent tasks and deciding when additional reasoning is wor
+- [187](../pages/187.md) CPU, GPU, NPU, RAM and VRAM consumption.
+- [199](../pages/199.md) Hugging Face TRL · PEFT · Axolotl · Unsloth · LLaMA-Factory · Torchtune · DeepSpeed · NVIDIA NeMo · 
+- [205](../pages/205.md) NVIDIA NGC · Accelerated AI models and containers
+- [207](../pages/207.md) 12 NVIDIA Nemotron
+- [212](../pages/212.md) NVIDIA GPU architecture · Expanded
+- [218](../pages/218.md) 5. NVIDIA GPU failure recovery — Windows graphics engineering
+- [219](../pages/219.md) NVIDIA's Parakeet TDT 0.6B v3 model card establishes several important capabilities.   Hugging Face
+- [221](../pages/221.md) NVIDIA Nsight · GPU diagnostics
+- [222](../pages/222.md) GPU-004 · VRAM residency and contention · Outstanding
+- [224](../pages/224.md) Interactive VRAM budget simulator
+- [232](../pages/232.md) NVIDIA GPU · CUDA, TensorRT, DirectML
+- [243](../pages/243.md) 04-NVIDIA-and-ShadowPlay/
+- [244](../pages/244.md) Reported 5–10 FPS on RTX 3090 and 10–15 FPS on NVIDIA A100 hardware.
+- [254](../pages/254.md) NVIDIA and ShadowPlay-inspired engineering · Design established
+- [262](../pages/262.md) NVIDIA, CPU, GPU, NPU and Windows
+- [273](../pages/273.md) Hardware, NVIDIA and Windows optimization.
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-24](../figures/01-24.md) Detect available hardware → NVIDIA TensorRT or CUDA, Intel OpenVINO, AMD or other Windows ML → model

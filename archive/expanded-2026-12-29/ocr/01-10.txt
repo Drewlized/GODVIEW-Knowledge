@@ -1,0 +1,14 @@
+This is one of the more interesting technologies for GODVIEW's tracking system.
+
+Supported NVIDIA hardware contains specialized functionality for estimating pixel movement across
+successive frames. This can assist object tracking without running a full neural-network detector on every
+
+frame. (@ MMIDIADerion=)
+
+> >
+
+Frame 1 Frame 2 Frame 3
+
+Detect an object. estimate its movement in subsequent frames, and periodically revalidate its identity.
+
+NVIDIA documents performance of up to 150 FPS at 4K under its specified test conditions. This is an SDK

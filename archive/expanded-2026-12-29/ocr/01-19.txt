@@ -1,0 +1,19 @@
+We should preserve your existing audio-device requirements while making the communication architecture
+as responsive as possible.
+
+SELECTED WINDOWS INPUT
+
+WASAPI capture - format conversion
+
+Speech recognition Interruption detection
+Parakeet / alternative Voice activity / intent
+
+Intelligence and vi
+
+e synthes
+
+SELECTED WINDOWS OUTPUT
+
+No separate OBS, raw-microphone or noise-processing modes. Physical and virtual audio endpoints are handled
+consistently.
+

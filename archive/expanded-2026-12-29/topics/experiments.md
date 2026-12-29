@@ -1,0 +1,145 @@
+# experiments · pages and figures ranked by matching lines
+
+- [202](../pages/202.md) Original developer experiment
+- [251](../pages/251.md) Apply first-principles reasoning, cross-disciplinary knowledge transfer, comparative engineering, hy
+- [193](../pages/193.md) Curated AI Prompts · Prompt optimization and evaluation resources
+- [110](../pages/110.md) Optuna · Optimization experiments
+- [210](../pages/210.md) Agent endurance · METR task-horizon evaluations
+- [243](../pages/243.md) 14-Benchmarks-and-Evaluations/
+- [247](../pages/247.md) 3. Thirty advanced engineering hypotheses
+- [248](../pages/248.md) Boolean algebra · Deterministic permission validation
+- [067](../pages/067.md) Managing multiple AI experiments — December 2026
+- [089](../pages/089.md) SWE-bench · Real-world software engineering evaluation
+- [107](../pages/107.md) AlphaEvolve combines AI-generated programming ideas with automated evaluation and evolutionary searc
+- [113](../pages/113.md) Verification: independent correctness assessment, counterexample-guided refinement, semantic equival
+- [128](../pages/128.md) Evaluation toolkit · Scientific paper
+- [141](../pages/141.md) These are research leads. Implementing a conventional event-driven desktop pipeline is likely a more
+- [144](../pages/144.md) Separate established evidence, published experimental results, community recommendations, theoretica
+- [161](../pages/161.md) ISOLATED EVALUATION
+- [198](../pages/198.md) Spiking neural networks · Experimental energy-efficient computation
+- [204](../pages/204.md) evaluation and documented remaining uncertainties.
+- [205](../pages/205.md) Arena · Comparative human preference evaluations
+- [209](../pages/209.md) Additional evaluation when uncertainty or consequences justify it.
+- [213](../pages/213.md) Establish model evaluation criteria · Done
+- [244](../pages/244.md) Maintain a comprehensive, version-controlled research knowledge base containing source references, t
+- [253](../pages/253.md) High model confidence alone must never override permissions or target validation.
+- [254](../pages/254.md) Uncertainty Toolbox · Uncertainty evaluation
+- [258](../pages/258.md) Reliable computer control · Semantic targeting + state validation + formal invariants
+- [259](../pages/259.md) Continuous observation and validation
+- [006](../pages/006.md) Hierarchical reasoning · Task decomposition · Goal-oriented planning · Context engineering · Closed-
+- [007](../pages/007.md) Root-cause analysis · Empirical validation · Reproducible benchmarking · Differential testing · Inte
+- [017](../pages/017.md) Fast object recognition and localization. Licensing requires careful evaluation.
+- [018](../pages/018.md) OSWorld · Computer-use agent evaluation
+- [020](../pages/020.md) Precondition validation · Postcondition verification · Compensating actions · Human override · Bound
+- [029](../pages/029.md) Published ScreenSpot-Pro experiment, not a GODVIEW prediction.
+- [038](../pages/038.md) Candidate · Promising technology requiring evaluation
+- [043](../pages/043.md) These figures come from OpenAI's published evaluations against its previous computer-use system. The
+- [056](../pages/056.md) Permission and target validation
+- [086](../pages/086.md) However, the documentation currently labels this particular Runtime API experimental and unsuitable 
+- [090](../pages/090.md) Security · Input validation, sandboxing, memory safety, least privilege
+- [094](../pages/094.md) Experimental engineering approaches · Expanded
+- [098](../pages/098.md) APIs, compatibility, implementation details · Algorithms, experiments and benchmark results
+- [108](../pages/108.md) INDEPENDENT AUTOMATED EVALUATION
+- [109](../pages/109.md) Bayesian optimization · Select promising experiments efficiently
+- [111](../pages/111.md) Here are new engineering hypotheses that combine previously discovered technologies.
+- [119](../pages/119.md) MOT17 experiment · FPS · higher is better
+- [123](../pages/123.md) Object detection and tracking · Persistent visual awareness · Requires suitable training and validat
+- [124](../pages/124.md) Independent target validation
+- [130](../pages/130.md) Hugging Face Benchmarks · Community model evaluations
+- [133](../pages/133.md) Find scientific connections · Survey paper, related work, citation graph, ablation study
+- [139](../pages/139.md) Conceptual behavior tree with validation and recovery. User interruption remains independently avail
+- [148](../pages/148.md) GODVIEW could investigate a related method while retaining independent validation before every actio
+- [154](../pages/154.md) Investigate continuous observation, digital proprioception, persistent world modeling, structured ac
+- [160](../pages/160.md) Weights &amp; Biases · Experiment tracking
+- [191](../pages/191.md) harness engineering, automated prompt optimization, model fine-tuning and AI evaluation.
+- [195](../pages/195.md) Adversarial evaluation · Test difficult and misleading inputs
+- [203](../pages/203.md) GODVIEW-specific AI evaluations · Outstanding
+- [206](../pages/206.md) Epoch's index aggregates results across multiple evaluations. It does not establish which model is b
+- [207](../pages/207.md) Responsibility · Primary candidates · Evaluation priority
+- [226](../pages/226.md) NPU-001 documented compatibility constraints: Done. Specific model and hardware validation remains o
+- [237](../pages/237.md) AI agent security evaluation framework · Done
+- [238](../pages/238.md) Maintain independent security validation, user authority, cancellation, input ownership, data proven
+- [239](../pages/239.md) Engineering inference: Plausible explanations of how a capability could be implemented, which must b
+- [240](../pages/240.md) The following are engineering hypotheses and independently available techniques. I am not claiming t
+- [249](../pages/249.md) Correct and incorrect actions · Action validation
+- [261](../pages/261.md) Develop measurable engineering hypotheses, competing implementations, experimental prototypes and re
+- [263](../pages/263.md) experiments/
+- [265](../pages/265.md) Record new discoveries, engineering hypotheses, scientific references, alternative implementations, 
+- [270](../pages/270.md) Preserve all original research, conversations, discoveries, scientific references, engineering hypot
+- [274](../pages/274.md) including diagrams, interactive visualizations, engineering hypotheses, prompts and references.
+- [275](../pages/275.md) hypotheses.md
+- [277](../pages/277.md) Uncertainty management, evidence gathering and action validation.
+- [004](../pages/004.md) Validation · authorization · execution
+- [008](../pages/008.md) Require reproducible evidence, meaningful regression tests, independent validation where available a
+- [014](../pages/014.md) Our master directive should require hardware discovery, model compatibility validation, numerical ac
+- [022](../pages/022.md) control and real-time safety validation. · OpenAI +1
+- [026](../pages/026.md) ACTION VALIDATION
+- [030](../pages/030.md) Target selection · Semantic and visual validation
+- [033](../pages/033.md) Validation · 10 ms
+- [035](../pages/035.md) Skydive System Card · Fast computer-use safety evaluation
+- [037](../pages/037.md) We will also distinguish between technologies that are proven to work in GODVIEW, technologies that 
+- [039](../pages/039.md) These are research starting points. Individual articles, discussions, repositories and experiments w
+- [042](../pages/042.md) Real-time action monitoring, safeguards and computer-use evaluation.
+- [044](../pages/044.md) Local tracking · Track between full detection passes · Fewer expensive model evaluations
+- [047](../pages/047.md) VALIDATION AND PERMISSIONS
+- [058](../pages/058.md) From this point, our research must include conventional solutions, unconventional solutions, hybrid 
+- [059](../pages/059.md) semantic accessibility controls and visual interaction. It also supports grouped actions, compact st
+- [068](../pages/068.md) Research · Comparative evaluation, ablation studies, empirical validation, research saturation
+- [069](../pages/069.md) Experimental architectures · Expanded
+- [071](../pages/071.md) A09 · Experimental and creative approaches
+- [072](../pages/072.md) validation to catch missed events.
+- [077](../pages/077.md) Evidence status · Verified, candidate, experimental or rejected
+- [085](../pages/085.md) MLflow · Model and experiment tracking · MLflow
+- [091](../pages/091.md) Verification · Differential validation, regression isolation, reproducible builds, benchmark-driven 
+- [092](../pages/092.md) comparisons, interoperability costs, memory-safety trade-offs and alternative architecture experimen
+- [099](../pages/099.md) Permissions · validation · cancellation
+- [100](../pages/100.md) Creative and experimental approaches
+- [101](../pages/101.md) I will explicitly distinguish between expanded, thoroughly researched, provisionally saturated and e
+- [106](../pages/106.md) A production implementation would additionally require explicit buffer-lifetime rules, error handlin
+- [112](../pages/112.md) Automated experiment management · Preliminary
+- [114](../pages/114.md) Still missing measured language comparisons, compiler experiments and individual repository defect i
+- [118](../pages/118.md) TrackEval · Standardized tracking evaluation · GitHub
+- [132](../pages/132.md) Find innovative methods · State of the art, novel approach, experimental architecture
+- [134](../pages/134.md) We will retain the source directory, diagrams, engineering hypotheses, improvement calculators and i
+- [143](../pages/143.md) Scientific computing · Reproducible experiments · Verified performance improvements
+- [146](../pages/146.md) INDEPENDENT VALIDATION
+- [147](../pages/147.md) These are results from the original robotic manipulation experiments across 29 tasks, not Windows de
+- [150](../pages/150.md) Execute later with current-state validation
+- [153](../pages/153.md) VALIDATION AND FALLBACK LAYER
+- [155](../pages/155.md) GODVIEW designs, compatibility solutions and performance simulations are engineering hypotheses rath
+- [156](../pages/156.md) Proposed architecture. Predictions must never substitute for current-state validation.
+- [157](../pages/157.md) PyTorch World · Shared world-model experimentation interfaces · GitHub
+- [159](../pages/159.md) This is an unverified community measurement, but it identifies a useful benchmarking hypothesis.
+- [162](../pages/162.md) These are further discovery leads that require individual evaluation.
+- [165](../pages/165.md) RT cores · Accelerated ray-intersection operations · Experimental spatial simulation
+- [167](../pages/167.md) Autotuning · Experimentally select execution parameters
+- [169](../pages/169.md) An Intel NPU experiment could use the OpenVINO provider with the appropriate device selection, provi
+- [172](../pages/172.md) Action validation · Background indexing
+- [174](../pages/174.md) Model experimentation · MLflow, Optuna, TensorBoard
+- [178](../pages/178.md) Formal verification, fault injection, long-duration stability and independent engineering evaluation
+- [184](../pages/184.md) Consolidated optimization inventory. Some techniques overlap earlier research, and inclusion does no
+- [185](../pages/185.md) ACCURACY AND PERFORMANCE VALIDATION
+- [189](../pages/189.md) These are proposed engineering targets for future validation, not established application results.
+- [192](../pages/192.md) INDEPENDENT EVALUATION
+- [199](../pages/199.md) AI evaluations, applied engineering and failure analysis.
+- [208](../pages/208.md) INDEPENDENT VALIDATION AND USER CONTROL
+- [220](../pages/220.md) Measurement · Proposed evaluation
+- [221](../pages/221.md) event ordering, cancellation generations and state-version validation.
+- [223](../pages/223.md) Investigate dedicated hardware optical-flow acceleration with capability detection, semantic recogni
+- [225](../pages/225.md) Experimental hardware verification code
+- [227](../pages/227.md) P6 · Experimental learning · Isolated resource-limited execution
+- [235](../pages/235.md) Research closure SEC-001A: Done — threat model and established adversarial evaluation framework. Sec
+- [241](../pages/241.md) Prepare candidate actions in advance but execute only after fresh validation.
+- [242](../pages/242.md) Experimentally improve agent instructions through measured task outcomes.
+- [246](../pages/246.md) INDEPENDENT ACTION VALIDATION
+- [250](../pages/250.md) Security and independent validation · Design established
+- [255](../pages/255.md) Preserve all research findings, scientific references, model inventories, optimization techniques, a
+- [256](../pages/256.md) I can discuss publicly known advanced techniques, generate original engineering hypotheses and combi
+- [257](../pages/257.md) These results are from different experimental environments. They cannot be multiplied together to pr
+- [260](../pages/260.md) Independent engineering hypotheses · Can be developed
+- [262](../pages/262.md) Diagrams, designs and engineering hypotheses
+- [273](../pages/273.md) Scientific references, benchmarks and experimental ideas.
+- [276](../pages/276.md) 30 engineering hypotheses
+- [279](../pages/279.md) Engineering hypotheses · Saved
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [p056-594](../figures/p056-594.md) Windows agent evaluation

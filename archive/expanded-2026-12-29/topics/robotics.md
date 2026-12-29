@@ -1,0 +1,64 @@
+# robotics · pages and figures ranked by matching lines
+
+- [147](../pages/147.md) Model parameters · Robot training demonstrations
+- [145](../pages/145.md) We should study how robotic engineers build autonomous systems, how AI researchers develop intellige
+- [137](../pages/137.md) Underactuated Robotics · MIT control theory and robotics textbook
+- [154](../pages/154.md) ADVANCED AI, ROBOTICS AND INTELLIGENT SYSTEMS ENGINEERING MANDATE
+- [134](../pages/134.md) For this research continuation, I am expanding beyond conventional AI development into robotics, con
+- [144](../pages/144.md) Robotics and control theory · Newly expanded
+- [155](../pages/155.md) Robotics developer communities · Additional discussions investigated
+- [151](../pages/151.md) Robotics software engineering technology stacks
+- [186](../pages/186.md) 7. Robotics optimization — mathematical intelligence
+- [136](../pages/136.md) SENSOR FUSION
+- [211](../pages/211.md) AI Research at Berkeley · Robotics and machine learning
+- [143](../pages/143.md) Robotics · Closed-loop control · Verified computer interaction
+- [148](../pages/148.md) Robotics researchers have investigated generating short sequences of future actions instead of predi
+- [156](../pages/156.md) Meta's JEPA-WMs research provides model weights, training code and datasets for investigating predic
+- [256](../pages/256.md) There are entire branches of AI architecture, inference engineering, robotics, computational neurosc
+- [133](../pages/133.md) Investigate relevant techniques from game engines, robotics, computer vision, operating systems, hig
+- [139](../pages/139.md) Robotics systems frequently separate high-level planning from lower-level execution. Intel's robotic
+- [162](../pages/162.md) Investigate predictive world models, cognitive architectures, hierarchical memory, knowledge represe
+- [163](../pages/163.md) Phase 01 is not complete. This round added fresh research evidence concerning predictive world model
+- [178](../pages/178.md) Optimization about computer robots, AI, computers, optimization globally, about everything. Okay? Co
+- [189](../pages/189.md) Investigate and optimize GODVIEW across all relevant engineering layers, including algorithms, softw
+- [190](../pages/190.md) Robotics optimization libraries · New sources collected
+- [205](../pages/205.md) 1960–1979 · Symbolic AI and early robotics
+- [210](../pages/210.md) Robotics · LIBERO, RoboCasa, ManiSkill
+- [243](../pages/243.md) Useful specialized resources include MIT Computational Cognitive Science, Neuromatch, MIT Underactua
+- [250](../pages/250.md) Robotics-inspired computer control · Design established
+- [258](../pages/258.md) Predictive desktop understanding · World models + scene graphs + temporal reasoning
+- [261](../pages/261.md) continuous perception, multimodal intelligence, robotics, predictive control, memory systems, hardwa
+- [004](../pages/004.md) CONTEXT &amp; WORLD MODEL
+- [006](../pages/006.md) Feature extraction · Optical flow · Kalman filtering · Sensor fusion · Visual grounding · Occlusion 
+- [020](../pages/020.md) sensor fusion · Predictive state estimation · Motion-compensated tracking · Occlusion-aware reacquis
+- [026](../pages/026.md) LIVE WORLD MODEL
+- [047](../pages/047.md) SHARED WORLD MODEL
+- [116](../pages/116.md) LIVE DESKTOP WORLD MODEL
+- [135](../pages/135.md) Proposed digital robotics architecture
+- [146](../pages/146.md) OpenVLA is an open-source robotic manipulation research model that combines visual features from DIN
+- [149](../pages/149.md) Robotics frameworks such as robosuite already provide facilities for recording human demonstrations,
+- [152](../pages/152.md) Foxglove · Robotics data visualization concepts
+- [153](../pages/153.md) 03 Generalist robotic policies
+- [157](../pages/157.md) These models primarily address research environments, games or robotics. Their underlying principles
+- [170](../pages/170.md) DESKTOP WORLD MODEL · Optional
+- [176](../pages/176.md) Windows systems · Robotics / tracking
+- [196](../pages/196.md) Diffusion · Graph networks · World models
+- [198](../pages/198.md) World models · Prediction and planning
+- [202](../pages/202.md) learning, self-supervised learning, transfer learning, continual learning, neuro-symbolic reasoning 
+- [204](../pages/204.md) modern neural networks, specialized models, multimodal intelligence, robotics, computer control, sof
+- [207](../pages/207.md) Predictive intelligence · World models and temporal models · Prediction accuracy
+- [212](../pages/212.md) Robotics and control theory · Expanded
+- [213](../pages/213.md) networks, foundation models, multimodal systems, specialized intelligence, robotics, computer-use ag
+- [227](../pages/227.md) GODVIEW can benefit from techniques originally developed for industrial robotics, operating systems 
+- [236](../pages/236.md) Robotics · Feedback control, prediction, trajectory optimization
+- [242](../pages/242.md) Bayesian estimation · Confidence and sensor fusion
+- [244](../pages/244.md) I will use established computer science, artificial intelligence, robotics, mathematics and systems 
+- [245](../pages/245.md) Combining robotics, neuroscience-inspired computing, streaming AI, Windows engineering and hardware 
+- [248](../pages/248.md) Mathematics for Machine Learning · Stanford Convex Optimization · MIT Underactuated Robotics · The A
+- [254](../pages/254.md) Robotics and virtual hands · Design established
+- [257](../pages/257.md) 2026 robotics research
+- [273](../pages/273.md) Vision, tracking, robotics and virtual hands.
+- [274](../pages/274.md) Programming and robotics research · Full archive pending
+- [275](../pages/275.md) research/phase01-recovered- · Vision, tracking, hardware, Windows, robotics, audio, AI, programming 
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-20](../figures/01-20.md) - LIVE DESKTOP WORLD MODEL

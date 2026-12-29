@@ -1,0 +1,76 @@
+# controls · pages and figures ranked by matching lines
+
+- [029](../pages/029.md) improved their evaluated grounding performance from 18.9% to 48.1% using a guided visual-search appr
+- [226](../pages/226.md) Microsoft documents several important constraints for SendInput , the native Windows keyboard and mo
+- [227](../pages/227.md) SendInput documentation · Native input dispatch
+- [005](../pages/005.md) Visual grounding and semantic understanding.
+- [018](../pages/018.md) Windows UI Automation · Semantic interface interaction
+- [027](../pages/027.md) Mouse &amp; keys · Speech &amp; text · Visual guidance
+- [030](../pages/030.md) Proposed intelligent mouse-control sequence
+- [059](../pages/059.md) Native APIs · UI Automation · Live vision
+- [060](../pages/060.md) Locate an unfamiliar icon · General vision model · Specialized visual grounding
+- [072](../pages/072.md) UI Automation property and control-pattern caching
+- [095](../pages/095.md) Real-time visual grounding accuracy · Critical
+- [120](../pages/120.md) guided visual search substantially improved grounding accuracy over the best model in their initial 
+- [040](../pages/040.md) UI Automation · WASAPI / Parakeet
+- [043](../pages/043.md) One especially important discovery is that Skydive separates model speed from mouse and keyboard act
+- [051](../pages/051.md) UI Automation · windows · accessibility
+- [057](../pages/057.md) DINOv2, Grounding DINO, Florence-2, SAM 2, MobileSAM, CoTracker, LightGlue, SuperPoint.
+- [068](../pages/068.md) Intelligence · Mixture-of-experts, hierarchical planning, specialist routing, contextual grounding
+- [097](../pages/097.md) Accessibility and keyboard navigation · High
+- [116](../pages/116.md) Windows · monitors · UI Automation · DOM
+- [134](../pages/134.md) Advanced mouse movement and human-computer interaction research.
+- [01-20](../figures/01-20.md) - UI Automation · DOM
+- [01-22](../figures/01-22.md) Set-of-Marks
+- [001](../pages/001.md) Computer control · Reliable mouse, keyboard and application interaction
+- [002](../pages/002.md) Microsoft — Windows UI Automation
+- [003](../pages/003.md) FlaUI · Windows UI automation
+- [004](../pages/004.md) Mouse &amp; keyboard · Speech output · Apps &amp; APIs
+- [006](../pages/006.md) Feature extraction · Optical flow · Kalman filtering · Sensor fusion · Visual grounding · Occlusion 
+- [017](../pages/017.md) Grounding DINO
+- [020](../pages/020.md) semantic grounding
+- [022](../pages/022.md) computer, the things that he can see, or control a mouse, or everything, absolutely everything. We n
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [031](../pages/031.md) Windows SendInput · Windows UI Automation · FlaUI · Windows high-DPI development · Microsoft UFO · P
+- [034](../pages/034.md) ScreenSpot-Pro · Precise professional UI grounding
+- [037](../pages/037.md) Mouse, keyboard, navigation, precise interaction and action verification.
+- [041](../pages/041.md) UI Automation · Semantic Windows control · Microsoft
+- [042](../pages/042.md) SendInput · Keyboard and mouse input · Microsoft
+- [046](../pages/046.md) UI Automation and vision fusion · Improved interface recognition
+- [047](../pages/047.md) Native APIs · UIA · mouse · keyboard
+- [049](../pages/049.md) Local Set-of-Marks framework
+- [050](../pages/050.md) Set-of-Marks interface recognition
+- [052](../pages/052.md) OpenCV image processing · ImageHash · scikit-image · FAISS · Supervision · Set-of-Marks research
+- [061](../pages/061.md) grounding performance compared with existing models. · arxiv.org
+- [062](../pages/062.md) Research foundations: Windows UI Automation, Scene Graph research, SQLite, Microsoft HCU.
+- [064](../pages/064.md) Research resources: Windows UI Automation events, Reactive Extensions, .NET Channels.
+- [071](../pages/071.md) Microsoft documents that retrieving individual UI Automation properties separately incurs repeated c
+- [086](../pages/086.md) GODVIEW could potentially become more than an AI that sees the screen and controls the mouse. It cou
+- [088](../pages/088.md) Mouse and keyboard · Interactive editor assistance · Sensitive to UI changes
+- [093](../pages/093.md) Mouse and keyboard control · Expanded
+- [111](../pages/111.md) Windows UI Automation + OCR + persistent tracking + spatial indexing + event subscriptions.
+- [114](../pages/114.md) Advanced visual grounding, tracking and cursor control.
+- [117](../pages/117.md) Cursor tracking · Mouse location and movement
+- [121](../pages/121.md) mouse pointer. · Microsoft Learn
+- [122](../pages/122.md) Open-vocabulary detection · Grounding DINO
+- [125](../pages/125.md) Computer control: precise mouse algorithms, keyboard handling, Windows application automation, multi
+- [136](../pages/136.md) Mouse · keyboard · voice · overlays · APIs
+- [138](../pages/138.md) Virtual mouse movement comparison
+- [145](../pages/145.md) Kinematics · Mouse position and movement relationships
+- [146](../pages/146.md) Mouse · Keyboard · Native APIs
+- [150](../pages/150.md) Mouse · keyboard · voice · application state
+- [172](../pages/172.md) UI Automation · Semantic computer control
+- [207](../pages/207.md) Mouse target identification · GUI grounding models and UI Automation · Coordinate accuracy
+- [209](../pages/209.md) Speech, coding, visual grounding or tracking.
+- [210](../pages/210.md) Visual grounding · ScreenSpot, ScreenSpot-Pro
+- [228](../pages/228.md) An interrupted mouse drag must not leave GODVIEW-owned buttons held.
+- [235](../pages/235.md) User moves mouse during automated drag · User control takes priority
+- [257](../pages/257.md) GODVIEW application: dynamically correct planned mouse and keyboard operations when the desktop chan
+- [280](../pages/280.md) Press Ctrl + S on your keyboard.
+- [01-03](../figures/01-03.md) RT-DETR — real-time transformer detection. YOLO — recognition and localization, check license. Groun
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-08](../figures/01-08.md) ScreenSeekeR grounding
+- [01-17](../figures/01-17.md) ScreenSpot-Pro grounding
+- [01-18](../figures/01-18.md) Mouse control and verification
+- [01-23](../figures/01-23.md) 1 Screen acquisition (DXGI, WGC, GPU textures). 2 Change detection (dirty regions, motion, frame dif
+- [p017-192](../figures/p017-192.md) Grounding DINO example

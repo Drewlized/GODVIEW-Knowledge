@@ -1,0 +1,73 @@
+# archive · pages and figures ranked by matching lines
+
+- [274](../pages/274.md) I am keeping the research archive separate from the production application. Original information mus
+- [275](../pages/275.md) Rejected approaches and unresolved questions · Full archive pending
+- [279](../pages/279.md) Archive integrity checksums · Pending
+- [264](../pages/264.md) Loading the entire archive
+- [270](../pages/270.md) KNOWLEDGE PRESERVATION
+- [276](../pages/276.md) Lossless archive verification · Pending
+- [278](../pages/278.md) Visual material · Preservation status
+- [283](../pages/283.md) For an illustrative archive containing 1,000,000 tokens:
+- [265](../pages/265.md) Preserve all original research records. Never replace original material with compressed summaries.
+- [266](../pages/266.md) This is necessary to preserve the original messages, including material that may no longer be in my 
+- [277](../pages/277.md) Access for Astra and Luna
+- [267](../pages/267.md) Don't click Reset, Delete all, Archive all or Transfer account history. We don't need to change any 
+- [125](../pages/125.md) We will preserve the individual engineering mandates as we research. They will become building block
+- [251](../pages/251.md) Preserve verified findings and investigate failed hypotheses. Reject unsupported claims, fabricated 
+- [261](../pages/261.md) Preserve all findings in the GODVIEW technical knowledge library. Distinguish established methods, p
+- [263](../pages/263.md) 3. How Astra and Luna can access everything without wasting tokens
+- [268](../pages/268.md) Once we have the archive, we can organize everything into our private GitHub knowledge repository fo
+- [282](../pages/282.md) Preserve the original research screenshots.
+- [133](../pages/133.md) Investigate mainstream and lesser-known public technical resources, including scientific archives, i
+- [206](../pages/206.md) GPT-6.3 Astra · 175
+- [255](../pages/255.md) 6. Permanent research preservation requirement
+- [262](../pages/262.md) Layer 1 — Original archive
+- [269](../pages/269.md) need the GitHub archive.
+- [271](../pages/271.md) Stay logged into this account for now. Our priority is preserving this specific research conversatio
+- [273](../pages/273.md) The remaining challenge is obtaining the complete original conversation so that our archive is lossl
+- [280](../pages/280.md) File name: GODVIEW-Research-Archive
+- [284](../pages/284.md) What I preserved
+- [008](../pages/008.md) 10. Preserve verified improvements and document remaining limitations.
+- [045](../pages/045.md) Preservation: Retain working implementations unless replacements demonstrate superior results.
+- [142](../pages/142.md) 8. Additional hidden technical libraries and educational archives
+- [189](../pages/189.md) Recognition accuracy · Preserve or improve baseline
+- [229](../pages/229.md) Preserve the responsiveness of games, streaming applications and other user workloads through adapti
+- [243](../pages/243.md) 6. Preserving everything we discover
+- [272](../pages/272.md) The remaining important limitation is that moving this conversation into the project preserves acces
+- [005](../pages/005.md) We will preserve your existing audio requirements: GODVIEW should remain device-agnostic, accepting 
+- [009](../pages/009.md) Preserve verified functionality.
+- [016](../pages/016.md) Quantization-aware training · Helps preserve accuracy at lower precision
+- [017](../pages/017.md) DeepSORT · Object identity preservation
+- [021](../pages/021.md) Preserve authorized subsystem ownership, existing verified functionality, audio-device independence 
+- [031](../pages/031.md) We should preserve your existing audio-device requirements while making the communication architectu
+- [035](../pages/035.md) Confirm action outcomes, detect mistakes, recover safely and preserve human control.
+- [044](../pages/044.md) This is a promising way to reduce unnecessary AI requests while preserving intelligence.
+- [060](../pages/060.md) The creative opportunity is to preserve GODVIEW's human-like visual interaction while allowing it to
+- [080](../pages/080.md) Candidate architecture. Existing GODVIEW components should be preserved unless evidence supports a r
+- [088](../pages/088.md) Direct file editing · Precise authorized changes · Must preserve encoding and content
+- [091](../pages/091.md) Preserve verified functionality. Do not migrate working components without demonstrating a measurabl
+- [104](../pages/104.md) This is exactly the kind of engineering creativity you are describing: developers preserve useful re
+- [107](../pages/107.md) Versioned interfaces · Preserve compatibility during upgrades
+- [113](../pages/113.md) Preserve verified functionality. Reject modifications that merely satisfy incomplete tests while int
+- [117](../pages/117.md) ByteTrack · Detection association and identity preservation · GitHub
+- [126](../pages/126.md) Windows research archive · geoffchappell.com
+- [144](../pages/144.md) Do not claim research completeness without demonstrating practical saturation across the defined eng
+- [154](../pages/154.md) Preserve user authority, privacy, established functionality, licensing obligations and security boun
+- [161](../pages/161.md) This architecture separates learning, experimentation and production execution. That separation is i
+- [180](../pages/180.md) Event-triggered preservation · Retain relevant diagnostic events
+- [192](../pages/192.md) Preserve improvements and prevent regressions
+- [202](../pages/202.md) Preserve user authority, security, privacy, compatibility, licensing obligations and established fun
+- [213](../pages/213.md) Preserve all verified findings, rejected alternatives, source references, implementation opportuniti
+- [216](../pages/216.md) Virtual cable temporarily unavailable · Preserve its selected endpoint identity
+- [218](../pages/218.md) Preserve microphone capture throughout the interruption.
+- [221](../pages/221.md) ISCA Archive · Scientific speech-processing papers
+- [223](../pages/223.md) Preserve explicitly selected audio endpoint identities across disconnection, reconfiguration and rec
+- [224](../pages/224.md) ALWAYS PRESERVE USER CONTROL
+- [227](../pages/227.md) Deadline propagation · Preserve latency budgets across subsystems
+- [236](../pages/236.md) Model loading fails · Existing functionality preserved
+- [238](../pages/238.md) The final master specification must preserve that distinction so engineering workers can act on the 
+- [241](../pages/241.md) Regarding GPT-Ada, GPT-6.3 Astra, Claude, Gemini and other advanced models, there are several archit
+- [244](../pages/244.md) Preserve user authority, privacy, security, licensing compliance and established functionality throu
+- [248](../pages/248.md) Mathematics for Machine Learning · Stanford Convex Optimization · MIT Underactuated Robotics · The A
+- [281](../pages/281.md) 29 files are now committed. The original archive remains incomplete. Keep the original conversation 
+- [285](../pages/285.md) The available PDF research is preserved and verified. Phase 1 remains open until we recover the outs

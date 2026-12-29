@@ -1,0 +1,42 @@
+# capture · pages and figures ranked by matching lines
+
+- [218](../pages/218.md) DXGI_ERROR_ACCESS_LOST · Recreate desktop duplication interface
+- [012](../pages/012.md) A03. NVIDIA ShadowPlay — researching its underlying technology
+- [179](../pages/179.md) 1. NVIDIA ShadowPlay — how it actually works
+- [014](../pages/014.md) Microsoft Desktop Duplication API
+- [180](../pages/180.md) ShadowPlay principle · GODVIEW application
+- [230](../pages/230.md) 1. NVIDIA ShadowPlay-inspired optimization
+- [051](../pages/051.md) DXGI · WGC · GPU textures
+- [094](../pages/094.md) ShadowPlay-inspired capture alternatives · Critical
+- [169](../pages/169.md) 7. NVIDIA ShadowPlay-inspired architecture
+- [182](../pages/182.md) NVENC · Dedicated video compression
+- [224](../pages/224.md) DXGI_MEMORY_SEGMENT_GROUP_LOCAL · Monitor local graphics memory
+- [002](../pages/002.md) Microsoft — Desktop Duplication API
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [028](../pages/028.md) Screen capture · DXGI Desktop Duplication · Windows Graphics Capture
+- [029](../pages/029.md) Change detection · DXGI dirty rectangles · Image comparison
+- [040](../pages/040.md) DXGI / WGC · CUDA / TensorRT
+- [041](../pages/041.md) Desktop Duplication · GPU-accessible desktop frames · Microsoft
+- [064](../pages/064.md) DXGI · Modern desktop acquisition · Microsoft
+- [080](../pages/080.md) Win32 · COM · WinRT · WASAPI · DXGI
+- [104](../pages/104.md) X11 / Wayland capture · DXGI or Windows Graphics Capture
+- [105](../pages/105.md) godview_native PRIVATE d3d11 dxgi
+- [111](../pages/111.md) DXGI + Direct3D textures + CUDA interoperability + TensorRT + optical flow.
+- [114](../pages/114.md) NVIDIA ShadowPlay-inspired capture and GPU texture processing.
+- [116](../pages/116.md) Dirty regions · motion · window events
+- [121](../pages/121.md) Microsoft's Desktop Duplication API provides GPU-resident frames together with information about cha
+- [165](../pages/165.md) NVENC · Hardware video encoding · Efficient authorized screen streaming
+- [170](../pages/170.md) Recognition · Optical flow · NVENC / D3D12
+- [172](../pages/172.md) DXGI · Graphics adapters and capture
+- [178](../pages/178.md) GODVIEW — Phase 01A: Extreme optimization, NVIDIA ShadowPlay and performance engineering
+- [181](../pages/181.md) NVENC
+- [189](../pages/189.md) Investigate NVIDIA ShadowPlay-inspired capture principles, dedicated hardware video engines, GPU-res
+- [190](../pages/190.md) ShadowPlay engineering principles · Expanded
+- [212](../pages/212.md) ShadowPlay-inspired capture · Expanded
+- [238](../pages/238.md) Investigate ShadowPlay-inspired GPU-resident capture architectures, dedicated hardware encoding and 
+- [243](../pages/243.md) 04-NVIDIA-and-ShadowPlay/
+- [254](../pages/254.md) NVIDIA and ShadowPlay-inspired engineering · Design established
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-20](../figures/01-20.md) - Dirty regions · motion · window events
+- [01-23](../figures/01-23.md) 1 Screen acquisition (DXGI, WGC, GPU textures). 2 Change detection (dirty regions, motion, frame dif
+- [p012-103](../figures/p012-103.md) ShadowPlay context. Instant Replay off. Record recording. Broadcast not broadcasting. Gallery. Recor

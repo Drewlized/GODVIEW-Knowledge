@@ -1,0 +1,59 @@
+,
+
+ca
+
+\, Questions for
+
+Task request / User Interaction
+
+a
+
+' clarification
+
+Task Decomposition
+
+HostAgent Application Lifecycle Management
+
+AppAgent Instantiation
+
+Task Scheduling and Control
+
+Subtask ra
+
+\Completion /’
+
+& Message',
+
+’
+
+1
+
+Results
+
+\
+
+5
+
+re
+
+“a
+
+~e
+
+“a
+
+“_*
+
+2
+
+a
+
+“_*
+
+Subtask
+
+Completion
+
+Windows Applications
+
+Figure 2. An overview of the architecture of UFO.

@@ -1,0 +1,31 @@
+The virtual hands should be an independent execution subsystem, not just a language model generating
+mouse coordinates.
+
+Proposed intelligent mouse-control sequence
+
+eee
+a
+td]
+ay
+=a Verified target
+g
+
+* 1 2 1
+
+te] a ‘ sly :
+
+7 1 i
+
+1 i
+
+1 Understand the user's requested operation.
+Locate the correct application and interface element.
+
+Validate current coordinates and target state.
+
+Row oN
+
+Execute with configurable cursor movement speed.
+
+5 Observe the result and verify successful completion.
+

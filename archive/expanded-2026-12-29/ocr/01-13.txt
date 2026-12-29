@@ -1,0 +1,3 @@
+Input | FaceTime HD Camera (C4... v
+
+Inference time (ms): 19.1

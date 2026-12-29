@@ -1,0 +1,76 @@
+# cpu-npu · pages and figures ranked by matching lines
+
+- [232](../pages/232.md) 2. AMD Ryzen AI — heterogeneous acceleration
+- [225](../pages/225.md) 2. Intel AI Boost and NPU compatibility
+- [169](../pages/169.md) Intel OpenVINO
+- [013](../pages/013.md) A05. NPU acceleration and AI Boost
+- [032](../pages/032.md) NPU · Dedicated engines
+- [168](../pages/168.md) TensorRT RTX · OpenVINO · Vitis AI
+- [171](../pages/171.md) SIMD · Process multiple data values simultaneously
+- [010](../pages/010.md) CPU, GPU, NPU and memory requirements.
+- [229](../pages/229.md) NPU-001
+- [236](../pages/236.md) CPU · SIMD, vectorization, PGO, cache locality, parallelism
+- [237](../pages/237.md) Intel NPU documented constraints · Done
+- [014](../pages/014.md) Microsoft supports hardware-specific execution providers including Intel OpenVINO, AMD VitisAI, Qual
+- [020](../pages/020.md) · Double buffering · Triple buffering · SIMD vectorization · Cache-efficient data layouts · Lock-fre
+- [040](../pages/040.md) OCR / OmniParser · CPU / SIMD
+- [041](../pages/041.md) OpenVINO · Intel CPU, GPU and NPU inference · Intel
+- [053](../pages/053.md) TensorRT / CUDA · OpenVINO · Windows ML
+- [080](../pages/080.md) CUDA C++ · HLSL · DirectML · SIMD
+- [081](../pages/081.md) SIMD intrinsics · Parallel CPU calculations
+- [094](../pages/094.md) Intel AI Boost and AMD Ryzen AI NPU comparisons · Critical
+- [114](../pages/114.md) Still missing detailed NPU, GPU scheduling, video-engine and CPU architecture comparisons.
+- [164](../pages/164.md) CPU · GPU · NPU
+- [175](../pages/175.md) NPU
+- [222](../pages/222.md) NPU-001 · Intel AI Boost model compatibility · Outstanding
+- [226](../pages/226.md) Selecting an NPU execution provider does not prove that the entire model executes on the NPU. GODVIE
+- [230](../pages/230.md) AMD Ryzen AI deployment · Open
+- [006](../pages/006.md) Hardware acceleration · GPU offloading · SIMD vectorization · Parallel execution · Asynchronous proc
+- [009](../pages/009.md) what I told you about the GPU, CPU, GPU acceleration, the NVIDIA Shadow, the AI NPU boost, you know?
+- [011](../pages/011.md) CPU · GPU · NPU
+- [018](../pages/018.md) SIMD vectorization · .NET hardware intrinsics
+- [021](../pages/021.md) Your exact CPU, GPU, RAM capacity and whether your processor includes an NPU or Intel AI Boost.
+- [026](../pages/026.md) CPU · GPU · NPU · CUDA · TensorRT
+- [028](../pages/028.md) NPU workload acceleration · Not disclosed · P1
+- [035](../pages/035.md) 06 · GPU, CPU and NPU acceleration
+- [037](../pages/037.md) CPU, GPU, NPU, NVIDIA RTX, optical flow and memory efficiency.
+- [044](../pages/044.md) NPU offloading · Move compatible background inference · Potentially lower CPU/GPU contention
+- [057](../pages/057.md) TensorRT-LLM, llama.cpp, vLLM, MLC-LLM, ExecuTorch, OpenVINO GenAI, ONNX Runtime GenAI.
+- [066](../pages/066.md) OpenVINO GenAI · Intel-oriented inference · GitHub
+- [068](../pages/068.md) NPU acceleration · Expanded
+- [070](../pages/070.md) 03 NPU acceleration
+- [071](../pages/071.md) A14 · CPU, GPU, NPU and memory consumption
+- [074](../pages/074.md) CPU · GPU · NPU · ENGINES
+- [082](../pages/082.md) System.Numerics.Vector · SIMD computation
+- [083](../pages/083.md) CPU · GPU · NPU · WINDOWS APIs
+- [086](../pages/086.md) Microsoft also documents a Windows ML Runtime API capable of composing model pipelines and selecting
+- [091](../pages/091.md) Evaluate modern C++, C#, Rust, C, Python, CUDA C++, HLSL, SIMD, native Windows APIs and heterogeneou
+- [093](../pages/093.md) NPU acceleration · Preliminary
+- [097](../pages/097.md) CPU, GPU, NPU and memory consumption · Critical
+- [099](../pages/099.md) CPU · GPU · NPU · testing · security · diagnostics
+- [111](../pages/111.md) CPU scheduling + GPU inference + compatible NPU models + resource telemetry.
+- [124](../pages/124.md) Hardware: NVIDIA capture and media engines, GPU scheduling, CPU architecture, NPU acceleration and s
+- [126](../pages/126.md) uops.info · Measured CPU instruction performance · SIMD and hot-path optimization
+- [131](../pages/131.md) Intel Community · CPU and NPU development
+- [133](../pages/133.md) NPU programming communities and hardware-specific implementation guides.
+- [144](../pages/144.md) NVIDIA GPU and NPU integration · Incomplete
+- [151](../pages/151.md) GPU utilization · NPU utilization
+- [155](../pages/155.md) GPU and NPU acceleration of intelligent systems.
+- [162](../pages/162.md) 2 · GPU, CPU, NPU and hardware interoperability
+- [174](../pages/174.md) 12. Creative hardware combination — simultaneous CPU, GPU and NPU
+- [177](../pages/177.md) NPU model compatibility · Preliminary
+- [178](../pages/178.md) Intel AI Boost and AMD Ryzen AI model conversion, unsupported operators and actual NPU benchmarks.
+- [187](../pages/187.md) CPU, GPU, NPU, RAM and VRAM consumption.
+- [189](../pages/189.md) execution, GPU execution, NPU acceleration, memory management, Windows internals, networking, graphi
+- [203](../pages/203.md) interpretability, hallucination prevention, uncertainty calibration, formal reasoning, distributed t
+- [207](../pages/207.md) Background classification · Lightweight CPU/NPU models · Resource efficiency
+- [212](../pages/212.md) NPU acceleration · Preliminary
+- [223](../pages/223.md) GODVIEW — Research continuation: GPU resource management, NPU acceleration and Windows control
+- [228](../pages/228.md) Intel NPU Acceleration Library · NPU implementation research
+- [246](../pages/246.md) CPU · GPU · NPU · specialist models
+- [258](../pages/258.md) Gaming-compatible AI · GPU budgeting + NPU offloading + adaptive inference
+- [262](../pages/262.md) NVIDIA, CPU, GPU, NPU and Windows
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-24](../figures/01-24.md) Detect available hardware → NVIDIA TensorRT or CUDA, Intel OpenVINO, AMD or other Windows ML → model
+- [p010-85](../figures/p010-85.md) ONNX Model → Windows ML → NPUs, GPUs, CPUs.
+- [p013-135](../figures/p013-135.md) OpenVINO toolkit. NPU power efficiency for sustained AI workloads and battery life. CPU fast respons

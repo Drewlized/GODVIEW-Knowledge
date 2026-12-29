@@ -1,0 +1,13 @@
+eee ee ee ee ee a eae Pe ee ee ee | ok ee oe
+difficult for visual Al. Its researchers improved their evaluated grounding performance from 18.9% to 48.1%
+using a guided visual-search approach. (@=358
+
+Published visual grounding research
+
+Original best evaluated model 18.9%
+Cascaded visual search 48.1%
+
+Published ScreenSpot-Pro experiment, not a GODVIEW prediction.
+
+This suggests a potentially valuable approach: identify the general region first, then examine a smaller,
+higher-resolution area to locate the precise control.

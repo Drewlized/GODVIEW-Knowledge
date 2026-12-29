@@ -1,0 +1,83 @@
+# audio · pages and figures ranked by matching lines
+
+- [031](../pages/031.md) 6. GODVIEW's voice and hearing
+- [042](../pages/042.md) Speech and real-time communication
+- [220](../pages/220.md) Parakeet TDT v2 · English transcription
+- [217](../pages/217.md) 3. Speech recognition — native C# integration
+- [096](../pages/096.md) E. Audio, ears and voice
+- [221](../pages/221.md) Kaldi · Speech-recognition algorithms
+- [003](../pages/003.md) Whisper · Speech recognition
+- [040](../pages/040.md) UI Automation · WASAPI / Parakeet
+- [055](../pages/055.md) The official product announcement also establishes support for visual annotations, voice and typed i
+- [222](../pages/222.md) Device-dependent WASAPI buffer selection
+- [002](../pages/002.md) Multimodal intelligence · Combining vision, speech, context and actions
+- [004](../pages/004.md) Screen &amp; objects · Voice &amp; audio · System state
+- [005](../pages/005.md) Hearing and speech
+- [007](../pages/007.md) Speech recognition · Word error rate
+- [027](../pages/027.md) HANDS · VOICE · OVERLAY
+- [099](../pages/099.md) Voice · text · gestures · user override
+- [169](../pages/169.md) Voice activity detection · High
+- [216](../pages/216.md) USB microphone disconnected · Mark selected endpoint unavailable
+- [001](../pages/001.md) Voice recognition · Accurate, low-latency speech transcription
+- [021](../pages/021.md) High-accuracy speech recognition and Parakeet acceleration
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [032](../pages/032.md) Local speech playback interruption · 150 ms · 75 ms
+- [034](../pages/034.md) LibriSpeech · Speech recognition accuracy
+- [035](../pages/035.md) Understand continuous natural speech, recognize corrections and respond to interruptions.
+- [036](../pages/036.md) 11 · Speech recognition and audio
+- [037](../pages/037.md) 07 · Audio, speech and communication
+- [069](../pages/069.md) Speech recognition · Preliminary
+- [093](../pages/093.md) Speech recognition · Preliminary
+- [104](../pages/104.md) A speech-recognition model requiring a different inference runtime.
+- [114](../pages/114.md) Audio and voice
+- [205](../pages/205.md) Deep Blue, LSTM, support vector machines, random forests and statistical speech recognition.
+- [207](../pages/207.md) Speech recognition · Parakeet, Whisper, Zipformer · WER and latency
+- [208](../pages/208.md) Vision · speech · user commands · system state
+- [210](../pages/210.md) Speech recognition · LibriSpeech, FLEURS, Common Voice
+- [219](../pages/219.md) 6. Parakeet speech recognition — model-specific investigation
+- [229](../pages/229.md) WASAPI buffer-period selection
+- [237](../pages/237.md) WASAPI buffer selection · Done
+- [249](../pages/249.md) Speech and application vocabulary · Recognition accuracy
+- [277](../pages/277.md) Audio and speech architecture
+- [008](../pages/008.md) Continuously improve visual perception, object tracking, spatial awareness, semantic interface under
+- [012](../pages/012.md) NVIDIA NeMo · Speech and multimodal AI research
+- [013](../pages/013.md) Voice activity detection · Efficient background listening
+- [043](../pages/043.md) Mouse · keyboard · overlay · voice
+- [080](../pages/080.md) Win32 · COM · WinRT · WASAPI · DXGI
+- [085](../pages/085.md) NVIDIA NeMo · Speech and generative AI · GitHub
+- [097](../pages/097.md) Speech recognition word error rate · Critical
+- [124](../pages/124.md) Audio: streaming Parakeet alternatives, speech synthesis, microphone recovery, voice interruption an
+- [126](../pages/126.md) 550+ AI developer resources · Local models, inference APIs, speech, coding tools, agents and retriev
+- [134](../pages/134.md) Auditory sensors · Microphone and audio endpoints
+- [136](../pages/136.md) Mouse · keyboard · voice · overlays · APIs
+- [140](../pages/140.md) Potential event sources include window changes, newly visible controls, cursor movement, speech onse
+- [141](../pages/141.md) This is directly relevant to GODVIEW's microphone capture, voice playback and interruption responsiv
+- [142](../pages/142.md) These tools could help us determine whether GODVIEW is interfering with games, desktop rendering, vo
+- [143](../pages/143.md) Telecommunications · Jitter management · Real-time voice streaming
+- [144](../pages/144.md) Speech recognition and synthesis · Incomplete
+- [150](../pages/150.md) Mouse · keyboard · voice · application state
+- [155](../pages/155.md) Multimodal speech, vision and action synchronization.
+- [157](../pages/157.md) Predict upcoming audio processing needs · Streaming speech-state analysis
+- [162](../pages/162.md) 3 · Speech recognition, synthesis and interruption
+- [172](../pages/172.md) WASAPI · Audio endpoint capture and playback
+- [178](../pages/178.md) Real-time audio capture, Parakeet speech recognition, voice synthesis and interruption.
+- [197](../pages/197.md) Multi-modal learning · Combine speech, vision and actions
+- [204](../pages/204.md) modern neural networks, specialized models, multimodal intelligence, robotics, computer control, sof
+- [209](../pages/209.md) Speech, coding, visual grounding or tracking.
+- [212](../pages/212.md) Speech and audio intelligence · Preliminary
+- [215](../pages/215.md) Microsoft's WASAPI documentation provides an explicit recovery strategy for applications using a use
+- [218](../pages/218.md) Preserve microphone capture throughout the interruption.
+- [223](../pages/223.md) Investigate low-latency streaming speech recognition, native runtime integration, independent audio 
+- [228](../pages/228.md) A disconnected microphone must not silently change to another selected device.
+- [230](../pages/230.md) Comparative speech model benchmarks · Open
+- [233](../pages/233.md) GODVIEW should avoid treating all network messages as equally important. A delayed video frame, a sp
+- [234](../pages/234.md) User speech
+- [235](../pages/235.md) Microphone disconnects during recognition · Controlled endpoint recovery
+- [238](../pages/238.md) Optimize continuous visual awareness, speech recognition, voice generation, multimodal synchronizati
+- [240](../pages/240.md) Native multimodal fusion · Associate speech, images and temporal information
+- [243](../pages/243.md) 09-Audio-and-Speech/
+- [246](../pages/246.md) Virtual hands · Voice · Software tools
+- [255](../pages/255.md) Speech recognition and voice synthesis comparisons · Investigating
+- [273](../pages/273.md) Audio and speech engineering.
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-19](../figures/01-19.md) Selected Windows input → WASAPI capture and format conversion → parallel speech recognition (Parakee

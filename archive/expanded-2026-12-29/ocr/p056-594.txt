@@ -1,0 +1,27 @@
+a Azure Machine Learning resource
+
+Workers
+
+A Azure Linux compute instances
+
+Docker container
+
+mmm Azure storage
+
+im Windows VM
+
+=== account blobs
+
+Windows 11
+
+snapshot (30GB)
+
+commands
+
+observations
+
+[om Agent
+
+Logs
+
+= Evaluator

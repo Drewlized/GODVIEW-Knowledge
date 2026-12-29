@@ -1,8 +1,19 @@
 {
-  "version": 3,
+  "version": 4,
   "status": "incomplete",
   "entrypoint": "START_HERE.md",
   "records": [
+    {
+      "id": "expanded",
+      "path": "archive/expanded-2026-12-29/README.md",
+      "default": true,
+      "pages": 285,
+      "figures": 47,
+      "topics": 16,
+      "urls": 878,
+      "search": "archive/expanded-2026-12-29/find.py",
+      "gaps": "archive/expanded-2026-12-29/COVERAGE.md"
+    },
     {
       "id": "visuals",
       "path": "archive/visuals-2026-12-29/README.md",

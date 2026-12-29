@@ -1,0 +1,69 @@
+NVIDIA ADA LOVELACE ARCHITECTURE
+
+Designed to deliver outstanding Graphics, Al and Compute performance
+
+CUDA Core
+
+New Streaming Multiprocessors
+
+Up to 2X Performance
+
+2X Ray-Triangle Intersection
+
+& 2X Power Efficiency
+
+\
+
+|
+
+\ }
+
+‘|
+
+|
+
+|
+
+\
+
+|
+
+|
+
+|
+
+|
+
+}
+
+}
+
+|
+
+|
+
+}
+
+yy
+
+AI/ML
+
+Video
+
+4th-Gen Tensor Cores
+
+3x Encode & 2x Decode Engines
+
+4 JPEG Decoders
+
+New Transformer Engine for LLM
+
+AV1 Encode & Decode
+
+Advanced Features
+
+DLSS 3.0} 2-4X Performance Increase
+
+Up to 12X{Larger L2 Cache]
+
+Shader Execution Reordering

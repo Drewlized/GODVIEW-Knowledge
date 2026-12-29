@@ -1,0 +1,83 @@
+# prompts · pages and figures ranked by matching lines
+
+- [202](../pages/202.md) Automatic prompt evolution
+- [193](../pages/193.md) Awesome Prompt Engineering · Papers, frameworks and tools
+- [191](../pages/191.md) The professional GitHub repositories you are describing generally fall into several disciplines: pro
+- [009](../pages/009.md) Prompt research
+- [001](../pages/001.md) you know, we need to make, like, a huge prompt, very professional. You need to find words. Don't wor
+- [098](../pages/098.md) J. Prompt engineering and autonomous development
+- [125](../pages/125.md) Security: permission architecture, prompt injection defense, privacy, dependency licensing and sandb
+- [192](../pages/192.md) Master prompt and subsystem mandates
+- [195](../pages/195.md) 6. Complete advanced prompting methodology map
+- [038](../pages/038.md) 11 · Advanced prompt and context engineering
+- [262](../pages/262.md) Complete conversations, original research, prompts, diagrams and references. Preserve without summar
+- [271](../pages/271.md) I see the GODVIEW Research Prompt conversation, but your sidebar says No projects.
+- [007](../pages/007.md) Our master prompt should explicitly prevent unnecessary overengineering, fabricated verification, su
+- [020](../pages/020.md) Research collection G — New master-prompt terminology
+- [077](../pages/077.md) Master prompt · Exact engineering requirement derived from research
+- [203](../pages/203.md) Prompt engineering GitHub repositories · Expanded
+- [274](../pages/274.md) including diagrams, interactive visualizations, engineering hypotheses, prompts and references.
+- [276](../pages/276.md) All original master prompts · Pending
+- [002](../pages/002.md) Prompt engineering · Precise, comprehensive AI engineering instructions
+- [005](../pages/005.md) This is where we begin gathering the professional terminology you want incorporated into the ultimat
+- [008](../pages/008.md) DIRECTIVE
+- [010](../pages/010.md) We are going to expand this far beyond ordinary prompt engineering. The ultimate objective is to giv
+- [036](../pages/036.md) We should keep expanding this same blueprint rather than creating disconnected prompts. Every subseq
+- [045](../pages/045.md) 11 — Prompt engineering · Initial terminology collected
+- [068](../pages/068.md) Discovery 010 — Expanded engineering terminology
+- [091](../pages/091.md) 17. New terminology for the final master prompt
+- [113](../pages/113.md) 13. New professional terminology for the master prompt
+- [115](../pages/115.md) have to make the prompts yet. The prompts needs to be at the end. Come on.
+- [133](../pages/133.md) 9. Additional master-prompt component — research discovery mandate
+- [134](../pages/134.md) We will retain the source directory, diagrams, engineering hypotheses, improvement calculators and i
+- [190](../pages/190.md) The individual engineering mandates will remain part of our eventual unified master prompt.
+- [196](../pages/196.md) hinder performance. It also recommends evaluating prompt changes against representative examples. · 
+- [222](../pages/222.md) SEC-001 · Prompt injection and action security · Outstanding
+- [230](../pages/230.md) Prompt injection prevention · Open
+- [243](../pages/243.md) 11-Prompt-Engineering/
+- [250](../pages/250.md) Prompt and context optimization · Design established
+- [261](../pages/261.md) 7. Additional master-prompt component
+- [003](../pages/003.md) Reddit — PromptEngineering · Prompting techniques
+- [011](../pages/011.md) Technical terminology for our prompt: Heterogeneous computing, hardware-aware inference, dynamic exe
+- [014](../pages/014.md) Our master directive should require hardware discovery, model compatibility validation, numerical ac
+- [021](../pages/021.md) Advanced prompt engineering and context engineering
+- [022](../pages/022.md) Ultimately, I want our master prompt to function as an entire professional engineering specification
+- [024](../pages/024.md) This establishes an important principle for our engineering directive: optimize the entire perceptio
+- [035](../pages/035.md) 12. The consolidated master prompt structure
+- [037](../pages/037.md) Websites, repositories, research papers, documentation, Reddit and engineering terminology.
+- [039](../pages/039.md) Reddit — Prompt Engineering
+- [057](../pages/057.md) New engineering terminology for the final master prompt
+- [066](../pages/066.md) Prompt caching · Avoid repeated processing
+- [069](../pages/069.md) Prompt engineering · Preliminary
+- [075](../pages/075.md) Visual prompt injection defense · OWASP GenAI Security
+- [076](../pages/076.md) I propose requiring at least three independent search passes with substantially different terminolog
+- [094](../pages/094.md) Prompt and context engineering · Preliminary
+- [097](../pages/097.md) Visual prompt injection resistance · Critical
+- [132](../pages/132.md) Discovery objective · Search terminology
+- [143](../pages/143.md) 10. Additional master-prompt component
+- [144](../pages/144.md) We still have meaningful information to discover. We are not moving to Phase 02 or assembling the fi
+- [154](../pages/154.md) 11. Additional master-prompt component
+- [155](../pages/155.md) The final master prompt remains reserved for the end of the research process.
+- [159](../pages/159.md) the prompt.
+- [162](../pages/162.md) 9. Additional master-prompt component
+- [177](../pages/177.md) 14. Additional master-prompt component
+- [178](../pages/178.md) The final master prompt is still reserved for the end.
+- [189](../pages/189.md) 12. Additional master-prompt component
+- [194](../pages/194.md) This is the type of specialized terminology collection you requested. These words communicate specif
+- [198](../pages/198.md) Improve prompts, constraints, examples and output formats.
+- [199](../pages/199.md) models through prompting.
+- [200](../pages/200.md) Anthropic's research explains why advanced AI agents require more than well-written prompts. The ent
+- [201](../pages/201.md) OpenAI — Prompt engineering
+- [211](../pages/211.md) Prompt and context engineering · Expanded
+- [213](../pages/213.md) 14. Additional master-prompt component
+- [214](../pages/214.md) domains. The final master prompt remains reserved for the end.
+- [229](../pages/229.md) 8. Additional master-prompt component
+- [251](../pages/251.md) hypotheses, alternative implementations, optimization techniques, source references and individual m
+- [255](../pages/255.md) Prompt and context engineering · Design established
+- [260](../pages/260.md) 5. More specialized research terminology
+- [264](../pages/264.md) This would become part of AGENTS.md .
+- [266](../pages/266.md) Preserve all master-prompt components
+- [270](../pages/270.md) Preserve all original research, conversations, discoveries, scientific references, engineering hypot
+- [273](../pages/273.md) Engineering directives and master prompts.
+- [277](../pages/277.md) The complete original transcript, exact historical prompts, original images, interactive visualizati
+- [279](../pages/279.md) Master-prompt components · Partial

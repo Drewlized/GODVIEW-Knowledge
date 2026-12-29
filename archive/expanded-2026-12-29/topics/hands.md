@@ -1,0 +1,22 @@
+# hands · pages and figures ranked by matching lines
+
+- [018](../pages/018.md) MediaPipe Hand Landmarker · Hand and finger landmark recognition
+- [117](../pages/117.md) Hand tracking · Physical hands and fingers
+- [01-12](../figures/01-12.md) Stop gesture
+- [01-13](../figures/01-13.md) Open palm example
+- [001](../pages/001.md) Hand tracking · Gesture recognition, hand landmarks and precise control
+- [003](../pages/003.md) MediaPipe · Hand and body tracking
+- [013](../pages/013.md) Gesture classification · Efficient gesture monitoring
+- [017](../pages/017.md) D03. Physical hand and gesture recognition
+- [028](../pages/028.md) Physical hand gesture control · Not established · P2
+- [041](../pages/041.md) MediaPipe · Hand and body landmarks · Google
+- [055](../pages/055.md) Recognize hand gestures · Optional advanced
+- [093](../pages/093.md) Physical hand and gesture recognition · Preliminary
+- [095](../pages/095.md) Physical hand, finger and gesture tracking · High
+- [099](../pages/099.md) Voice · text · gestures · user override
+- [122](../pages/122.md) Hand and finger landmarks · MediaPipe
+- [125](../pages/125.md) Visual systems: overlays, accessibility, gesture recognition, OCR benchmarks, model training and vis
+- [169](../pages/169.md) Gesture classification · High
+- [01-11](../figures/01-11.md) Hand landmark map
+- [p017-194](../figures/p017-194.md) Hand landmarks
+- [p017-196](../figures/p017-196.md) Open palm score

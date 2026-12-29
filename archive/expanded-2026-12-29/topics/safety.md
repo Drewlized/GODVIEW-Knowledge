@@ -1,0 +1,69 @@
+# safety · pages and figures ranked by matching lines
+
+- [097](../pages/097.md) H. Reliability, security and privacy
+- [253](../pages/253.md) INDEPENDENT PERMISSION AND STATE CHECK
+- [056](../pages/056.md) Permission and target validation
+- [273](../pages/273.md) Read permissions · Granted
+- [004](../pages/004.md) ACTION &amp; PERMISSION ENGINE
+- [027](../pages/027.md) User override · privacy · diagnostics · recovery
+- [059](../pages/059.md) Understand intent and authorization
+- [069](../pages/069.md) Security and permissions · Preliminary
+- [093](../pages/093.md) Security and permissions · Preliminary
+- [208](../pages/208.md) Task · confidence · latency · cost · privacy
+- [248](../pages/248.md) Boolean algebra · Deterministic permission validation
+- [002](../pages/002.md) Security · Permission boundaries and safe autonomous execution
+- [005](../pages/005.md) Action cancellation and emergency stopping.
+- [021](../pages/021.md) Cybersecurity and permission enforcement
+- [026](../pages/026.md) Permissions · confidence · target freshness
+- [032](../pages/032.md) Emergency input cancellation · 100 ms · 50 ms
+- [036](../pages/036.md) 18 · Security, privacy and user control
+- [040](../pages/040.md) Adaptive scheduling · Permission controls
+- [042](../pages/042.md) Actual product controls, cursor speed, permissions, voice interaction, visual annotations and task i
+- [045](../pages/045.md) Safety: Preserve user control, privacy, permissions and reliable cancellation.
+- [047](../pages/047.md) VALIDATION AND PERMISSIONS
+- [048](../pages/048.md) operation requires additional authorization.
+- [055](../pages/055.md) 8. Real-time safety and permission architecture
+- [068](../pages/068.md) Security · Least privilege, capability-based permissions, trust boundaries, defense in depth
+- [071](../pages/071.md) A16 · Security, privacy and permissions
+- [080](../pages/080.md) C# / .NET · task management · permissions
+- [099](../pages/099.md) Permissions · validation · cancellation
+- [105](../pages/105.md) These are possible substitutions, not necessarily one-to-one equivalents. Differences in behavior, t
+- [108](../pages/108.md) Regression gates · approval · rollback
+- [125](../pages/125.md) Security: permission architecture, prompt injection defense, privacy, dependency licensing and sandb
+- [135](../pages/135.md) Emergency stop · Immediate user override
+- [141](../pages/141.md) Emergency stop and user override
+- [143](../pages/143.md) Aviation · Independent safety supervision · Emergency interruption
+- [146](../pages/146.md) Permissions · confidence · target freshness
+- [154](../pages/154.md) Preserve user authority, privacy, established functionality, licensing obligations and security boun
+- [158](../pages/158.md) Indexing · provenance · versioning · permissions · retention
+- [161](../pages/161.md) Review · compatibility · rollback
+- [170](../pages/170.md) Resource budgeting · user permissions · synchronization
+- [172](../pages/172.md) Windows Security · Permission boundaries
+- [173](../pages/173.md) system language, and some require additional permissions. · Microsoft Learn
+- [179](../pages/179.md) Privacy · resource limits · explicit recording controls
+- [189](../pages/189.md) Emergency cancellation · Below 50–100 ms
+- [197](../pages/197.md) Federated learning · Distributed privacy-conscious training
+- [201](../pages/201.md) Tools · permissions · scheduling · persistence
+- [202](../pages/202.md) Preserve user authority, security, privacy, compatibility, licensing obligations and established fun
+- [207](../pages/207.md) Emergency interruption · Deterministic native code · Guaranteed responsiveness
+- [212](../pages/212.md) Cybersecurity and privacy · Preliminary
+- [223](../pages/223.md) compromising user control or emergency interruption.
+- [224](../pages/224.md) Cancellation · permissions · essential audio
+- [227](../pages/227.md) P0 · Emergency interruption · Independent deterministic path
+- [228](../pages/228.md) A failed model must not disable emergency interruption.
+- [233](../pages/233.md) Emergency cancellation
+- [235](../pages/235.md) Independent permission validator
+- [242](../pages/242.md) Handle interruption and emergency cancellation without waiting for language-model inference.
+- [244](../pages/244.md) Preserve user authority, privacy, security, licensing compliance and established functionality throu
+- [250](../pages/250.md) Emergency interruption · 100 ms · 50 ms
+- [251](../pages/251.md) Convert research discoveries into actionable engineering improvements while preserving user authorit
+- [254](../pages/254.md) Hypothetical workload calculation. All operations still require essential authorization and state ch
+- [259](../pages/259.md) Prepare upcoming actions while current operations execute. Cancel speculative plans whenever observa
+- [260](../pages/260.md) Speculative execution rollback
+- [266](../pages/266.md) The only current blockers are repository creation permissions and access to the complete original co
+- [267](../pages/267.md) We don't need to change your permissions. Let's use another method.
+- [268](../pages/268.md) Do not change any roles, permissions, billing settings or account configurations. Our only objective
+- [272](../pages/272.md) You don't need to configure GitHub any further right now. I have confirmed the permissions needed to
+- [279](../pages/279.md) The available tools do not provide a complete ChatGPT conversation export. That is the actual blocke
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [p022-281](../figures/p022-281.md) Computer Use permission dialog

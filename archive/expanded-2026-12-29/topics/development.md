@@ -1,0 +1,45 @@
+# development · pages and figures ranked by matching lines
+
+- [081](../pages/081.md) 4. C++ — comprehensive native engineering research
+- [174](../pages/174.md) PowerShell documentation · Official programming guidance
+- [083](../pages/083.md) C# GODVIEW APPLICATION
+- [078](../pages/078.md) C++, things that needs to be, you know, basically like the language that needs to be used for creati
+- [079](../pages/079.md) PowerShell · Windows automation and diagnostics · Microsoft
+- [090](../pages/090.md) Clang-Tidy · C++ static analysis
+- [088](../pages/088.md) Roslyn · C# and Visual Basic compiler intelligence
+- [089](../pages/089.md) MSVC · Native Windows C/C++ compilation · Microsoft
+- [080](../pages/080.md) C# · XAML · WinUI / WPF
+- [104](../pages/104.md) Emscripten · Compiles C/C++ applications for WebAssembly · Emscripten
+- [217](../pages/217.md) 3. Speech recognition — native C# integration
+- [082](../pages/082.md) 5. C# and .NET — advanced optimization
+- [084](../pages/084.md) CUDA C++ · NVIDIA GPU computation
+- [085](../pages/085.md) Rather than rewriting GODVIEW entirely in C++, we could identify expensive operations and selectivel
+- [091](../pages/091.md) 02 Advanced C
+- [105](../pages/105.md) A cross-platform CMake project could separate its shared algorithms from operating-system-specific i
+- [173](../pages/173.md) PowerShell · Automation and diagnostics
+- [106](../pages/106.md) r/cpp_questions — Preparing a Linux C++ project for Windows
+- [015](../pages/015.md) CUDA C++ Best Practices
+- [086](../pages/086.md) Microsoft's Foundry Local architecture provides language SDKs for C#, C++, JavaScript, Python and Ru
+- [094](../pages/094.md) Actual C++ versus C# versus Rust benchmarks · Critical
+- [127](../pages/127.md) Bevy · Rust entity-component systems
+- [131](../pages/131.md) r/rust · Systems programming and memory safety
+- [065](../pages/065.md) ComputeSharp · C# GPU compute shaders · GitHub
+- [099](../pages/099.md) C# · C++ · Rust · AI runtimes · native APIs
+- [102](../pages/102.md) Foreign function interface   Connect different programming languages · Integrate C++ or Rust into C
+- [109](../pages/109.md) CBMC · Bounded verification of C/C++
+- [111](../pages/111.md) Python model research + ONNX conversion + native inference + C# orchestration.
+- [137](../pages/137.md) One newly investigated technology is Ruckig, a C++ trajectory-generation library used in robotics.
+- [145](../pages/145.md) Covers C++, sensor integration, actuators, software architecture, simulation, coordinate transformat
+- [151](../pages/151.md) Developers recommend C++, Python, ROS2, CMake and isolated development environments as useful founda
+- [152](../pages/152.md) Python-only AI model · ONNX export or native runtime integration
+- [153](../pages/153.md) C++ library · Python AI · Rust module
+- [163](../pages/163.md) Windows 11 works, everything on deal about Windows and the option and things possible, PowerShell
+- [171](../pages/171.md) xsimd · C++ SIMD abstractions
+- [177](../pages/177.md) PowerShell automation · Expanded
+- [212](../pages/212.md) PowerShell and automation · Expanded
+- [222](../pages/222.md) Native C# speech recognition integration path
+- [227](../pages/227.md) CsWin32 · Generated native C# bindings
+- [228](../pages/228.md) CBMC · Bounded C/C++ verification
+- [229](../pages/229.md) Native C# speech recognition path
+- [235](../pages/235.md) Microsoft Coyote is particularly relevant to GODVIEW's C# asynchronous architecture.
+- [237](../pages/237.md) Native C# speech recognition · Done

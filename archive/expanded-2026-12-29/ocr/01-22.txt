@@ -1,0 +1,9 @@
+Set-of-Marks interface recognition
+
+File Search
+
+im Save
+
+Illustration: the model selects element 6 instead of guessing raw screen coordinates. GODVIEW resolves the identifier
+against the current screen state.
+

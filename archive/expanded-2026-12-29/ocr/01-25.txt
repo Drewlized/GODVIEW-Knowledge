@@ -1,0 +1,9 @@
+Preventing visual latency accumulation
+
+Unbounded frame backlog
+
+Processing old frames while the desktop changes
+
+Bounded latest-frame Piss
+
+Discard obsolete frames when appropriate

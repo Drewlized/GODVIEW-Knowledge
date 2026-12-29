@@ -1,0 +1,36 @@
+Ce Re VOTO SPO Geeta.
+
+Proposed automatic accelerator selection
+
+Detect available hardware
+
+NVIDIA Intel
+TensorRT / CUDA OpenVINO
+
+MODEL COMPATIBILITY + BENCHMARK
+
+Accuracy - latency - memory - stability
+
+Select best verified provider
+
+a
+fe)
+3
+mel
+o
+=q
+im
+oO
+a
+vu
+e
+°
+|
+fal
+vu
+E
+Ee
+>
+o
+8
+al

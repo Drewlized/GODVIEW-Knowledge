@@ -1,0 +1,96 @@
+# models · pages and figures ranked by matching lines
+
+- [022](../pages/022.md) goals. Like, what would be the goal? Try to search about skydive, the speed that he does it, the thi
+- [016](../pages/016.md) INT8 quantization · Reduces model weight and computation requirements
+- [205](../pages/205.md) OpenRouter · Accessible language models and capabilities
+- [042](../pages/042.md) 4. Newly verified Skydive research
+- [206](../pages/206.md) GPT-Ada · 177
+- [241](../pages/241.md) 3. GPT-Ada and other frontier models
+- [023](../pages/023.md) Skydive · 2 min
+- [055](../pages/055.md) 7. Additional Skydive discoveries
+- [197](../pages/197.md) 8. AI architectures beyond traditional language models
+- [239](../pages/239.md) 1. Skydive — important publicly disclosed architectural details
+- [035](../pages/035.md) Skydive System Card · Fast computer-use safety evaluation
+- [045](../pages/045.md) 02 — Skydive · Preliminary official sources verified
+- [058](../pages/058.md) Phase 02 — Skydive investigation · Expanded
+- [162](../pages/162.md) Investigate predictive world models, cognitive architectures, hierarchical memory, knowledge represe
+- [199](../pages/199.md) Knowledge distillation · Transfer behavior to smaller models
+- [238](../pages/238.md) Optimize continuous visual awareness, speech recognition, voice generation, multimodal synchronizati
+- [008](../pages/008.md) Transform GODVIEW into an exceptionally capable, reliable, responsive, extensible and resource-effic
+- [024](../pages/024.md) Exact speed targets from Skydive's published research
+- [028](../pages/028.md) Priorities are proposed for GODVIEW. Undisclosed capabilities should not be interpreted as absent fr
+- [036](../pages/036.md) Our most important discovery from this research round is that Skydive's performance comes from conti
+- [043](../pages/043.md) Previous task duration · Skydive task duration
+- [067](../pages/067.md) Local multimodal GUI automation — March 2026
+- [178](../pages/178.md) Advanced multimodal models · Preliminary
+- [184](../pages/184.md) 01 Quantization
+- [202](../pages/202.md) Investigate the complete artificial intelligence engineering landscape, including machine learning, 
+- [211](../pages/211.md) Self-supervised multimodal learning · Learn relationships between sensory inputs
+- [236](../pages/236.md) NPU · Compatible graph conversion, quantization, hardware partitioning
+- [240](../pages/240.md) Meet Skydive · GPT-6.1 Terra Skydive system card
+- [244](../pages/244.md) GODVIEW should be designed as a continuous, hardware-accelerated, multimodal intelligent system with
+- [251](../pages/251.md) Investigate opportunities to combine continuous multimodal perception, persistent world-state repres
+- [256](../pages/256.md) creating GODVIEW and developing capabilities comparable to advanced continuous AI systems such as Sk
+- [260](../pages/260.md) Exact Skydive proprietary source code · Not accessible to me
+- [001](../pages/001.md) program that we're working on, like the kind of like a skydive, the Drew Orbit, the repository from 
+- [002](../pages/002.md) Multimodal intelligence · Combining vision, speech, context and actions
+- [003](../pages/003.md) NVIDIA NeMo · Speech and language models
+- [004](../pages/004.md) MULTIMODAL PERCEPTION
+- [006](../pages/006.md) Quantization · Model pruning · Graph optimization · Pipeline parallelism · Kernel fusion · Increment
+- [012](../pages/012.md) NVIDIA NeMo · Speech and multimodal AI research
+- [021](../pages/021.md) Local multimodal language and vision models
+- [026](../pages/026.md) MULTIMODAL PERCEPTION
+- [027](../pages/027.md) Capability · Skydive evidence · Priority
+- [029](../pages/029.md) The virtual hands should be an independent execution subsystem, not just a language model generating
+- [031](../pages/031.md) OpenAI Realtime API · Streaming multimodal interaction research
+- [032](../pages/032.md) INT8 · FP16 · Acceptable quantization error
+- [037](../pages/037.md) 02 · Skydive technical investigation
+- [040](../pages/040.md) Multimodal models · Overlay / annotations
+- [041](../pages/041.md) Model Optimizer · Quantization and compression · GitHub
+- [044](../pages/044.md) Proposed GODVIEW architecture, not a claim about Skydive's proprietary internal implementation.
+- [050](../pages/050.md) Hardware-optimized inference and quantization
+- [064](../pages/064.md) Tier 4 — Multimodal reasoning
+- [069](../pages/069.md) Multimodal reasoning · Preliminary
+- [074](../pages/074.md) Insufficient VRAM · Quantization, smaller models, partial offloading
+- [091](../pages/091.md) AI engineering · Model distillation, operator fusion, graph compilation, hardware-specific inference
+- [093](../pages/093.md) Multimodal intelligence · Preliminary
+- [095](../pages/095.md) Latest vision-language model comparisons · Critical
+- [096](../pages/096.md) Real-time multimodal model architectures · Critical
+- [125](../pages/125.md) AI intelligence: multimodal models, real-time reasoning, memory, predictive intelligence and agent c
+- [130](../pages/130.md) Theoretical raw weight storage only. Actual memory includes quantization metadata, KV cache, activat
+- [134](../pages/134.md) Memory, reasoning and multimodal intelligence architectures.
+- [146](../pages/146.md) Traditional language models primarily understand and generate language. Vision-language models also 
+- [152](../pages/152.md) Excessive model size · Quantization, distillation or model partitioning
+- [155](../pages/155.md) Multimodal speech, vision and action synchronization.
+- [157](../pages/157.md) MemGPT is a particularly useful research project because it applies operating-system memory-manageme
+- [158](../pages/158.md) GODVIEW opportunity: enforce mandatory retrieval of task-critical constraints outside the language m
+- [160](../pages/160.md) Knowledge distillation · Transfer capabilities to smaller models
+- [169](../pages/169.md) Large multimodal reasoning · Hardware and memory dependent
+- [185](../pages/185.md) Quantization · Distillation
+- [190](../pages/190.md) The research still needs deeper investigation of audio intelligence, real-time multimodal inference,
+- [193](../pages/193.md) OPRO · Language models as optimizers
+- [196](../pages/196.md) MULTIMODAL · GENERATIVE · EMBODIED AI
+- [200](../pages/200.md) Stanford CS336 · Language models from scratch
+- [203](../pages/203.md) The next major gaps include AI mathematics, dataset engineering, multimodal streaming architectures,
+- [204](../pages/204.md) modern neural networks, specialized models, multimodal intelligence, robotics, computer control, sof
+- [207](../pages/207.md) Complex screen understanding · Multimodal vision-language models · Semantic accuracy
+- [209](../pages/209.md) Advanced multimodal model
+- [210](../pages/210.md) Multimodal reasoning · MMMU, MathVista
+- [213](../pages/213.md) networks, foundation models, multimodal systems, specialized intelligence, robotics, computer-use ag
+- [214](../pages/214.md) multimodal synchronization. These are particularly important because they directly affect GODVIEW's 
+- [220](../pages/220.md) 7. Multimodal synchronization
+- [221](../pages/221.md) Timestamped multimodal world state
+- [222](../pages/222.md) AI-001 · Multimodal synchronization · Investigating
+- [223](../pages/223.md) HARDWARE RECOVERY, REAL-TIME AUDIO AND MULTIMODAL SYNCHRONIZATION MANDATE
+- [230](../pages/230.md) Multimodal synchronization verification · Open
+- [232](../pages/232.md) NPU + integrated GPU · Supported local language models
+- [243](../pages/243.md) Investigate continuous multimodal perception, streaming inference, temporal intelligence, adaptive c
+- [248](../pages/248.md) Evaluate fine-tuning, distillation or lightweight classifiers.
+- [261](../pages/261.md) continuous perception, multimodal intelligence, robotics, predictive control, memory systems, hardwa
+- [270](../pages/270.md) Create, develop, optimize and continuously improve GODVIEW into an advanced, hardware-accelerated, m
+- [01-04](../figures/01-04.md) Traditional sequential architecture: capture → analyze → execute → capture. Repeated waiting. Skydiv
+- [01-05](../figures/01-05.md) Skydive comparison chart
+- [01-06](../figures/01-06.md) Eyes (live desktop), ears (live audio), context (Windows state) → continuous acquisition (DXGI, WGC,
+- [01-14](../figures/01-14.md) Traditional computer use versus Skydive. The surrounding caption proposes keeping perception active 
+- [01-16](../figures/01-16.md) Skydive comparison detail
+- [p022-281](../figures/p022-281.md) Open calculator to add 2+2. Working for 1m 18s. Computer Use plugin loads desktop controls, launches

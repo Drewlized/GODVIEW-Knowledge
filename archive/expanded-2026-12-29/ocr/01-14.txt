@@ -1,0 +1,20 @@
+The major discovery is that Skydive does not rely on the traditional screenshot-action-screenshot workflow.
+
+Traditional computer use versus Skydive
+
+Traditional sequential architecture
+
+Repeated waiting and sequential processing
+
+Skydive-inspired continuous architecture
+
+Live vision SaeegecugEgEgec8088
+Live audio SeeuggBggggugg8
+Aresning §SSSGGG88888
+Actions Bee
+
+Time — concurrent operation
+
+‘Conceptual comparison based on OpenAl's published engineering description.
+
+This should become one of GODVIEW's primary architectural objectives: perception should remain active

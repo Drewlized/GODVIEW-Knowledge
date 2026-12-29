@@ -1,0 +1,49 @@
+# Figure text · uploaded visuals then PDF images
+
+- [Changed regions and GPU I/O binding](figures/01-01.md) · 14,15
+- [Screen processing calculator](figures/01-02.md) · 15
+- [Object detection and segmentation](figures/01-03.md) · 17
+- [Continuous processing](figures/01-04.md) · 23
+- [Skydive comparison chart](figures/01-05.md) · 24,22
+- [GODVIEW target architecture](figures/01-06.md) · 26,27
+- [Text and icon annotations](figures/01-07.md) · 28,29
+- [ScreenSeekeR grounding](figures/01-08.md) · 120,29
+- [Optical flow vectors](figures/01-09.md) · 13
+- [Motion tracking across frames](figures/01-10.md) · 13
+- [Hand landmark map](figures/01-11.md) · 17,18
+- [Stop gesture](figures/01-12.md) · 17,18
+- [Open palm example](figures/01-13.md) · 17,18
+- [Continuous processing with context](figures/01-14.md) · 23
+- [Target architecture alternate capture](figures/01-15.md) · 26,27
+- [Skydive comparison detail](figures/01-16.md) · 24,22
+- [ScreenSpot-Pro grounding](figures/01-17.md) · 29,120
+- [Mouse control and verification](figures/01-18.md) · 30,31
+- [Windows audio and interruption](figures/01-19.md) · 31
+- [Desktop perception loop · SVG](figures/01-20.md) · 116
+- [Speculative execution](figures/01-21.md) · 48
+- [Set-of-Marks](figures/01-22.md) · 50
+- [Seven-layer visual perception](figures/01-23.md) · 51
+- [Accelerator selection](figures/01-24.md) · 53
+- [Bounded latest-frame pipeline](figures/01-25.md) · 54
+- [Windows ML routing](figures/p010-85.md) · 10
+- [NVIDIA Ada Lovelace architecture](figures/p011-99.md) · 11
+- [GeForce Experience recording overlay](figures/p012-103.md) · 12
+- [Optical flow on moving foreground](figures/p013-134.md) · 13
+- [Three AI engines in Intel Core Ultra](figures/p013-135.md) · 13
+- [RT-DETR office boxes](figures/p017-190.md) · 17
+- [YOLO street scene](figures/p017-191.md) · 17
+- [Grounding DINO example](figures/p017-192.md) · 17
+- [Segmentation and tracking](figures/p017-193.md) · 17
+- [Hand landmarks](figures/p017-194.md) · 17
+- [Right hand Stop](figures/p017-195.md) · 17
+- [Open palm score](figures/p017-196.md) · 17
+- [Small raster element A](figures/p017-198.md) · 17
+- [Small raster element B](figures/p017-201.md) · 17
+- [Computer Use permission dialog](figures/p022-281.md) · 22
+- [OmniParser interface annotations](figures/p028-325.md) · 28
+- [ScreenSeekeR localization](figures/p028-326.md) · 28
+- [Optical flow street](figures/p028-327.md) · 28
+- [UFO application agents](figures/p046-508.md) · 46
+- [Video editor](figures/p055-585.md) · 55
+- [Windows agent evaluation](figures/p056-594.md) · 56
+- [Windows Save As dialog](figures/p280-save.md) · 280

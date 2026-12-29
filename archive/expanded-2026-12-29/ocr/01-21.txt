@@ -1,0 +1,11 @@
+Example: Opening an application and entering text
+
+Traditional sequential execution
+
+1 2 & 4
+
+‘Speculative execution with local verification
+e e e e
+
+Verify each action locally
+

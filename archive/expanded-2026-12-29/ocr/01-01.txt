@@ -1,0 +1,35 @@
+Full-frame processing Changed-region processing
+Repeatedly analyzes the entire screen. Prioritizes areas containing new information.
+
+B02. Zero-copy GPU processing
+
+Conventional processing pipeline
+
+GPU screen capture
+
+Copy image to CPU
+
++
+
+CPU preprocessing
+
++
+
+Copy image back to GPU
+
++
+
+Alinference
+
+Proposed GPU-resident pipeline
+
+[ GPU screen capture
+
+( GPU Al inference
+
+Return essential recognition results
+
+ONNX Runtime provides 1/0
+=<
+
+jing to reduce unnecessary transfers between the CPU and accelerator
