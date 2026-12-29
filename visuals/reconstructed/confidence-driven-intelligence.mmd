@@ -1,0 +1,9 @@
+%% Reconstructed from conversation; not original visual asset.
+flowchart TD
+ A[Observation and user intent] --> B[Interpretation and confidence]
+ B --> C{Evidence sufficient?}
+ C -->|Yes| D[Independent permission and state check]
+ C -->|Uncertain| E[Gather evidence]
+ E --> B
+ C -->|Unresolved| F[Ask or abstain]
+ D --> G[Authorized execution and verification]
