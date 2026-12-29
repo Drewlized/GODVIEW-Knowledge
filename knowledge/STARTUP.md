@@ -1,4 +1,4 @@
-# STARTUP · Windows startup, idle and restart
+# STARTUP · Windows startup, preview isolation, idle and restart
 
 **Distinguish a framework-dependent build, a self-contained candidate and an installed model environment. Compare baseline and candidate under the same fixture.**
 
@@ -24,3 +24,9 @@ Require no orphan processes, repeatable idle state and no writes outside the tes
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Dispatcher · WPF fundamentals](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/threading-model?view=netdesktop-7.0)
 
 Related · [PREFS](PREFS.md) · [AUDIO](AUDIO.md) · [UPDATE](UPDATE.md)
+
+## Local preview isolation on 2026-12-29
+
+At local application revision eb92ce62df0f65f993f3792244964cd07e8c56ac, check the running process path first. The installed executable and a separately extracted preview contained the same Local\DrewOrbit.Main.2026 identifier. The active preview lacked an adjacent engine and there was no managed runtime. Weights beside a different executable are outside its search path. A second launch can signal the existing process instead of starting the selected binary. This explains a missing-engine path, without establishing a crash in the installed copy.
+
+Publish with .NET 10 and -p:GodviewLocal=true for a separate development mutex, events and LocalProfile under the writable publish directory. Keep that directory private. Never distribute a used profile. The standard build retains its original identity. In the local build, --prepare-local uses the pinned installer for Vulkan, Zipformer, Kokoro and Parakeet. Provision verified VAD, Whisper and model/projector files separately. A private Windows desktop run observed two tray-ready signals and clean exits while the original preview remained running. Next check physical endpoints with owner consent.

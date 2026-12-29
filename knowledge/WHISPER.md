@@ -1,4 +1,4 @@
-# WHISPER · Whisper model loader or reset failure
+# WHISPER · Whisper loader, reset and Turbo repetition
 
 **Separate model selection, file integrity, native load and disposal. The reset wording is a routing example. No stack trace establishes its cause.**
 
@@ -24,3 +24,9 @@ Compare cold, warm and interrupted switches A→B→A. Reject wrong language, tr
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Whisper.net project · check against 1.9.6](https://github.com/sandrohanea/whisper.net) · [Figure 19](../archive/expanded-2026-12-29/figures/01-19.md)
 
 Related · [INSTALL](INSTALL.md) · [ASR](ASR.md)
+
+## Turbo sentence repetition on 2026-12-29
+
+The loader reset report above remains unverified. A separate decode failure reproduced on Windows x64 with Whisper.net 1.9.6. Kokoro generated one eight-word English sentence in memory. Large-v3-turbo returned it five times with a 320-frame encoder window. A substring assertion missed the error. With a full 1500-frame Turbo window, two synthesized sentences each decoded once on default English, Tiny, Small and Turbo. Turbo took 7.6 and 7.8 seconds per decode on this host, so this is a correctness tradeoff. Keep the fast English default available. Never collapse repeated commands into one executable instruction.
+
+Reproduce with the local build at eb92ce62df0f65f993f3792244964cd07e8c56ac and --verify-local. Inspect LocalProfile/Drew Orbit/verification.log for whole-sentence matches. The fixture uses synthetic speech and does not establish microphone, playback or multilingual accuracy. Next compare multilingual recordings and measure end-to-end latency before changing context again.
