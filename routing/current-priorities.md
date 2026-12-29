@@ -20,3 +20,7 @@ Record evidence in [run ledger](../evidence/RUNS.md). Prior snapshot preserved i
 ## [LOCAL-04 follow-up](../evidence/RUNS.md#local-04)
 
 For silent audio distinguish packets below the meter threshold from missing packets. For browser requests distinguish an ambiguous target from a foreground refusal. For model admission test both missing estimates and low headroom under real contention. Keep device and focus safeguards intact.
+
+## [Live interruption and view freshness](../evidence/RUNS.md#live-interruption-and-view-freshness)
+
+For stop ending a conversation, stale pointer answers or overlapping capture after timeout, use the packaged fixture evidence above. Next measure physical interruption and mixed-DPI windows. Keep the speech polarity negatives and verify window identity before dispatch.

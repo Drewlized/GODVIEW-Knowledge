@@ -75,3 +75,21 @@ Corpus SHA256 4F613011634501EABFEFF8D8EA29A0E89833FB33F925357DCA8F7AD3F51CE18C o
 ## Shared workspace
 
 Owner requested one continuously maintained local build across Astra sessions. The workspace launcher targets the existing LOCAL-04 application, keeping its profile and model locations. On application main 470ea8e1a224a12535c1944f04b896c4540c7821, a fresh isolated .NET 10 Windows x64 self-contained local publish matched all 527 application files by SHA256. Additional profiles, models and runtime assets were outside that comparison. The local check reads the DLL revision and reports checkout differences and running instances. Staging requires a clean revision and an exclusive stage lock. It does not promote packages, install or deploy. The local resume file tracks open speech, focus and perception work.
+
+## Live interruption and view freshness
+
+2026-12-29 · Windows x64, .NET SDK 10.0.405. Local candidate work/astra/live-barge-in-20261229 from 470ea8e1a224a12535c1944f04b896c4540c7821. No promotion.
+
+- GV-09 and GV-08, techniques 81–90 and 125. Live.cs and Verify.cs at 83ac040e5388a860c5830f3b57b97366bc0f5949. The prior baseline log failed “Endpoint keeps microphone live: stop”. An additional ordered “hang on” test failed because generic interruption cleared the speaker owner too early. Handle an accepted hush before releasing that owner, consume the matching final within four seconds and reject delayed interruptions for a replacement session. Explicit stop listening still exits. Retain task and review stops. No recognizer or command grant changes.
+- GV-05. Live.cs and HandsFree.cs at 08e7231ce2f8fdd04ca64f1477d84ae3862a0eb5. [Task.WaitAsync on .NET 10](https://learn.microsoft.com/en-us/dotnet/api/system.threading.tasks.task.waitasync?view=net-10.0) can complete a wait while the underlying capture continues. Keep one worker outstanding until actual completion and invalidate the frame history on observed target changes and standby. A blocked fixture passed 100 busy ticks with one worker. Late failure, recovery, A to B to A and sleep to wake passed. A permanently blocked native call will stall background refresh until it exits. Transitions between ticks can be missed.
+- Live.cs, Popup.cs and Presence.cs at 922a1a962a6d8031ce3a189523a6a8a0f25439c7. The general visual route could mark a new screenshot with an old pointer. Both routes now require the retained frame within 350 ms, valid geometry, current window identity, unexpired pointing and unchanged sharing permission. Private fixture rejected a 351 ms mismatch and clearing during marking. No speculative inference on a missing reference.
+- Release initially failed CS0136 on two verifier locals hidden by source truncation. 4a06e925a0910c3751d803454fdead5d66d48f4c fixed those names. e685c420b72b7e492669eb90b4e7bf8cb53c3019 compiles the complete verifier and runs the subset via --verify-offline. cee3764e770cea0aa5091cbe215cfc5e39fe068a changes only a test script line ending. Production source identical.
+
+Run pwsh -NoProfile -File tests/Offline.ps1 for the standard build (161 passed). For a clean self-contained GodviewLocal publish set GODVIEW_VERIFY_INTERRUPT and GODVIEW_VERIFY_CAPTURE to 1 and pass -StagedApp pointing to the application-only folder. This copies it to a private fixture. The e685c42 package passed 230 checks including the standard set. SHA256 matched 527 files. The separate Python tests/p0-02/check.py run returned 195 PASS lines. Logs in local Diagnostics are verified-app.log, verified-stage.log and interrupt-w02.log.
+
+| Packaged fixture, 32 samples each, ms | p50 | p95 | p99 |
+| --- | ---: | ---: | ---: |
+| Transcript callback to silent player stopped | 0.722 | 0.831 | 1.307 |
+| Windows fixture capture to display label | 6.519 | 9.424 | 11.819 |
+
+Nearest-rank p99 is the maximum here. Synthesized Windows PCM and injected transcripts exclude microphone, ASR and physical playback latency. The small WinForms window provided real pixels on a private desktop with a fixed target and forced refresh. Times exclude the 240 ms timer, model and compositor presentation. No speedup claim. Test physical barge-in, actual mixed-DPI focus changes, full-size windows and GPU contention separately. Mute and unmute recall remains open.
