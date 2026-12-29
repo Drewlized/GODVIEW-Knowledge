@@ -1,0 +1,1414 @@
+[
+ {
+  "id": 1,
+  "term": "Mixture of Experts",
+  "mentions": [
+   68,
+   197,
+   241,
+   257
+  ],
+  "description": "Activate selected neural specialists instead of every parameter.",
+  "page": 257
+ },
+ {
+  "id": 2,
+  "term": "State-space models",
+  "mentions": [
+   197,
+   198,
+   257
+  ],
+  "description": "Process sequential information with compact recurrent state.",
+  "page": 257
+ },
+ {
+  "id": 3,
+  "term": "Linear attention",
+  "mentions": [
+   257
+  ],
+  "description": "Reduce attention complexity in compatible architectures.",
+  "page": 257
+ },
+ {
+  "id": 4,
+  "term": "Sparse attention",
+  "mentions": [
+   257
+  ],
+  "description": "Restrict computation to selected contextual relationships.",
+  "page": 257
+ },
+ {
+  "id": 5,
+  "term": "Grouped-query attention",
+  "mentions": [
+   66,
+   257
+  ],
+  "description": "Reduce key-value cache requirements.",
+  "page": 257
+ },
+ {
+  "id": 6,
+  "term": "Multi-head latent attention",
+  "mentions": [
+   257
+  ],
+  "description": "Compress attention representations.",
+  "page": 257
+ },
+ {
+  "id": 7,
+  "term": "Recurrent transformers",
+  "mentions": [
+   257
+  ],
+  "description": "Maintain persistent internal sequential state.",
+  "page": 257
+ },
+ {
+  "id": 8,
+  "term": "Adaptive computation time",
+  "mentions": [
+   258
+  ],
+  "description": "Adjust computation according to input difficulty.",
+  "page": 258
+ },
+ {
+  "id": 9,
+  "term": "Early-exit networks",
+  "mentions": [
+   258
+  ],
+  "description": "Terminate inference when sufficient confidence is reached.",
+  "page": 258
+ },
+ {
+  "id": 10,
+  "term": "Neuro-symbolic architecture",
+  "mentions": [
+   258
+  ],
+  "description": "Combine learned intelligence with deterministic reasoning.",
+  "page": 258
+ },
+ {
+  "id": 11,
+  "term": "Speculative decoding",
+  "mentions": [
+   16,
+   66,
+   184,
+   185,
+   258
+  ]
+ },
+ {
+  "id": 12,
+  "term": "Medusa decoding",
+  "mentions": []
+ },
+ {
+  "id": 13,
+  "term": "Multi-token prediction",
+  "mentions": []
+ },
+ {
+  "id": 14,
+  "term": "FlashAttention",
+  "mentions": [
+   16,
+   66,
+   107,
+   184,
+   185
+  ]
+ },
+ {
+  "id": 15,
+  "term": "Flash-Decoding",
+  "mentions": [
+   256
+  ]
+ },
+ {
+  "id": 16,
+  "term": "PagedAttention",
+  "mentions": []
+ },
+ {
+  "id": 17,
+  "term": "Continuous batching",
+  "mentions": [
+   66
+  ]
+ },
+ {
+  "id": 18,
+  "term": "Prefix caching",
+  "mentions": [
+   66
+  ]
+ },
+ {
+  "id": 19,
+  "term": "Disaggregated inference",
+  "mentions": []
+ },
+ {
+  "id": 20,
+  "term": "Chunked prefill",
+  "mentions": []
+ },
+ {
+  "id": 21,
+  "term": "Weight quantization",
+  "mentions": []
+ },
+ {
+  "id": 22,
+  "term": "Activation quantization",
+  "mentions": []
+ },
+ {
+  "id": 23,
+  "term": "KV-cache quantization",
+  "mentions": []
+ },
+ {
+  "id": 24,
+  "term": "Knowledge distillation",
+  "mentions": [
+   16,
+   160,
+   184,
+   199,
+   202
+  ]
+ },
+ {
+  "id": 25,
+  "term": "Structured pruning",
+  "mentions": [
+   16
+  ]
+ },
+ {
+  "id": 26,
+  "term": "Unstructured sparsity",
+  "mentions": []
+ },
+ {
+  "id": 27,
+  "term": "Low-rank factorization",
+  "mentions": []
+ },
+ {
+  "id": 28,
+  "term": "Mixed-precision inference",
+  "mentions": []
+ },
+ {
+  "id": 29,
+  "term": "Quantization-aware training",
+  "mentions": [
+   16,
+   199
+  ]
+ },
+ {
+  "id": 30,
+  "term": "Neural architecture search",
+  "mentions": [
+   184
+  ]
+ },
+ {
+  "id": 31,
+  "term": "Streaming visual tokenization",
+  "mentions": [
+   240
+  ]
+ },
+ {
+  "id": 32,
+  "term": "Temporal feature reuse",
+  "mentions": [
+   247,
+   261
+  ]
+ },
+ {
+  "id": 33,
+  "term": "Dynamic token pruning",
+  "mentions": []
+ },
+ {
+  "id": 34,
+  "term": "Token merging",
+  "mentions": []
+ },
+ {
+  "id": 35,
+  "term": "Foveated perception",
+  "mentions": [
+   69,
+   247,
+   258
+  ]
+ },
+ {
+  "id": 36,
+  "term": "Event-driven recognition",
+  "mentions": [
+   52
+  ]
+ },
+ {
+  "id": 37,
+  "term": "Multiscale feature pyramids",
+  "mentions": []
+ },
+ {
+  "id": 38,
+  "term": "Temporal attention",
+  "mentions": []
+ },
+ {
+  "id": 39,
+  "term": "Motion-compensated inference",
+  "mentions": []
+ },
+ {
+  "id": 40,
+  "term": "Adaptive keyframe selection",
+  "mentions": []
+ },
+ {
+  "id": 41,
+  "term": "Optical flow",
+  "mentions": [
+   6,
+   12,
+   13,
+   17,
+   20,
+   28,
+   29,
+   32,
+   37,
+   41,
+   70,
+   94,
+   95,
+   111,
+   117,
+   118,
+   129,
+   157,
+   165,
+   170,
+   177,
+   181,
+   182,
+   189,
+   207,
+   214,
+   215,
+   222,
+   223,
+   229,
+   230,
+   231,
+   237,
+   238,
+   247,
+   258,
+   277
+  ]
+ },
+ {
+  "id": 42,
+  "term": "Kalman filtering",
+  "mentions": [
+   6,
+   17,
+   248
+  ]
+ },
+ {
+  "id": 43,
+  "term": "Particle filtering",
+  "mentions": []
+ },
+ {
+  "id": 44,
+  "term": "Appearance embeddings",
+  "mentions": []
+ },
+ {
+  "id": 45,
+  "term": "Track-by-detection",
+  "mentions": []
+ },
+ {
+  "id": 46,
+  "term": "Occlusion reasoning",
+  "mentions": []
+ },
+ {
+  "id": 47,
+  "term": "Scene graphs",
+  "mentions": [
+   258
+  ]
+ },
+ {
+  "id": 48,
+  "term": "Visual SLAM adaptation",
+  "mentions": []
+ },
+ {
+  "id": 49,
+  "term": "Visual servoing",
+  "mentions": [
+   145,
+   153,
+   154,
+   258
+  ]
+ },
+ {
+  "id": 50,
+  "term": "Spatiotemporal correspondence",
+  "mentions": []
+ },
+ {
+  "id": 51,
+  "term": "Real-time action chunking",
+  "mentions": [
+   256
+  ]
+ },
+ {
+  "id": 52,
+  "term": "Masked action chunking",
+  "mentions": [
+   257
+  ]
+ },
+ {
+  "id": 53,
+  "term": "Model predictive control",
+  "mentions": [
+   138,
+   260
+  ]
+ },
+ {
+  "id": 54,
+  "term": "Inverse kinematics",
+  "mentions": [
+   145
+  ]
+ },
+ {
+  "id": 55,
+  "term": "Minimum-jerk trajectories",
+  "mentions": [
+   138
+  ]
+ },
+ {
+  "id": 56,
+  "term": "S-curve motion profiles",
+  "mentions": []
+ },
+ {
+  "id": 57,
+  "term": "Behavior trees",
+  "mentions": [
+   139,
+   145
+  ]
+ },
+ {
+  "id": 58,
+  "term": "Hierarchical task planning",
+  "mentions": []
+ },
+ {
+  "id": 59,
+  "term": "Action primitives",
+  "mentions": []
+ },
+ {
+  "id": 60,
+  "term": "Digital proprioception",
+  "mentions": [
+   146,
+   153,
+   154
+  ]
+ },
+ {
+  "id": 61,
+  "term": "World models",
+  "mentions": [
+   155,
+   156,
+   157,
+   162,
+   163,
+   196,
+   198,
+   202,
+   205,
+   207,
+   210,
+   258
+  ]
+ },
+ {
+  "id": 62,
+  "term": "Latent dynamics models",
+  "mentions": []
+ },
+ {
+  "id": 63,
+  "term": "Counterfactual simulation",
+  "mentions": []
+ },
+ {
+  "id": 64,
+  "term": "Predictive coding",
+  "mentions": [
+   242
+  ]
+ },
+ {
+  "id": 65,
+  "term": "Active inference",
+  "mentions": [
+   242
+  ]
+ },
+ {
+  "id": 66,
+  "term": "Monte Carlo tree search",
+  "mentions": []
+ },
+ {
+  "id": 67,
+  "term": "Beam search planning",
+  "mentions": []
+ },
+ {
+  "id": 68,
+  "term": "Receding-horizon planning",
+  "mentions": []
+ },
+ {
+  "id": 69,
+  "term": "Causal inference",
+  "mentions": [
+   162
+  ]
+ },
+ {
+  "id": 70,
+  "term": "Temporal abstraction",
+  "mentions": [
+   260
+  ]
+ },
+ {
+  "id": 71,
+  "term": "Attention sinks",
+  "mentions": [
+   256,
+   258
+  ]
+ },
+ {
+  "id": 72,
+  "term": "Episodic memory",
+  "mentions": [
+   57,
+   157,
+   258
+  ]
+ },
+ {
+  "id": 73,
+  "term": "Semantic memory",
+  "mentions": [
+   75,
+   96,
+   157
+  ]
+ },
+ {
+  "id": 74,
+  "term": "Procedural memory",
+  "mentions": [
+   158
+  ]
+ },
+ {
+  "id": 75,
+  "term": "Hierarchical memory",
+  "mentions": [
+   162
+  ]
+ },
+ {
+  "id": 76,
+  "term": "Retrieval-augmented generation",
+  "mentions": [
+   195,
+   263
+  ]
+ },
+ {
+  "id": 77,
+  "term": "Graph retrieval",
+  "mentions": []
+ },
+ {
+  "id": 78,
+  "term": "Context distillation",
+  "mentions": []
+ },
+ {
+  "id": 79,
+  "term": "Memory consolidation",
+  "mentions": []
+ },
+ {
+  "id": 80,
+  "term": "Temporal retrieval",
+  "mentions": []
+ },
+ {
+  "id": 81,
+  "term": "Streaming transducers",
+  "mentions": []
+ },
+ {
+  "id": 82,
+  "term": "Cache-aware acoustic inference",
+  "mentions": []
+ },
+ {
+  "id": 83,
+  "term": "Incremental decoding",
+  "mentions": [
+   57
+  ]
+ },
+ {
+  "id": 84,
+  "term": "Voice activity detection",
+  "mentions": [
+   13,
+   31,
+   169
+  ]
+ },
+ {
+  "id": 85,
+  "term": "Adaptive endpointing",
+  "mentions": []
+ },
+ {
+  "id": 86,
+  "term": "Full-duplex interaction",
+  "mentions": []
+ },
+ {
+  "id": 87,
+  "term": "Barge-in detection",
+  "mentions": []
+ },
+ {
+  "id": 88,
+  "term": "Streaming neural synthesis",
+  "mentions": []
+ },
+ {
+  "id": 89,
+  "term": "Phoneme-aware synthesis",
+  "mentions": []
+ },
+ {
+  "id": 90,
+  "term": "Timestamp alignment",
+  "mentions": [
+   221
+  ]
+ },
+ {
+  "id": 91,
+  "term": "Kernel fusion",
+  "mentions": [
+   6,
+   167,
+   236
+  ]
+ },
+ {
+  "id": 92,
+  "term": "CUDA graphs",
+  "mentions": [
+   12,
+   16,
+   17,
+   73,
+   167,
+   236
+  ]
+ },
+ {
+  "id": 93,
+  "term": "Tensor-core acceleration",
+  "mentions": []
+ },
+ {
+  "id": 94,
+  "term": "Asynchronous GPU streams",
+  "mentions": []
+ },
+ {
+  "id": 95,
+  "term": "GPU-resident pipelines",
+  "mentions": []
+ },
+ {
+  "id": 96,
+  "term": "Persistent kernels",
+  "mentions": []
+ },
+ {
+  "id": 97,
+  "term": "Memory coalescing",
+  "mentions": [
+   167
+  ]
+ },
+ {
+  "id": 98,
+  "term": "Warp specialization",
+  "mentions": [
+   182
+  ]
+ },
+ {
+  "id": 99,
+  "term": "Tensor tiling",
+  "mentions": []
+ },
+ {
+  "id": 100,
+  "term": "Double buffering",
+  "mentions": [
+   20,
+   167
+  ]
+ },
+ {
+  "id": 101,
+  "term": "SIMD vectorization",
+  "mentions": [
+   6,
+   18,
+   20,
+   236
+  ]
+ },
+ {
+  "id": 102,
+  "term": "Profile-guided optimization",
+  "mentions": [
+   19,
+   81,
+   187
+  ]
+ },
+ {
+  "id": 103,
+  "term": "Link-time optimization",
+  "mentions": [
+   81,
+   188
+  ]
+ },
+ {
+  "id": 104,
+  "term": "Cache-aware algorithms",
+  "mentions": []
+ },
+ {
+  "id": 105,
+  "term": "Branch reduction",
+  "mentions": []
+ },
+ {
+  "id": 106,
+  "term": "Structure of arrays",
+  "mentions": []
+ },
+ {
+  "id": 107,
+  "term": "Allocation pooling",
+  "mentions": []
+ },
+ {
+  "id": 108,
+  "term": "Escape analysis",
+  "mentions": []
+ },
+ {
+  "id": 109,
+  "term": "Function multiversioning",
+  "mentions": []
+ },
+ {
+  "id": 110,
+  "term": "Superoptimization",
+  "mentions": [
+   109,
+   112,
+   113
+  ]
+ },
+ {
+  "id": 111,
+  "term": "Graph partitioning",
+  "mentions": []
+ },
+ {
+  "id": 112,
+  "term": "Static-shape specialization",
+  "mentions": []
+ },
+ {
+  "id": 113,
+  "term": "Execution-provider routing",
+  "mentions": []
+ },
+ {
+  "id": 114,
+  "term": "Hardware-aware quantization",
+  "mentions": []
+ },
+ {
+  "id": 115,
+  "term": "Operator substitution",
+  "mentions": []
+ },
+ {
+  "id": 116,
+  "term": "Accelerator admission control",
+  "mentions": []
+ },
+ {
+  "id": 117,
+  "term": "Asynchronous device execution",
+  "mentions": []
+ },
+ {
+  "id": 118,
+  "term": "Model residency scheduling",
+  "mentions": []
+ },
+ {
+  "id": 119,
+  "term": "Hardware-aware architecture search",
+  "mentions": []
+ },
+ {
+  "id": 120,
+  "term": "Dynamic workload migration",
+  "mentions": []
+ },
+ {
+  "id": 121,
+  "term": "Early fusion",
+  "mentions": []
+ },
+ {
+  "id": 122,
+  "term": "Late fusion",
+  "mentions": []
+ },
+ {
+  "id": 123,
+  "term": "Cross-modal attention",
+  "mentions": []
+ },
+ {
+  "id": 124,
+  "term": "Shared embedding spaces",
+  "mentions": []
+ },
+ {
+  "id": 125,
+  "term": "Audio-visual synchronization",
+  "mentions": []
+ },
+ {
+  "id": 126,
+  "term": "Modality-specific experts",
+  "mentions": []
+ },
+ {
+  "id": 127,
+  "term": "Multimodal contrastive learning",
+  "mentions": []
+ },
+ {
+  "id": 128,
+  "term": "Temporal grounding",
+  "mentions": []
+ },
+ {
+  "id": 129,
+  "term": "Cross-modal verification",
+  "mentions": []
+ },
+ {
+  "id": 130,
+  "term": "Adaptive modality selection",
+  "mentions": []
+ },
+ {
+  "id": 131,
+  "term": "Supervised fine-tuning",
+  "mentions": [
+   199
+  ]
+ },
+ {
+  "id": 132,
+  "term": "LoRA",
+  "mentions": [
+   160,
+   198,
+   199
+  ]
+ },
+ {
+  "id": 133,
+  "term": "QLoRA",
+  "mentions": [
+   199
+  ]
+ },
+ {
+  "id": 134,
+  "term": "Imitation learning",
+  "mentions": [
+   145,
+   148,
+   150,
+   153,
+   154,
+   159,
+   197
+  ]
+ },
+ {
+  "id": 135,
+  "term": "Offline reinforcement learning",
+  "mentions": [
+   150,
+   159
+  ]
+ },
+ {
+  "id": 136,
+  "term": "Curriculum learning",
+  "mentions": [
+   159,
+   197
+  ]
+ },
+ {
+  "id": 137,
+  "term": "Active learning",
+  "mentions": [
+   159,
+   197
+  ]
+ },
+ {
+  "id": 138,
+  "term": "Self-supervised learning",
+  "mentions": [
+   155,
+   159,
+   197,
+   202
+  ]
+ },
+ {
+  "id": 139,
+  "term": "Contrastive learning",
+  "mentions": [
+   197
+  ]
+ },
+ {
+  "id": 140,
+  "term": "Continual learning",
+  "mentions": [
+   155,
+   159,
+   160,
+   197,
+   202,
+   205,
+   210
+  ]
+ },
+ {
+  "id": 141,
+  "term": "Verifier-guided generation",
+  "mentions": [
+   241
+  ]
+ },
+ {
+  "id": 142,
+  "term": "Self-consistency",
+  "mentions": [
+   195
+  ]
+ },
+ {
+  "id": 143,
+  "term": "Process supervision",
+  "mentions": [
+   241
+  ]
+ },
+ {
+  "id": 144,
+  "term": "Outcome supervision",
+  "mentions": [
+   241
+  ]
+ },
+ {
+  "id": 145,
+  "term": "Test-time computation",
+  "mentions": [
+   241
+  ]
+ },
+ {
+  "id": 146,
+  "term": "Hierarchical reasoning",
+  "mentions": [
+   6,
+   240
+  ]
+ },
+ {
+  "id": 147,
+  "term": "Constraint solving",
+  "mentions": [
+   109,
+   186,
+   228
+  ]
+ },
+ {
+  "id": 148,
+  "term": "Program synthesis",
+  "mentions": [
+   109,
+   112,
+   113,
+   150
+  ]
+ },
+ {
+  "id": 149,
+  "term": "Symbolic planning",
+  "mentions": []
+ },
+ {
+  "id": 150,
+  "term": "Adaptive model cascades",
+  "mentions": []
+ },
+ {
+  "id": 151,
+  "term": "Earliest deadline first",
+  "mentions": [
+   227
+  ]
+ },
+ {
+  "id": 152,
+  "term": "Backpressure",
+  "mentions": [
+   6,
+   20,
+   57,
+   65,
+   167,
+   229,
+   236
+  ]
+ },
+ {
+  "id": 153,
+  "term": "Bounded queues",
+  "mentions": [
+   55,
+   152,
+   229,
+   236
+  ]
+ },
+ {
+  "id": 154,
+  "term": "Latest-frame scheduling",
+  "mentions": [
+   57
+  ]
+ },
+ {
+  "id": 155,
+  "term": "Work stealing",
+  "mentions": [
+   90,
+   227
+  ]
+ },
+ {
+  "id": 156,
+  "term": "Priority isolation",
+  "mentions": [
+   229
+  ]
+ },
+ {
+  "id": 157,
+  "term": "Deadline propagation",
+  "mentions": [
+   227
+  ]
+ },
+ {
+  "id": 158,
+  "term": "Lock-free data structures",
+  "mentions": []
+ },
+ {
+  "id": 159,
+  "term": "Read-copy-update",
+  "mentions": []
+ },
+ {
+  "id": 160,
+  "term": "Generation-based cancellation",
+  "mentions": []
+ },
+ {
+  "id": 161,
+  "term": "QUIC multiplexing",
+  "mentions": []
+ },
+ {
+  "id": 162,
+  "term": "WebRTC media transport",
+  "mentions": []
+ },
+ {
+  "id": 163,
+  "term": "Zero-copy IPC",
+  "mentions": []
+ },
+ {
+  "id": 164,
+  "term": "Shared-memory ring buffers",
+  "mentions": []
+ },
+ {
+  "id": 165,
+  "term": "Delta encoding",
+  "mentions": []
+ },
+ {
+  "id": 166,
+  "term": "Adaptive bitrate",
+  "mentions": [
+   65
+  ]
+ },
+ {
+  "id": 167,
+  "term": "Connection pooling",
+  "mentions": []
+ },
+ {
+  "id": 168,
+  "term": "Binary serialization",
+  "mentions": [
+   65,
+   90
+  ]
+ },
+ {
+  "id": 169,
+  "term": "Jitter buffering",
+  "mentions": []
+ },
+ {
+  "id": 170,
+  "term": "Application-level flow control",
+  "mentions": []
+ },
+ {
+  "id": 171,
+  "term": "Semantic entropy",
+  "mentions": [
+   251,
+   252,
+   255
+  ]
+ },
+ {
+  "id": 172,
+  "term": "Conformal prediction",
+  "mentions": [
+   252,
+   254,
+   255
+  ]
+ },
+ {
+  "id": 173,
+  "term": "Selective prediction",
+  "mentions": [
+   252,
+   255
+  ]
+ },
+ {
+  "id": 174,
+  "term": "Out-of-distribution detection",
+  "mentions": [
+   252
+  ]
+ },
+ {
+  "id": 175,
+  "term": "Confidence calibration",
+  "mentions": [
+   6,
+   21,
+   52,
+   95,
+   255
+  ]
+ },
+ {
+  "id": 176,
+  "term": "Circuit breakers",
+  "mentions": [
+   6,
+   57,
+   90,
+   227
+  ]
+ },
+ {
+  "id": 177,
+  "term": "Watchdog supervision",
+  "mentions": [
+   6,
+   111
+  ]
+ },
+ {
+  "id": 178,
+  "term": "Fault injection",
+  "mentions": [
+   7,
+   68,
+   97,
+   111,
+   178,
+   219,
+   223,
+   229,
+   238,
+   251
+  ]
+ },
+ {
+  "id": 179,
+  "term": "Systematic concurrency testing",
+  "mentions": [
+   228,
+   229,
+   237,
+   238,
+   251
+  ]
+ },
+ {
+  "id": 180,
+  "term": "Formal model checking",
+  "mentions": []
+ },
+ {
+  "id": 181,
+  "term": "Abstract syntax tree transformation",
+  "mentions": []
+ },
+ {
+  "id": 182,
+  "term": "Compiler intermediate representation analysis",
+  "mentions": []
+ },
+ {
+  "id": 183,
+  "term": "Counterexample-guided synthesis",
+  "mentions": [
+   109
+  ]
+ },
+ {
+  "id": 184,
+  "term": "Symbolic execution",
+  "mentions": [
+   109
+  ]
+ },
+ {
+  "id": 185,
+  "term": "Differential testing",
+  "mentions": [
+   7,
+   68,
+   90,
+   109,
+   258
+  ]
+ },
+ {
+  "id": 186,
+  "term": "Property-based testing",
+  "mentions": [
+   7,
+   68,
+   75,
+   90,
+   110
+  ]
+ },
+ {
+  "id": 187,
+  "term": "Mutation testing",
+  "mentions": [
+   90
+  ]
+ },
+ {
+  "id": 188,
+  "term": "Automated program repair",
+  "mentions": [
+   109,
+   112,
+   113
+  ]
+ },
+ {
+  "id": 189,
+  "term": "Genetic improvement",
+  "mentions": [
+   109,
+   113
+  ]
+ },
+ {
+  "id": 190,
+  "term": "Translation validation",
+  "mentions": [
+   109
+  ]
+ },
+ {
+  "id": 191,
+  "term": "Neuromorphic processing",
+  "mentions": []
+ },
+ {
+  "id": 192,
+  "term": "Spiking neural networks",
+  "mentions": [
+   198
+  ]
+ },
+ {
+  "id": 193,
+  "term": "Reservoir computing",
+  "mentions": [
+   198
+  ]
+ },
+ {
+  "id": 194,
+  "term": "Liquid neural networks",
+  "mentions": [
+   198
+  ]
+ },
+ {
+  "id": 195,
+  "term": "Differentiable programming",
+  "mentions": [
+   211,
+   242
+  ]
+ },
+ {
+  "id": 196,
+  "term": "Evolutionary architecture search",
+  "mentions": []
+ },
+ {
+  "id": 197,
+  "term": "Bayesian optimization",
+  "mentions": [
+   109
+  ]
+ },
+ {
+  "id": 198,
+  "term": "Pareto optimization",
+  "mentions": [
+   111,
+   187
+  ]
+ },
+ {
+  "id": 199,
+  "term": "Digital twin simulation",
+  "mentions": []
+ },
+ {
+  "id": 200,
+  "term": "Self-healing architecture",
+  "mentions": []
+ }
+]

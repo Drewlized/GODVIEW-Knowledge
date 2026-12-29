@@ -1,0 +1,735 @@
+{
+ "files": [
+  {
+   "name": "GODVIEW Research Prompt better.pdf",
+   "bytes": 12567858,
+   "sha256": "256ee3859272329317733cc1d5091c3435b510598b9c04122e73bd69b2f3dc7c"
+  },
+  {
+   "name": "GODVIEW Research Prompt.pdf",
+   "bytes": 8932932,
+   "sha256": "5ea5fc0ecfecbd5635ddbb751075954cfd223f98710f2b5a71144b1f4e42b156"
+  },
+  {
+   "name": "image(2).webp",
+   "bytes": 32824,
+   "sha256": "ccc8fb01c7913145a43cacb60b42e16d0945a257dd97858a9e58092c462dc3a7",
+   "visual": "originals/01.webp"
+  },
+  {
+   "name": "image(3).webp",
+   "bytes": 25964,
+   "sha256": "1fd552a667e958d7e3eb5fdd2af43170e284af6d78950e8c613191ff28369f01",
+   "visual": "originals/02.webp"
+  },
+  {
+   "name": "image(4).webp",
+   "bytes": 36222,
+   "sha256": "3366319a9bfec550435b2dde3fd6ef6cf67c8eedac3b59a933f1c663deb25056",
+   "visual": "originals/03.webp"
+  },
+  {
+   "name": "image(5).webp",
+   "bytes": 25626,
+   "sha256": "2fe2de8165df41ce5939b8fbb9fff11185192dfb5e92d2095a892e7be6f0e05d",
+   "visual": "originals/04.webp"
+  },
+  {
+   "name": "image(6).webp",
+   "bytes": 28888,
+   "sha256": "fc0bc1fbcd1384b5532a49a60bed10de14ca04eac964522a61bf9e8655274893",
+   "visual": "originals/05.webp"
+  },
+  {
+   "name": "image(7).webp",
+   "bytes": 75228,
+   "sha256": "eac21b4f482a4c4762b12ff4a8ce0e9e09ce1a22e6c9105c226ab7ae38a7729f",
+   "visual": "originals/06.webp"
+  },
+  {
+   "name": "image(8).webp",
+   "bytes": 110660,
+   "sha256": "c5266b82400d8146b24dc62ad92c67d2881f7e85481d261541014d515d99b3e6",
+   "visual": "originals/07.webp"
+  },
+  {
+   "name": "image(9).webp",
+   "bytes": 47836,
+   "sha256": "14e771ce5d7cde531656dbdd95aab22dbe1bee7cf0a60374d388a31cd4c43b6d",
+   "visual": "originals/08.webp"
+  },
+  {
+   "name": "image(10).webp",
+   "bytes": 71550,
+   "sha256": "aab6aad1391a960c96ad5e75abeaebaa55ca196bc503a3e514d36cebabc60fa2",
+   "visual": "originals/09.webp"
+  },
+  {
+   "name": "image(20261229-192751).webp",
+   "bytes": 26638,
+   "sha256": "73cb05ae1bccba94160a90b44385f561fb89fe38f6f363f543c61f534e30e23e",
+   "visual": "originals/10.webp"
+  },
+  {
+   "name": "image(20261229-192801).webp",
+   "bytes": 93094,
+   "sha256": "95a360f12dd2a21e455cda3e2c8b4d80796a5ce8f0695e253463d9c128f84b41",
+   "visual": "originals/11.webp"
+  },
+  {
+   "name": "image(20261229-192805).webp",
+   "bytes": 35146,
+   "sha256": "bfeb5268fddebfe145d920e854d7fdaf8d605b23b90c7a28e406318bdc390d70",
+   "visual": "originals/12.webp"
+  },
+  {
+   "name": "image(20261229-192810).webp",
+   "bytes": 23396,
+   "sha256": "5438ada1f5e0b1f72bece0db674a0449b8058c0664060a2f7c5fb7e062d07782",
+   "visual": "originals/13.webp"
+  },
+  {
+   "name": "image(20261229-192820).webp",
+   "bytes": 36352,
+   "sha256": "68c02789ced5e7fd8af3c001a43b0ea5170d65b2e6c0085ab5a4ef2fe4eadaa5",
+   "visual": "originals/14.webp"
+  },
+  {
+   "name": "image(20261229-192830).webp",
+   "bytes": 71462,
+   "sha256": "6d3181cd939c052e912398fc8f2b1db13f98b5bcf4ea58fd30e59f7fe58e8f77",
+   "visual": "originals/15.webp"
+  },
+  {
+   "name": "image(20261229-192834).webp",
+   "bytes": 16080,
+   "sha256": "8578121847dd510d64450d6c7d98f669bee4fbec65df1a8bba8e5c3a7642ccd7",
+   "visual": "originals/16.webp"
+  },
+  {
+   "name": "image(20261229-192843).webp",
+   "bytes": 24746,
+   "sha256": "67337807c6eddca5cb89b2c19694e06a65f75c0ffdd306177312140f2ae55736",
+   "visual": "originals/17.webp"
+  },
+  {
+   "name": "image(20261229-192848).webp",
+   "bytes": 27102,
+   "sha256": "9fc5adee34595a758e3a95abc918de1c2c958c865e2be7b159d3e88cbd704cb3",
+   "visual": "originals/18.webp"
+  },
+  {
+   "name": "image(20261229-192852).webp",
+   "bytes": 31276,
+   "sha256": "13053ad3702415bb7f187b2802d67cf5ebe7ce26da88016ed9117345420910e4",
+   "visual": "originals/19.webp"
+  },
+  {
+   "name": "download.svg",
+   "bytes": 3980,
+   "sha256": "180c55b05f7fc33e0aa0ffd34196a47afac87af7039e8393fba72dca5560a282",
+   "visual": "originals/20.svg"
+  },
+  {
+   "name": "image(20261229-192935).webp",
+   "bytes": 12622,
+   "sha256": "9ff75acea8c8ee2333a1bbd8be86e16d71c1d61ef9929fcbcc35c271a5705064",
+   "visual": "originals/21.webp"
+  },
+  {
+   "name": "image(20261229-192942).webp",
+   "bytes": 15656,
+   "sha256": "46399532be6cb2c5fdc6345e597d039dd29918a6ecdbabba6a3168ddc64cbdf5",
+   "visual": "originals/22.webp"
+  },
+  {
+   "name": "image(20261229-192945).webp",
+   "bytes": 45548,
+   "sha256": "064e808e41cc2a2f994a959f881f2e20009ef154d4fb6b80f038cd717c6d6d49",
+   "visual": "originals/23.webp"
+  },
+  {
+   "name": "image(20261229-192949).webp",
+   "bytes": 27154,
+   "sha256": "842f9b97b8d12fa83aceef8304d06e95f6291bcb73f29d77df504064bfcd952c",
+   "visual": "originals/24.webp"
+  },
+  {
+   "name": "image(20261229-192956).webp",
+   "bytes": 21324,
+   "sha256": "89d521d20e6920b8f42edf7d15f2fbcdd3dd9af9b2023b674272c86672a4e7cb",
+   "visual": "originals/25.webp"
+  }
+ ],
+ "printed_role_markers": [
+  [
+   1,
+   1,
+   "You"
+  ],
+  [
+   2,
+   1,
+   "ChatGPT"
+  ],
+  [
+   3,
+   9,
+   "You"
+  ],
+  [
+   4,
+   10,
+   "ChatGPT"
+  ],
+  [
+   5,
+   22,
+   "You"
+  ],
+  [
+   6,
+   22,
+   "ChatGPT"
+  ],
+  [
+   7,
+   36,
+   "You"
+  ],
+  [
+   8,
+   36,
+   "ChatGPT"
+  ],
+  [
+   9,
+   45,
+   "You"
+  ],
+  [
+   10,
+   45,
+   "ChatGPT"
+  ],
+  [
+   11,
+   45,
+   "You"
+  ],
+  [
+   12,
+   45,
+   "ChatGPT"
+  ],
+  [
+   13,
+   58,
+   "You"
+  ],
+  [
+   14,
+   58,
+   "ChatGPT"
+  ],
+  [
+   15,
+   70,
+   "You"
+  ],
+  [
+   16,
+   70,
+   "ChatGPT"
+  ],
+  [
+   17,
+   78,
+   "You"
+  ],
+  [
+   18,
+   78,
+   "ChatGPT"
+  ],
+  [
+   19,
+   92,
+   "You"
+  ],
+  [
+   20,
+   92,
+   "ChatGPT"
+  ],
+  [
+   21,
+   101,
+   "You"
+  ],
+  [
+   22,
+   101,
+   "ChatGPT"
+  ],
+  [
+   23,
+   115,
+   "You"
+  ],
+  [
+   24,
+   115,
+   "ChatGPT"
+  ],
+  [
+   25,
+   125,
+   "You"
+  ],
+  [
+   26,
+   125,
+   "ChatGPT"
+  ],
+  [
+   27,
+   134,
+   "You"
+  ],
+  [
+   28,
+   134,
+   "ChatGPT"
+  ],
+  [
+   29,
+   144,
+   "You"
+  ],
+  [
+   30,
+   144,
+   "ChatGPT"
+  ],
+  [
+   31,
+   155,
+   "You"
+  ],
+  [
+   32,
+   155,
+   "ChatGPT"
+  ],
+  [
+   33,
+   163,
+   "You"
+  ],
+  [
+   34,
+   163,
+   "ChatGPT"
+  ],
+  [
+   35,
+   178,
+   "You"
+  ],
+  [
+   36,
+   178,
+   "ChatGPT"
+  ],
+  [
+   37,
+   190,
+   "You"
+  ],
+  [
+   38,
+   190,
+   "ChatGPT"
+  ],
+  [
+   39,
+   203,
+   "You"
+  ],
+  [
+   40,
+   204,
+   "ChatGPT"
+  ],
+  [
+   41,
+   214,
+   "You"
+  ],
+  [
+   42,
+   214,
+   "ChatGPT"
+  ],
+  [
+   43,
+   223,
+   "You"
+  ],
+  [
+   44,
+   223,
+   "ChatGPT"
+  ],
+  [
+   45,
+   230,
+   "You"
+  ],
+  [
+   46,
+   230,
+   "ChatGPT"
+  ],
+  [
+   47,
+   238,
+   "You"
+  ],
+  [
+   48,
+   239,
+   "ChatGPT"
+  ],
+  [
+   49,
+   244,
+   "You"
+  ],
+  [
+   50,
+   244,
+   "ChatGPT"
+  ],
+  [
+   51,
+   251,
+   "You"
+  ],
+  [
+   52,
+   251,
+   "ChatGPT"
+  ],
+  [
+   53,
+   255,
+   "You"
+  ],
+  [
+   54,
+   255,
+   "ChatGPT"
+  ],
+  [
+   55,
+   261,
+   "You"
+  ],
+  [
+   56,
+   261,
+   "ChatGPT"
+  ],
+  [
+   57,
+   265,
+   "You"
+  ],
+  [
+   58,
+   266,
+   "ChatGPT"
+  ],
+  [
+   59,
+   266,
+   "You"
+  ],
+  [
+   60,
+   266,
+   "ChatGPT"
+  ],
+  [
+   61,
+   267,
+   "You"
+  ],
+  [
+   62,
+   267,
+   "ChatGPT"
+  ],
+  [
+   63,
+   268,
+   "You"
+  ],
+  [
+   64,
+   268,
+   "ChatGPT"
+  ],
+  [
+   65,
+   268,
+   "You"
+  ],
+  [
+   66,
+   268,
+   "ChatGPT"
+  ],
+  [
+   67,
+   269,
+   "You"
+  ],
+  [
+   68,
+   269,
+   "ChatGPT"
+  ],
+  [
+   69,
+   269,
+   "You"
+  ],
+  [
+   70,
+   269,
+   "ChatGPT"
+  ],
+  [
+   71,
+   270,
+   "You"
+  ],
+  [
+   72,
+   271,
+   "ChatGPT"
+  ],
+  [
+   73,
+   271,
+   "You"
+  ],
+  [
+   74,
+   271,
+   "ChatGPT"
+  ],
+  [
+   75,
+   272,
+   "You"
+  ],
+  [
+   76,
+   272,
+   "ChatGPT"
+  ],
+  [
+   77,
+   273,
+   "You"
+  ],
+  [
+   78,
+   273,
+   "ChatGPT"
+  ],
+  [
+   79,
+   273,
+   "You"
+  ],
+  [
+   80,
+   273,
+   "ChatGPT"
+  ],
+  [
+   81,
+   275,
+   "You"
+  ],
+  [
+   82,
+   275,
+   "ChatGPT"
+  ],
+  [
+   83,
+   276,
+   "You"
+  ],
+  [
+   84,
+   276,
+   "ChatGPT"
+  ],
+  [
+   85,
+   277,
+   "You"
+  ],
+  [
+   86,
+   277,
+   "ChatGPT"
+  ],
+  [
+   87,
+   278,
+   "You"
+  ],
+  [
+   88,
+   278,
+   "ChatGPT"
+  ],
+  [
+   89,
+   279,
+   "You"
+  ],
+  [
+   90,
+   279,
+   "ChatGPT"
+  ],
+  [
+   91,
+   280,
+   "You"
+  ],
+  [
+   92,
+   280,
+   "ChatGPT"
+  ],
+  [
+   93,
+   281,
+   "You"
+  ],
+  [
+   94,
+   281,
+   "ChatGPT"
+  ],
+  [
+   95,
+   281,
+   "You"
+  ],
+  [
+   96,
+   281,
+   "You"
+  ],
+  [
+   97,
+   281,
+   "ChatGPT"
+  ],
+  [
+   98,
+   282,
+   "You"
+  ],
+  [
+   99,
+   282,
+   "ChatGPT"
+  ],
+  [
+   100,
+   283,
+   "You"
+  ],
+  [
+   101,
+   283,
+   "You"
+  ],
+  [
+   102,
+   284,
+   "You"
+  ],
+  [
+   103,
+   284,
+   "ChatGPT"
+  ]
+ ],
+ "calculator_headings": [
+  [
+   15,
+   "Interactive screen-processing calculator"
+  ],
+  [
+   19,
+   "GODVIEW optimization simulator"
+  ],
+  [
+   63,
+   "Adaptive visual attention simulator"
+  ],
+  [
+   67,
+   "Discovery 009 — Creative performance improvement simulator"
+  ],
+  [
+   85,
+   "Selective native migration simulator"
+  ],
+  [
+   119,
+   "Potential improvement calculator"
+  ],
+  [
+   121,
+   "Selective desktop processing simulator"
+  ],
+  [
+   139,
+   "Local behavior execution simulator"
+  ],
+  [
+   148,
+   "Action-chunking performance simulator"
+  ],
+  [
+   159,
+   "AI context optimization simulator"
+  ],
+  [
+   175,
+   "Heterogeneous execution simulator"
+  ],
+  [
+   224,
+   "Interactive VRAM budget simulator"
+  ],
+  [
+   259,
+   "Theoretical performance experiment"
+  ]
+ ]
+}

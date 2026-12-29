@@ -11,3 +11,5 @@
 | Maintenance | [Handoff](engineering/HANDOFF.md) · [Validation](evidence/VALIDATION.md) |
 
 Private knowledge repository. Phase 01 remains active. [Preservation review](archive/COMPLETENESS_GATE.md) and [remaining gaps](archive/expanded-2026-12-29/COVERAGE.md) are tracked separately from engineering tests.
+
+[Phase 01 checklist and backup results](archive/reconciliation/README.md) · Original technique descriptions and independent review pending.

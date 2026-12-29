@@ -1,2 +1,4 @@
 # Phase 01 compact context
+[Preservation review](../archive/reconciliation/README.md) · [Engineering guide](../START-HERE.md)
+
 Mission: create advanced Windows multimodal GODVIEW with continuous perception, device-agnostic audio, responsive virtual hands, independent authorization, predictive intelligence and hardware-aware optimization. Read research/phase01-recovered-details.md, techniques/200-technique-inventory.md, models/recovered-families.md, architecture/recovered-diagrams.md, prompts/consolidated-recovery.md, benchmarks/proposed-targets.md and sources/recovered-links.md as needed. All recovered material is derived; original archive incomplete. No measured implementation improvements implied. Phase 02 blocked. Use exact search and selective retrieval; verify original sources before decisions.

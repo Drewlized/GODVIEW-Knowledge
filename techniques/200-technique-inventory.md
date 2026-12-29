@@ -1,5 +1,5 @@
 # Recovered 200-technique inventory
-All names recovered from the conversation; descriptions and original interactive presentation still require archival capture. Candidate methods, not verified GODVIEW implementations.
+Derived inventory. [Ten printed descriptions](../archive/reconciliation/descriptions.md) and [term matches](../archive/reconciliation/techniques.json) are available. The other 190 original descriptions are unconfirmed. Candidate methods only.
 
 ## Neural architecture
 1. Mixture of Experts

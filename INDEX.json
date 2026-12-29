@@ -1,5 +1,5 @@
 {
-  "version": 5,
+  "version": 6,
   "status": "incomplete",
   "entrypoint": "START-HERE.md",
   "records": [
@@ -48,6 +48,11 @@
       "id": "recovery",
       "path": "research/recovery-register.md",
       "status": "summary, not original"
+    },
+    {
+      "id": "phase01-review",
+      "path": "archive/reconciliation/README.md",
+      "status": "open"
     }
   ]
 }
