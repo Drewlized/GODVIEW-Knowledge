@@ -1,0 +1,2599 @@
+{
+  "status": "proposed group-level routing, not per-technique source verification",
+  "source": "archive/reconciliation/techniques.json",
+  "anchor_source": "routing/source-map.json",
+  "entries": [
+    {
+      "id": 1,
+      "term": "Mixture of Experts",
+      "archive_mentions": [
+        68,
+        197,
+        241,
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 2,
+      "term": "State-space models",
+      "archive_mentions": [
+        197,
+        198,
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 3,
+      "term": "Linear attention",
+      "archive_mentions": [
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 4,
+      "term": "Sparse attention",
+      "archive_mentions": [
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 5,
+      "term": "Grouped-query attention",
+      "archive_mentions": [
+        66,
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 6,
+      "term": "Multi-head latent attention",
+      "archive_mentions": [
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 7,
+      "term": "Recurrent transformers",
+      "archive_mentions": [
+        257
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 8,
+      "term": "Adaptive computation time",
+      "archive_mentions": [
+        258
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 9,
+      "term": "Early-exit networks",
+      "archive_mentions": [
+        258
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 10,
+      "term": "Neuro-symbolic architecture",
+      "archive_mentions": [
+        258
+      ],
+      "original_description_available": true,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Model architecture selection; compare supported models, quality and memory",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 11,
+      "term": "Speculative decoding",
+      "archive_mentions": [
+        16,
+        66,
+        184,
+        185,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 12,
+      "term": "Medusa decoding",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 13,
+      "term": "Multi-token prediction",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 14,
+      "term": "FlashAttention",
+      "archive_mentions": [
+        16,
+        66,
+        107,
+        184,
+        185
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 15,
+      "term": "Flash-Decoding",
+      "archive_mentions": [
+        256
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 16,
+      "term": "PagedAttention",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 17,
+      "term": "Continuous batching",
+      "archive_mentions": [
+        66
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 18,
+      "term": "Prefix caching",
+      "archive_mentions": [
+        66
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 19,
+      "term": "Disaggregated inference",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 20,
+      "term": "Chunked prefill",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Compare backend decoding and cache options, TTFT and throughput",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 21,
+      "term": "Weight quantization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 22,
+      "term": "Activation quantization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 23,
+      "term": "KV-cache quantization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 24,
+      "term": "Knowledge distillation",
+      "archive_mentions": [
+        16,
+        160,
+        184,
+        199,
+        202
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 25,
+      "term": "Structured pruning",
+      "archive_mentions": [
+        16
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 26,
+      "term": "Unstructured sparsity",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 27,
+      "term": "Low-rank factorization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 28,
+      "term": "Mixed-precision inference",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 29,
+      "term": "Quantization-aware training",
+      "archive_mentions": [
+        16,
+        199
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 30,
+      "term": "Neural architecture search",
+      "archive_mentions": [
+        184
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "ModelSafety.VerifyAndPin",
+      "evaluation": "Compare pinned model variants on identical tasks; training methods offline only",
+      "disposition": "model-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 31,
+      "term": "Streaming visual tokenization",
+      "archive_mentions": [
+        240
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 32,
+      "term": "Temporal feature reuse",
+      "archive_mentions": [
+        247,
+        261
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 33,
+      "term": "Dynamic token pruning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 34,
+      "term": "Token merging",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 35,
+      "term": "Foveated perception",
+      "archive_mentions": [
+        69,
+        247,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 36,
+      "term": "Event-driven recognition",
+      "archive_mentions": [
+        52
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 37,
+      "term": "Multiscale feature pyramids",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 38,
+      "term": "Temporal attention",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 39,
+      "term": "Motion-compensated inference",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 40,
+      "term": "Adaptive keyframe selection",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "VisualCards.ClipLength",
+      "evaluation": "Evaluate adaptive visual processing, freshness and wrong-target rate",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 41,
+      "term": "Optical flow",
+      "archive_mentions": [
+        6,
+        12,
+        13,
+        17,
+        20,
+        28,
+        29,
+        32,
+        37,
+        41,
+        70,
+        94,
+        95,
+        111,
+        117,
+        118,
+        129,
+        157,
+        165,
+        170,
+        177,
+        181,
+        182,
+        189,
+        207,
+        214,
+        215,
+        222,
+        223,
+        229,
+        230,
+        231,
+        237,
+        238,
+        247,
+        258,
+        277
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 42,
+      "term": "Kalman filtering",
+      "archive_mentions": [
+        6,
+        17,
+        248
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 43,
+      "term": "Particle filtering",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 44,
+      "term": "Appearance embeddings",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 45,
+      "term": "Track-by-detection",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 46,
+      "term": "Occlusion reasoning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 47,
+      "term": "Scene graphs",
+      "archive_mentions": [
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 48,
+      "term": "Visual SLAM adaptation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 49,
+      "term": "Visual servoing",
+      "archive_mentions": [
+        145,
+        153,
+        154,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 50,
+      "term": "Spatiotemporal correspondence",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Evaluate tracking and re-acquisition; never authorize from prediction alone",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 51,
+      "term": "Real-time action chunking",
+      "archive_mentions": [
+        256
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 52,
+      "term": "Masked action chunking",
+      "archive_mentions": [
+        257
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 53,
+      "term": "Model predictive control",
+      "archive_mentions": [
+        138,
+        260
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 54,
+      "term": "Inverse kinematics",
+      "archive_mentions": [
+        145
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 55,
+      "term": "Minimum-jerk trajectories",
+      "archive_mentions": [
+        138
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 56,
+      "term": "S-curve motion profiles",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 57,
+      "term": "Behavior trees",
+      "archive_mentions": [
+        139,
+        145
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 58,
+      "term": "Hierarchical task planning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 59,
+      "term": "Action primitives",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 60,
+      "term": "Digital proprioception",
+      "archive_mentions": [
+        146,
+        153,
+        154
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.TryConsumeDispatchAdmission",
+      "evaluation": "Bound action sequences and verify each consequential effect",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 61,
+      "term": "World models",
+      "archive_mentions": [
+        155,
+        156,
+        157,
+        162,
+        163,
+        196,
+        198,
+        202,
+        205,
+        207,
+        210,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 62,
+      "term": "Latent dynamics models",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 63,
+      "term": "Counterfactual simulation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 64,
+      "term": "Predictive coding",
+      "archive_mentions": [
+        242
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 65,
+      "term": "Active inference",
+      "archive_mentions": [
+        242
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 66,
+      "term": "Monte Carlo tree search",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 67,
+      "term": "Beam search planning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 68,
+      "term": "Receding-horizon planning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 69,
+      "term": "Causal inference",
+      "archive_mentions": [
+        162
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 70,
+      "term": "Temporal abstraction",
+      "archive_mentions": [
+        260
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Evaluate planning on disposable fixtures; predictions are not observations",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 71,
+      "term": "Attention sinks",
+      "archive_mentions": [
+        256,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 72,
+      "term": "Episodic memory",
+      "archive_mentions": [
+        57,
+        157,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 73,
+      "term": "Semantic memory",
+      "archive_mentions": [
+        75,
+        96,
+        157
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 74,
+      "term": "Procedural memory",
+      "archive_mentions": [
+        158
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 75,
+      "term": "Hierarchical memory",
+      "archive_mentions": [
+        162
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 76,
+      "term": "Retrieval-augmented generation",
+      "archive_mentions": [
+        195,
+        263
+      ],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 77,
+      "term": "Graph retrieval",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 78,
+      "term": "Context distillation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 79,
+      "term": "Memory consolidation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 80,
+      "term": "Temporal retrieval",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.GenerateCore",
+      "evaluation": "Evaluate context retention and retrieval; separate private memory permissions",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 81,
+      "term": "Streaming transducers",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 82,
+      "term": "Cache-aware acoustic inference",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 83,
+      "term": "Incremental decoding",
+      "archive_mentions": [
+        57
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 84,
+      "term": "Voice activity detection",
+      "archive_mentions": [
+        13,
+        31,
+        169
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 85,
+      "term": "Adaptive endpointing",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 86,
+      "term": "Full-duplex interaction",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 87,
+      "term": "Barge-in detection",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 88,
+      "term": "Streaming neural synthesis",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 89,
+      "term": "Phoneme-aware synthesis",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 90,
+      "term": "Timestamp alignment",
+      "archive_mentions": [
+        221
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Streaming.Feed",
+      "evaluation": "Measure onset/endpoint latency, accuracy, continuity and interruption",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 91,
+      "term": "Kernel fusion",
+      "archive_mentions": [
+        6,
+        167,
+        236
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 92,
+      "term": "CUDA graphs",
+      "archive_mentions": [
+        12,
+        16,
+        17,
+        73,
+        167,
+        236
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 93,
+      "term": "Tensor-core acceleration",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 94,
+      "term": "Asynchronous GPU streams",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 95,
+      "term": "GPU-resident pipelines",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 96,
+      "term": "Persistent kernels",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 97,
+      "term": "Memory coalescing",
+      "archive_mentions": [
+        167
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 98,
+      "term": "Warp specialization",
+      "archive_mentions": [
+        182
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 99,
+      "term": "Tensor tiling",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 100,
+      "term": "Double buffering",
+      "archive_mentions": [
+        20,
+        167
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile accelerator kernels and transfers before backend changes",
+      "disposition": "backend-dependent",
+      "implementation_verified": false
+    },
+    {
+      "id": 101,
+      "term": "SIMD vectorization",
+      "archive_mentions": [
+        6,
+        18,
+        20,
+        236
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 102,
+      "term": "Profile-guided optimization",
+      "archive_mentions": [
+        19,
+        81,
+        187
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 103,
+      "term": "Link-time optimization",
+      "archive_mentions": [
+        81,
+        188
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 104,
+      "term": "Cache-aware algorithms",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 105,
+      "term": "Branch reduction",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 106,
+      "term": "Structure of arrays",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 107,
+      "term": "Allocation pooling",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 108,
+      "term": "Escape analysis",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 109,
+      "term": "Function multiversioning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 110,
+      "term": "Superoptimization",
+      "archive_mentions": [
+        109,
+        112,
+        113
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Profile allocations and CPU hot paths; differential correctness",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 111,
+      "term": "Graph partitioning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 112,
+      "term": "Static-shape specialization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 113,
+      "term": "Execution-provider routing",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 114,
+      "term": "Hardware-aware quantization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 115,
+      "term": "Operator substitution",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 116,
+      "term": "Accelerator admission control",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 117,
+      "term": "Asynchronous device execution",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 118,
+      "term": "Model residency scheduling",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 119,
+      "term": "Hardware-aware architecture search",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 120,
+      "term": "Dynamic workload migration",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "INFER",
+      "investigation_anchor": "Brain.StartCore",
+      "evaluation": "Measure provider support, residency and contention",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 121,
+      "term": "Early fusion",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 122,
+      "term": "Late fusion",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 123,
+      "term": "Cross-modal attention",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 124,
+      "term": "Shared embedding spaces",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 125,
+      "term": "Audio-visual synchronization",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 126,
+      "term": "Modality-specific experts",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 127,
+      "term": "Multimodal contrastive learning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 128,
+      "term": "Temporal grounding",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 129,
+      "term": "Cross-modal verification",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 130,
+      "term": "Adaptive modality selection",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "VISION",
+      "investigation_anchor": "PageLinks.PageAnchor",
+      "evaluation": "Fuse independent observations; test conflicting modalities",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 131,
+      "term": "Supervised fine-tuning",
+      "archive_mentions": [
+        199
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 132,
+      "term": "LoRA",
+      "archive_mentions": [
+        160,
+        198,
+        199
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 133,
+      "term": "QLoRA",
+      "archive_mentions": [
+        199
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 134,
+      "term": "Imitation learning",
+      "archive_mentions": [
+        145,
+        148,
+        150,
+        153,
+        154,
+        159,
+        197
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 135,
+      "term": "Offline reinforcement learning",
+      "archive_mentions": [
+        150,
+        159
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 136,
+      "term": "Curriculum learning",
+      "archive_mentions": [
+        159,
+        197
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 137,
+      "term": "Active learning",
+      "archive_mentions": [
+        159,
+        197
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 138,
+      "term": "Self-supervised learning",
+      "archive_mentions": [
+        155,
+        159,
+        197,
+        202
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 139,
+      "term": "Contrastive learning",
+      "archive_mentions": [
+        197
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 140,
+      "term": "Continual learning",
+      "archive_mentions": [
+        155,
+        159,
+        160,
+        197,
+        202,
+        205,
+        210
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.Decode",
+      "evaluation": "Offline training research only; consented or synthetic datasets, frozen holdout",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 141,
+      "term": "Verifier-guided generation",
+      "archive_mentions": [
+        241
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 142,
+      "term": "Self-consistency",
+      "archive_mentions": [
+        195
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 143,
+      "term": "Process supervision",
+      "archive_mentions": [
+        241
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 144,
+      "term": "Outcome supervision",
+      "archive_mentions": [
+        241
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 145,
+      "term": "Test-time computation",
+      "archive_mentions": [
+        241
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 146,
+      "term": "Hierarchical reasoning",
+      "archive_mentions": [
+        6,
+        240
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 147,
+      "term": "Constraint solving",
+      "archive_mentions": [
+        109,
+        186,
+        228
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 148,
+      "term": "Program synthesis",
+      "archive_mentions": [
+        109,
+        112,
+        113,
+        150
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 149,
+      "term": "Symbolic planning",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 150,
+      "term": "Adaptive model cascades",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "Live.Understand",
+      "evaluation": "Compare verifier and planner quality with bounded compute",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 151,
+      "term": "Earliest deadline first",
+      "archive_mentions": [
+        227
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 152,
+      "term": "Backpressure",
+      "archive_mentions": [
+        6,
+        20,
+        57,
+        65,
+        167,
+        229,
+        236
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 153,
+      "term": "Bounded queues",
+      "archive_mentions": [
+        55,
+        152,
+        229,
+        236
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 154,
+      "term": "Latest-frame scheduling",
+      "archive_mentions": [
+        57
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 155,
+      "term": "Work stealing",
+      "archive_mentions": [
+        90,
+        227
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 156,
+      "term": "Priority isolation",
+      "archive_mentions": [
+        229
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 157,
+      "term": "Deadline propagation",
+      "archive_mentions": [
+        227
+      ],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 158,
+      "term": "Lock-free data structures",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 159,
+      "term": "Read-copy-update",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 160,
+      "term": "Generation-based cancellation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "TURN",
+      "investigation_anchor": "TaskOrchestration.InvalidateDispatchAdmission",
+      "evaluation": "Stress queues, deadlines, cancellation and stale effects",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 161,
+      "term": "QUIC multiplexing",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 162,
+      "term": "WebRTC media transport",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 163,
+      "term": "Zero-copy IPC",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 164,
+      "term": "Shared-memory ring buffers",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 165,
+      "term": "Delta encoding",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 166,
+      "term": "Adaptive bitrate",
+      "archive_mentions": [
+        65
+      ],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 167,
+      "term": "Connection pooling",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 168,
+      "term": "Binary serialization",
+      "archive_mentions": [
+        65,
+        90
+      ],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 169,
+      "term": "Jitter buffering",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 170,
+      "term": "Application-level flow control",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PLAYBACK",
+      "investigation_anchor": "Voice.StreamPcm16",
+      "evaluation": "Evaluate transport only if needed; bounded buffers and flow control",
+      "disposition": "conditional",
+      "implementation_verified": false
+    },
+    {
+      "id": 171,
+      "term": "Semantic entropy",
+      "archive_mentions": [
+        251,
+        252,
+        255
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 172,
+      "term": "Conformal prediction",
+      "archive_mentions": [
+        252,
+        254,
+        255
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 173,
+      "term": "Selective prediction",
+      "archive_mentions": [
+        252,
+        255
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 174,
+      "term": "Out-of-distribution detection",
+      "archive_mentions": [
+        252
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 175,
+      "term": "Confidence calibration",
+      "archive_mentions": [
+        6,
+        21,
+        52,
+        95,
+        255
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 176,
+      "term": "Circuit breakers",
+      "archive_mentions": [
+        6,
+        57,
+        90,
+        227
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 177,
+      "term": "Watchdog supervision",
+      "archive_mentions": [
+        6,
+        111
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 178,
+      "term": "Fault injection",
+      "archive_mentions": [
+        7,
+        68,
+        97,
+        111,
+        178,
+        219,
+        223,
+        229,
+        238,
+        251
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 179,
+      "term": "Systematic concurrency testing",
+      "archive_mentions": [
+        228,
+        229,
+        237,
+        238,
+        251
+      ],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 180,
+      "term": "Formal model checking",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "ASR",
+      "investigation_anchor": "Voice.SameAudioControl",
+      "evaluation": "Calibrate abstention and fault recovery; test false actions and races",
+      "disposition": "candidate",
+      "implementation_verified": false
+    },
+    {
+      "id": 181,
+      "term": "Abstract syntax tree transformation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 182,
+      "term": "Compiler intermediate representation analysis",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 183,
+      "term": "Counterexample-guided synthesis",
+      "archive_mentions": [
+        109
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 184,
+      "term": "Symbolic execution",
+      "archive_mentions": [
+        109
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 185,
+      "term": "Differential testing",
+      "archive_mentions": [
+        7,
+        68,
+        90,
+        109,
+        258
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 186,
+      "term": "Property-based testing",
+      "archive_mentions": [
+        7,
+        68,
+        75,
+        90,
+        110
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 187,
+      "term": "Mutation testing",
+      "archive_mentions": [
+        90
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 188,
+      "term": "Automated program repair",
+      "archive_mentions": [
+        109,
+        112,
+        113
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 189,
+      "term": "Genetic improvement",
+      "archive_mentions": [
+        109,
+        113
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 190,
+      "term": "Translation validation",
+      "archive_mentions": [
+        109
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "Brain.Complete",
+      "evaluation": "Offline engineering tooling; differential and property tests before optimization",
+      "disposition": "experiment",
+      "implementation_verified": false
+    },
+    {
+      "id": 191,
+      "term": "Neuromorphic processing",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 192,
+      "term": "Spiking neural networks",
+      "archive_mentions": [
+        198
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 193,
+      "term": "Reservoir computing",
+      "archive_mentions": [
+        198
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 194,
+      "term": "Liquid neural networks",
+      "archive_mentions": [
+        198
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 195,
+      "term": "Differentiable programming",
+      "archive_mentions": [
+        211,
+        242
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 196,
+      "term": "Evolutionary architecture search",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 197,
+      "term": "Bayesian optimization",
+      "archive_mentions": [
+        109
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 198,
+      "term": "Pareto optimization",
+      "archive_mentions": [
+        111,
+        187
+      ],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 199,
+      "term": "Digital twin simulation",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    },
+    {
+      "id": 200,
+      "term": "Self-healing architecture",
+      "archive_mentions": [],
+      "original_description_available": false,
+      "knowledge": "PERF",
+      "investigation_anchor": "AudioHardwareAcceptance.ProfileContentionAsync",
+      "evaluation": "Research alternatives; require measured benefit before dependency or architecture change",
+      "disposition": "defer",
+      "implementation_verified": false
+    }
+  ]
+}
