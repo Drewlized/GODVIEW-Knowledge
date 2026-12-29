@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GODVIEW · Screen processing</title>
+<style>body{background:#101618;color:#ecf4f5;font:17px/1.55 system-ui;margin:6vh auto;padding:0 6%;max-width:660px}small,output{color:#69e8d2}input,select{accent-color:#69e8d2;font:inherit}label{display:block;margin:1.5em 0}input,meter{display:block;width:100%}section{background:#202d33;padding:1em;border-radius:12px}h1{line-height:1.2}output{float:right}b{font-size:1.3em}meter{height:24px}</style>
+<small>GODVIEW / RECONSTRUCTION · PAGE 15</small><h1>Screen processing calculator</h1>
+<p>One transfer per frame at four bytes per pixel. Adjust the share of the screen that changes.</p>
+<label>Resolution <select id="res"><option value="1920">1920 × 1080</option><option value="2560" selected>2560 × 1440</option><option value="3840">3840 × 2160</option></select></label>
+<label>Capture rate <output id="rate"></output><input id="fps" type="range" min="1" max="240" value="60"></label>
+<label>Selected area <output id="pct"></output><input id="area" type="range" min="0" max="100" value="20"></label>
+<section aria-live="polite">Full frame · <b id="full"></b><meter aria-label="Full frame" value="1"></meter><br>Selected area · <b id="partial"></b><meter aria-label="Selected region" id="bar"></meter><p id="saving"></p></section>
+<p>Rates use decimal GB/s. Pixel volume alone cannot predict application speed. Capture, synchronization and inference may still process the entire frame.</p>
+<script>
+function rates(w,f,a){const total=w*(w*9/16)*4*f/1e9;return [total,total*a/100,100-a]}
+const el=id=>document.getElementById(id)
+function show(){
+ const f=+el('fps').value,a=+el('area').value,[t,r,s]=rates(+el('res').value,f,a)
+ el('rate').value=f+' FPS'
+ el('pct').value=a+'%'
+ el('full').textContent=t.toFixed(2)+' GB/s'
+ el('partial').textContent=r.toFixed(2)+' GB/s'
+ el('bar').value=a/100
+ el('saving').textContent=s+'% theoretical reduction in processed pixels'
+}
+document.addEventListener('input',show)
+show()
+</script></html>

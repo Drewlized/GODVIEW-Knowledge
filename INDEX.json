@@ -1,8 +1,14 @@
 {
-  "version": 2,
+  "version": 3,
   "status": "incomplete",
   "entrypoint": "START_HERE.md",
   "records": [
+    {
+      "id": "visuals",
+      "path": "archive/visuals-2026-12-29/README.md",
+      "assets": 25,
+      "manifest": "archive/visuals-2026-12-29/assets.json"
+    },
     {
       "id": "print",
       "path": "archive/print-2026-12-29/README.md",

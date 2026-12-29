@@ -1,0 +1,289 @@
+[
+  {
+    "file": "originals/01.webp",
+    "original": "image(2).webp",
+    "sha256": "ccc8fb01c7913145a43cacb60b42e16d0945a257dd97858a9e58092c462dc3a7",
+    "bytes": 32824,
+    "title": "Changed regions and GPU I/O binding",
+    "pages": [
+      14,
+      15
+    ],
+    "description": "Full frame vs changed areas. GPU preprocessing avoids a CPU round trip when buffers and execution providers are compatible."
+  },
+  {
+    "file": "originals/02.webp",
+    "original": "image(3).webp",
+    "sha256": "1fd552a667e958d7e3eb5fdd2af43170e284af6d78950e8c613191ff28369f01",
+    "bytes": 25964,
+    "title": "Screen processing calculator",
+    "pages": [
+      15
+    ],
+    "description": "2560 × 1440 at 60 FPS and 20% selected area. One 32-bit transfer gives 0.88 vs 0.18 GB/s. The 80% reduction concerns pixel volume."
+  },
+  {
+    "file": "originals/03.webp",
+    "original": "image(4).webp",
+    "sha256": "3366319a9bfec550435b2dde3fd6ef6cf67c8eedac3b59a933f1c663deb25056",
+    "bytes": 36222,
+    "title": "Object detection and segmentation",
+    "pages": [
+      17
+    ],
+    "description": "RT-DETR, YOLO, Grounding DINO and Segment Anything 2."
+  },
+  {
+    "file": "originals/04.webp",
+    "original": "image(5).webp",
+    "sha256": "2fe2de8165df41ce5939b8fbb9fff11185192dfb5e92d2095a892e7be6f0e05d",
+    "bytes": 25626,
+    "title": "Continuous processing",
+    "pages": [
+      23
+    ],
+    "description": "Sequential capture, analysis and execution compared with concurrent vision, audio, reasoning and actions."
+  },
+  {
+    "file": "originals/05.webp",
+    "original": "image(6).webp",
+    "sha256": "fc0bc1fbcd1384b5532a49a60bed10de14ca04eac964522a61bf9e8655274893",
+    "bytes": 28888,
+    "title": "Skydive comparison chart",
+    "pages": [
+      24,
+      22
+    ],
+    "description": "The chart reports 17× and 26× visual response and 5.5× desktop task performance. Historical claims only."
+  },
+  {
+    "file": "originals/06.webp",
+    "original": "image(7).webp",
+    "sha256": "eac21b4f482a4c4762b12ff4a8ce0e9e09ce1a22e6c9105c226ab7ae38a7729f",
+    "bytes": 75228,
+    "title": "GODVIEW target architecture",
+    "pages": [
+      26,
+      27
+    ],
+    "description": "Desktop, audio and Windows state feed perception, a world model, planning, validation, execution and continuous verification."
+  },
+  {
+    "file": "originals/07.webp",
+    "original": "image(8).webp",
+    "sha256": "c5266b82400d8146b24dc62ad92c67d2881f7e85481d261541014d515d99b3e6",
+    "bytes": 110660,
+    "title": "Text and icon annotations",
+    "pages": [
+      28,
+      29
+    ],
+    "description": "Mobile, PowerPoint and GitLab examples with numbered boxes. See OmniParser for related research."
+  },
+  {
+    "file": "originals/08.webp",
+    "original": "image(9).webp",
+    "sha256": "14e771ce5d7cde531656dbdd95aab22dbe1bee7cf0a60374d388a31cd4c43b6d",
+    "bytes": 47836,
+    "title": "ScreenSeekeR grounding",
+    "pages": [
+      120,
+      29
+    ],
+    "description": "OS Atlas and ReGround compared with progressive search for a toolbar control."
+  },
+  {
+    "file": "originals/09.webp",
+    "original": "image(10).webp",
+    "sha256": "aab6aad1391a960c96ad5e75abeaebaa55ca196bc503a3e514d36cebabc60fa2",
+    "bytes": 71550,
+    "title": "Optical flow vectors",
+    "pages": [
+      13
+    ],
+    "description": "Green arrows illustrate apparent motion across a street scene."
+  },
+  {
+    "file": "originals/10.webp",
+    "original": "image(20261229-192751).webp",
+    "sha256": "73cb05ae1bccba94160a90b44385f561fb89fe38f6f363f543c61f534e30e23e",
+    "bytes": 26638,
+    "title": "Motion tracking across frames",
+    "pages": [
+      13
+    ],
+    "description": "Detect once, estimate movement and periodically revalidate identity. SDK throughput is workload specific."
+  },
+  {
+    "file": "originals/11.webp",
+    "original": "image(20261229-192801).webp",
+    "sha256": "95a360f12dd2a21e455cda3e2c8b4d80796a5ce8f0695e253463d9c128f84b41",
+    "bytes": 93094,
+    "title": "Hand landmark map",
+    "pages": [
+      17,
+      18
+    ],
+    "description": "Wrist 0, thumb 1–4, index 5–8, middle 9–12, ring 13–16, pinky 17–20."
+  },
+  {
+    "file": "originals/12.webp",
+    "original": "image(20261229-192805).webp",
+    "sha256": "bfeb5268fddebfe145d920e854d7fdaf8d605b23b90c7a28e406318bdc390d70",
+    "bytes": 35146,
+    "title": "Stop gesture",
+    "pages": [
+      17,
+      18
+    ],
+    "description": "Right hand open, key points and a Stop label. Demo display shows 29.73 FPS."
+  },
+  {
+    "file": "originals/13.webp",
+    "original": "image(20261229-192810).webp",
+    "sha256": "5438ada1f5e0b1f72bece0db674a0449b8058c0664060a2f7c5fb7e062d07782",
+    "bytes": 23396,
+    "title": "Open palm example",
+    "pages": [
+      17,
+      18
+    ],
+    "description": "Camera landmark overlay shows 19.1 ms and 74% for one example."
+  },
+  {
+    "file": "originals/14.webp",
+    "original": "image(20261229-192820).webp",
+    "sha256": "68c02789ced5e7fd8af3c001a43b0ea5170d65b2e6c0085ab5a4ef2fe4eadaa5",
+    "bytes": 36352,
+    "title": "Continuous processing with context",
+    "pages": [
+      23
+    ],
+    "description": "Alternate crop of 04 with the surrounding rationale."
+  },
+  {
+    "file": "originals/15.webp",
+    "original": "image(20261229-192830).webp",
+    "sha256": "6d3181cd939c052e912398fc8f2b1db13f98b5bcf4ea58fd30e59f7fe58e8f77",
+    "bytes": 71462,
+    "title": "Target architecture alternate capture",
+    "pages": [
+      26,
+      27
+    ],
+    "description": "Second view of 06 including the verification feedback path and cross-cutting systems."
+  },
+  {
+    "file": "originals/16.webp",
+    "original": "image(20261229-192834).webp",
+    "sha256": "8578121847dd510d64450d6c7d98f669bee4fbec65df1a8bba8e5c3a7642ccd7",
+    "bytes": 16080,
+    "title": "Skydive comparison detail",
+    "pages": [
+      24,
+      22
+    ],
+    "description": "Alternate crop of 05. Visual response and complete task times are distinct metrics."
+  },
+  {
+    "file": "originals/17.webp",
+    "original": "image(20261229-192843).webp",
+    "sha256": "67337807c6eddca5cb89b2c19694e06a65f75c0ffdd306177312140f2ae55736",
+    "bytes": 24746,
+    "title": "ScreenSpot-Pro grounding",
+    "pages": [
+      29,
+      120
+    ],
+    "description": "Chart shows 18.9% and 48.1% for baseline and cascaded visual search."
+  },
+  {
+    "file": "originals/18.webp",
+    "original": "image(20261229-192848).webp",
+    "sha256": "9fc5adee34595a758e3a95abc918de1c2c958c865e2be7b159d3e88cbd704cb3",
+    "bytes": 27102,
+    "title": "Mouse control and verification",
+    "pages": [
+      30,
+      31
+    ],
+    "description": "Identify the requested operation and application, validate target coordinates, move, then check the result."
+  },
+  {
+    "file": "originals/19.webp",
+    "original": "image(20261229-192852).webp",
+    "sha256": "13053ad3702415bb7f187b2802d67cf5ebe7ce26da88016ed9117345420910e4",
+    "bytes": 31276,
+    "title": "Windows audio and interruption",
+    "pages": [
+      31
+    ],
+    "description": "Selected input, WASAPI conversion, speech recognition and interruption detection, synthesis and selected output. Physical and virtual devices receive equal treatment."
+  },
+  {
+    "file": "originals/20.svg",
+    "original": "download.svg",
+    "sha256": "180c55b05f7fc33e0aa0ffd34196a47afac87af7039e8393fba72dca5560a282",
+    "bytes": 3980,
+    "title": "Desktop perception loop · SVG",
+    "pages": [
+      116
+    ],
+    "description": "Capture and UI semantics feed change detection, perception, persistent tracking, world model, decisions, validated control and verification."
+  },
+  {
+    "file": "originals/21.webp",
+    "original": "image(20261229-192935).webp",
+    "sha256": "9ff75acea8c8ee2333a1bbd8be86e16d71c1d61ef9929fcbcc35c271a5705064",
+    "bytes": 12622,
+    "title": "Speculative execution",
+    "pages": [
+      48
+    ],
+    "description": "Plan four steps and verify each locally. A changed target requires revalidation."
+  },
+  {
+    "file": "originals/22.webp",
+    "original": "image(20261229-192942).webp",
+    "sha256": "46399532be6cb2c5fdc6345e597d039dd29918a6ecdbabba6a3168ddc64cbdf5",
+    "bytes": 15656,
+    "title": "Set-of-Marks",
+    "pages": [
+      50
+    ],
+    "description": "File 1, Edit 2, Settings 3, Search 4, Document 5, Save 6. Resolve a mark against current state before acting."
+  },
+  {
+    "file": "originals/23.webp",
+    "original": "image(20261229-192945).webp",
+    "sha256": "064e808e41cc2a2f994a959f881f2e20009ef154d4fb6b80f038cd717c6d6d49",
+    "bytes": 45548,
+    "title": "Seven-layer visual perception",
+    "pages": [
+      51
+    ],
+    "description": "Acquisition, change detection, structural understanding, visual recognition, tracking, semantic reasoning and world state."
+  },
+  {
+    "file": "originals/24.webp",
+    "original": "image(20261229-192949).webp",
+    "sha256": "842f9b97b8d12fa83aceef8304d06e95f6291bcb73f29d77df504064bfcd952c",
+    "bytes": 27154,
+    "title": "Accelerator selection",
+    "pages": [
+      53
+    ],
+    "description": "Compare TensorRT or CUDA, OpenVINO and Windows ML on accuracy, latency, memory and stability. Retain fallback."
+  },
+  {
+    "file": "originals/25.webp",
+    "original": "image(20261229-192956).webp",
+    "sha256": "89d521d20e6920b8f42edf7d15f2fbcdd3dd9af9b2023b674272c86672a4e7cb",
+    "bytes": 21324,
+    "title": "Bounded latest-frame pipeline",
+    "pages": [
+      54
+    ],
+    "description": "F8 replaces obsolete visual frames F1 through F7 where appropriate. Do not infer an audio dropping policy."
+  }
+]
