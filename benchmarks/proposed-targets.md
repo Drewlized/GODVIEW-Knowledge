@@ -1,0 +1,3 @@
+# Proposed targets, not measured
+Capture 30 -> 60–120 FPS; tracking 30 -> 60 FPS; preprocessing 16 -> 5 ms; local dispatch 30 -> 10 ms; emergency interruption 100 -> 50 ms; playback interruption 150 -> 75 ms; first partial transcript 500 -> 200 ms; target reacquisition 500 -> 150 ms; known UI target accuracy 95 -> 99%; redundant visual processing reduction 30 -> 70%; soak 24 -> 72 hours; zero unintended actions in acceptance tests.
+Illustrative formulas: Amdahl speedup = 1/((1-p)+p/s); hybrid vision work per second = fps*(d/N+t*(1-1/N)); ideal two-stage pipeline elapsed = r+a+(n-1)*max(r,a); sequential = n*(r+a). 4K RGBA 60 FPS two copies ~3.98 GB/s. These are theoretical models; verify assumptions and measure actual system.
