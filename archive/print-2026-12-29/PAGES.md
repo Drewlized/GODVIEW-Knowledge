@@ -1,0 +1,187 @@
+# First lines by printed page
+
+- [001](pages/001.md) can we use this chat to basically gheras all information to make the most perfect promp of
+- [002](pages/002.md) Security                         Permission boundaries and safe autonomous execution
+- [003](pages/003.md) Hugging Face                                    AI models and benchmarks
+- [004](pages/004.md) VISION                                  HEARING                                    SENSORS
+- [005](pages/005.md) Proposed closed-loop architecture: observe, understand, decide, act, verify and update.
+- [006](pages/006.md) Refactor                       Improve internal code structure
+- [007](pages/007.md) Root-cause analysis · Empirical validation · Reproducible benchmarking · Differential test
+- [008](pages/008.md) PRIMARY MISSION
+- [009](pages/009.md) ENGINEERING GOVERNANCE
+- [010](pages/010.md) All the things, methods of how to do this, how to make it very accurate, you know? We need
+- [011](pages/011.md) GODVIEW AI ENGINE
+- [012](pages/012.md) TensorRT                                     Optimized neural network inference
+- [013](pages/013.md) For GODVIEW, native Windows capture combined with GPU-resident processing may be a more pr
+- [014](pages/014.md) Small embedding models                           Local contextual retrieval
+- [015](pages/015.md) Copy image back to GPU
+- [016](pages/016.md) Research collection C — Advanced model optimization
+- [017](pages/017.md) NVIDIA reports approximately 30% performance improvement from CUDA Graphs in particular LL
+- [018](pages/018.md) Technology                                Application
+- [019](pages/019.md) Profile-guided optimization                                         .NET runtime configura
+- [020](pages/020.md) Audio interruption latency                      Under 150 ms for local playback cancellati
+- [021](pages/021.md) Prioritize GPU-resident processing, zero-copy data paths, reusable inference sessions, asy
+- [022](pages/022.md) I've deliberately separated documented vendor capabilities, proposed implementation strate
+- [023](pages/023.md) Reported human median                                                                     
+- [024](pages/024.md) Conceptual comparison based on OpenAI's published engineering description.
+- [025](pages/025.md) GODVIEW — Target architecture
+- [026](pages/026.md) EYES                                      EARS                                   CONTEXT
+- [027](pages/027.md) HANDS                                              VOICE                                  
+- [028](pages/028.md) Sensitive-action confirmation                                        Documented           
+- [029](pages/029.md) Small target recognition          Cascaded region search                         High-reso
+- [030](pages/030.md) Proposed intelligent mouse-control sequence
+- [031](pages/031.md) Implementation resources
+- [032](pages/032.md) 7. GODVIEW's hardware optimization center
+- [033](pages/033.md) Unintended actions in safety tests                                           0            
+- [034](pages/034.md) Primary technology
+- [035](pages/035.md) Skydive System Card                                      Fast computer-use safety evaluati
+- [036](pages/036.md) 10                 Virtual hands and precision control
+- [037](pages/037.md) This conversation will serve as our central research workspace. We will not consider a pha
+- [038](pages/038.md) 11      Advanced prompt and context engineering
+- [039](pages/039.md) Semantic Scholar
+- [040](pages/040.md) Unified intelligence system
+- [041](pages/041.md) Living technology map. New research will expand these branches rather than create disconne
+- [042](pages/042.md) SendInput                       Keyboard and mouse input                              Micr
+- [043](pages/043.md) Default visual response                                                      Fastest visua
+- [044](pages/044.md) Proposed GODVIEW architecture, not a claim about Skydive's proprietary internal implementa
+- [045](pages/045.md) Completeness: Investigate all relevant subsystems and reasonable alternatives.
+- [046](pages/046.md) We are now expanding beyond individual libraries and investigating complete, functioning c
+- [047](pages/047.md) GODVIEW ORCHESTRATOR
+- [048](pages/048.md) Example: Opening an application and entering text
+- [049](pages/049.md) Proposed improvement: use lightweight continuous tracking, local semantic recognition and 
+- [050](pages/050.md) Set-of-Marks interface recognition
+- [051](pages/051.md) GODVIEW — Intelligent visual perception stack
+- [052](pages/052.md) Additional methods to investigate
+- [053](pages/053.md) Proposed automatic accelerator selection
+- [054](pages/054.md) Technique                                        Potential benefit
+- [055](pages/055.md) GODVIEW should investigate bounded queues, frame timestamps, maximum observation age and s
+- [056](pages/056.md) User intent
+- [057](pages/057.md) Precise targeting                         Select a small toolbar icon
+- [058](pages/058.md) Research checkpoint 002
+- [059](pages/059.md) Instead of forcing an AI to interpret screenshots and physically click everything, HCU all
+- [060](pages/060.md) Read a textbox                    Screenshot and OCR                         Accessibility
+- [061](pages/061.md) 3. Ponder & Press — Specialized visual targeting
+- [062](pages/062.md) Live desktop                                                    Structured world state
+- [063](pages/063.md) Adaptive visual attention simulator
+- [064](pages/064.md) Application becomes unresponsive                        Recovery diagnostics
+- [065](pages/065.md) Desktop Window Manager                          Window composition information            
+- [066](pages/066.md) Discovery 007 — Local AI inference alternatives
+- [067](pages/067.md) Discovery 008 — Community recommendations and practical limitations
+- [068](pages/068.md) 3.04× theoretical speedup
+- [069](pages/069.md) Audio device management                                                                   
+- [070](pages/070.md) The main unresolved limitation remains repository-specific compatibility. The proposed arc
+- [071](pages/071.md) 09 Thermal and power management
+- [072](pages/072.md) Technical sources:
+- [073](pages/073.md) 4. Deep hardware research — beyond basic GPU acceleration
+- [074](pages/074.md) INTELLIGENT WORKLOAD SCHEDULER
+- [075](pages/075.md) Competing GPU workloads                 Resource budgets and workload admission
+- [076](pages/076.md) Select research domain
+- [077](pages/077.md) Category                    Applicable research domains
+- [078](pages/078.md) We still have considerable research ahead, especially in the domains we have only identifi
+- [079](pages/079.md) JavaScript            Web automation and scripting                                        
+- [080](pages/080.md) USER INTERFACE
+- [081](pages/081.md) 4. C++ — comprehensive native engineering research
+- [082](pages/082.md) mimalloc                                    Alternative memory allocation
+- [083](pages/083.md) C# GODVIEW APPLICATION
+- [084](pages/084.md) Named pipes                              Isolated local services
+- [085](pages/085.md) 8. Creative optimization — selective native migration
+- [086](pages/086.md) Newly discovered Microsoft AI runtime alternatives
+- [087](pages/087.md) USER ENGINEERING REQUEST
+- [088](pages/088.md) 11. Intelligent code reading and editing
+- [089](pages/089.md) A hybrid developer assistant should choose among these methods rather than relying on simu
+- [090](pages/090.md) Engineering area          Methods to research
+- [091](pages/091.md) 02 Advanced C#
+- [092](pages/092.md) Maintain stable language boundaries, explicit resource ownership, dependency transparency,
+- [093](pages/093.md) 1. Current research coverage
+- [094](pages/094.md) Long-running reliability                                                                  
+- [095](pages/095.md) GPU shader and kernel implementation examples                                        High
+- [096](pages/096.md) E. Audio, ears and voice
+- [097](pages/097.md) Real-time visual annotations                                                         High
+- [098](pages/098.md) Release acceptance and regression gates                                                   
+- [099](pages/099.md) HUMAN INTERACTION
+- [100](pages/100.md) 5. Mandatory Phase 01 completion gates
+- [101](pages/101.md) Final Phase 01 assessment
+- [102](pages/102.md) If an open-source project supports Linux but not Windows, investigate porting it. If a lib
+- [103](pages/103.md) PROMISING OPEN-SOURCE TECHNOLOGY
+- [104](pages/104.md) vkd3d-proton          Direct3D 12 implementation over Vulkan                              
+- [105](pages/105.md) Linux shared objects                           Windows DLLs with compatible interfaces
+- [106](pages/106.md) r/cpp_questions — Preparing a Linux C++ project for Windows
+- [107](pages/107.md) Explicit ownership                              Prevent leaks and use-after-free defects
+- [108](pages/108.md) IDENTIFY ENGINEERING PROBLEM
+- [109](pages/109.md) 7. Automatic program repair
+- [110](pages/110.md) Optuna                             Optimization experiments
+- [111](pages/111.md) Pareto optimization                  Identify useful speed, accuracy and resource trade-of
+- [112](pages/112.md) 11. Creative engineering performance evaluator
+- [113](pages/113.md) Independent patch correctness assessment                                                  
+- [114](pages/114.md) Hardware acceleration
+- [115](pages/115.md) Also, also, if there is things that we're still missing, remember you need to gather infor
+- [116](pages/116.md) DESKTOP CAPTURE                                                SEMANTIC CAPTURE
+- [117](pages/117.md) Proposed closed-loop perception architecture. The feedback path maintains an updated under
+- [118](pages/118.md) KCF                            Correlation-filter tracking                                
+- [119](pages/119.md) Potential improvement calculator
+- [120](pages/120.md) Source code, research papers and benchmark details
+- [121](pages/121.md) Progressive visual attention
+- [122](pages/122.md) Changed desktop area                                                                      
+- [123](pages/123.md) Depth estimation                                                 Depth Anything V2
+- [124](pages/124.md) Redundant visual computation                                         30% reduction        
+- [125](pages/125.md) Computer control: precise mouse algorithms, keyboard handling, Windows application automat
+- [126](pages/126.md) GPU MODE Resource Stream
+- [127](pages/127.md) CUDA Handbook                       GPU architecture and programming                    Cu
+- [128](pages/128.md) 4. Hidden tracking benchmark resources
+- [129](pages/129.md) Optical flow                                  Neural tracker                              
+- [130](pages/130.md) However, undocumented Windows interfaces can change without warning. We should prioritize 
+- [131](pages/131.md) r/computervision                       Tracking, detection and recognition
+- [132](pages/132.md) ENGINEERING QUESTION
+- [133](pages/133.md) Find advanced tutorials                          Deep dive, masterclass, technical lecture
+- [134](pages/134.md) Advanced mouse movement and human-computer interaction research.
+- [135](pages/135.md) Mission planning                  Multi-step computer tasks
+- [136](pages/136.md) EYES                                        EARS                              SENSORS
+- [137](pages/137.md) BehaviorTree.CPP                           Intelligent behavior execution
+- [138](pages/138.md) Virtual mouse movement comparison
+- [139](pages/139.md) 4. Behavioral intelligence — an alternative to constant AI reasoning
+- [140](pages/140.md) Additional AI replanning requests                                                         
+- [141](pages/141.md) Lava                                                        Neuromorphic computation
+- [142](pages/142.md) GPUView                                                  CPU/GPU synchronization analysis
+- [143](pages/143.md) The Architecture of Open Source Applications                  Real-world software architec
+- [144](pages/144.md) Separate established evidence, published experimental results, community recommendations, 
+- [145](pages/145.md) We should study how robotic engineers build autonomous systems, how AI researchers develop
+- [146](pages/146.md) Fault-tolerant control                              Recover when actions or components fai
+- [147](pages/147.md) 7 billion                                                                          970,000
+- [148](pages/148.md) These projects introduce important possibilities for imitation learning, simulation, predi
+- [149](pages/149.md) Conventional                                                                              
+- [150](pages/150.md) USER DEMONSTRATES AUTHORIZED TASK
+- [151](pages/151.md) Recording must be explicitly authorized, exclude credentials and sensitive content, and re
+- [152](pages/152.md) Implementation resources
+- [153](pages/153.md) C++ library                                        Python AI                              
+- [154](pages/154.md) 09 Learning from demonstrations
+- [155](pages/155.md) Learning from demonstrations                                   Preliminary
+- [156](pages/156.md) Meta's JEPA-WMs research provides model weights, training code and datasets for investigat
+- [157](pages/157.md) TD-MPC2                   Model-based control and planning                                
+- [158](pages/158.md) Procedural memory
+- [159](pages/159.md) One developer reported reducing response latency from approximately 14.5 seconds to 1.1 se
+- [160](pages/160.md) Knowledge distillation                      Transfer capabilities to smaller models
+- [161](pages/161.md) AUTHORIZED EXPERIENCE
+- [162](pages/162.md) Operations research                                Optimize scheduling and resource alloca
+- [163](pages/163.md) 6               Network optimization and distributed intelligence
+- [164](pages/164.md) GODVIEW INTELLIGENCE
+- [165](pages/165.md) Tensor cores                Accelerated matrix operations                         AI infer
+- [166](pages/166.md) 3. GPU memory — one of the biggest optimization opportunities
+- [167](pages/167.md) Optimized scenario                                                                        
+- [168](pages/168.md) This could simplify GODVIEW's support for NVIDIA, Intel, AMD and Qualcomm hardware without
+- [169](pages/169.md) Official implementation resources
+- [170](pages/170.md) Windows 11 also exposes Direct3D 12 hardware video encoding. Microsoft documents H.264 and
+- [171](pages/171.md) Instruction pipelines                   Efficient execution
+- [172](pages/172.md) Action validation                                                                Backgroun
+- [173](pages/173.md) PowerShell                                   Automation and diagnostics
+- [174](pages/174.md) PowerShell documentation                           Official programming guidance
+- [175](pages/175.md) Illustrative simultaneous workload execution
+- [176](pages/176.md) Potential latency reduction                                                     Theoretica
+- [177](pages/177.md) Swarm architecture research candidates
+- [178](pages/178.md) Real-time audio intelligence                                                              
+- [179](pages/179.md) Make sure you do absolutely cover everything, anything that is related to absolutely every
+- [180](pages/180.md) Memory updated
+- [181](pages/181.md) Worked for 6s
+- [182](pages/182.md) Do that first. Do that first because we cannot lose any information that we already got. A
+- [183](pages/183.md) GODVIEW Resear…
+- [184](pages/184.md) Four layers of knowledge
+- [185](pages/185.md) Astra and Luna will be able to locate information, inspect its original source, and retrie

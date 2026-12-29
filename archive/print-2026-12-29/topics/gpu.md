@@ -1,0 +1,62 @@
+# gpu · keyword matches by frequency
+
+- [012](../pages/012.md) TensorRT                                     Optimized neural network inference
+- [165](../pages/165.md) NVENC                       Hardware video encoding                               Efficient authorized sc
+- [073](../pages/073.md) CUDA–Direct3D interoperability       GPU-resident desktop processing           CUDA documentation
+- [084](../pages/084.md) CUDA C++                           NVIDIA GPU computation
+- [032](../pages/032.md) NVIDIA TensorRT                       ONNX CUDA                Best measured NVIDIA inference
+- [053](../pages/053.md) NVIDIA                                             Intel                              AMD / other
+- [013](../pages/013.md) A04. NVIDIA hardware optical flow
+- [041](../pages/041.md) CUDA                          GPU parallel computing                                         NVIDIA
+- [168](../pages/168.md) This could simplify GODVIEW's support for NVIDIA, Intel, AMD and Qualcomm hardware without maintaining co
+- [167](../pages/167.md) CUDA Graphs                               Reduce repeated kernel submission overhead
+- [173](../pages/173.md) NVIDIA hardware diagnostics
+- [003](../pages/003.md) NVIDIA Developer                                GPU acceleration
+- [011](../pages/011.md) A02. NVIDIA acceleration technology collection
+- [094](../pages/094.md) NVIDIA GPU architecture and tensor-core generations                                                      
+- [164](../pages/164.md) SIMD / AVX                                            CUDA cores                                     Neur
+- [017](../pages/017.md) NVIDIA reports approximately 30% performance improvement from CUDA Graphs in particular LLM benchmarks an
+- [020](../pages/020.md) Investigate NVIDIA CUDA, TensorRT RTX, Windows ML, ONNX Runtime, DirectML, OpenVINO, AMD Ryzen AI, Qualco
+- [066](../pages/066.md) TensorRT-LLM                        NVIDIA-optimized LLM inference                          GitHub
+- [078](../pages/078.md) CUDA C++           NVIDIA GPU kernels                                                                NVID
+- [163](../pages/163.md) can do it. You can do absolutely everything. Try to find everything. Also anything that's related to Nvid
+- [178](../pages/178.md) GPU microarchitecture differences between NVIDIA generations, hardware support matrices, WDDM scheduling,
+- [014](../pages/014.md) Microsoft supports hardware-specific execution providers including Intel OpenVINO, AMD VitisAI, Qualcomm 
+- [016](../pages/016.md) CUDA Graphs                       Reduces repeated GPU launch overhead
+- [026](../pages/026.md) CPU · GPU · NPU · CUDA · TensorRT
+- [031](../pages/031.md) NVIDIA Parakeet                          Speech recognition
+- [039](../pages/039.md) NVIDIA Developer
+- [040](../pages/040.md) DXGI / WGC                                                    CUDA / TensorRT
+- [054](../pages/054.md) CUDA streams                                     Concurrent compatible GPU workloads
+- [070](../pages/070.md) For example, researching GPU acceleration does not mean simply finding CUDA and TensorRT. It means invest
+- [074](../pages/074.md) Latency · VRAM · utilization · temperature
+- [089](../pages/089.md) NVCC                     CUDA compilation                                           NVIDIA
+- [111](../pages/111.md) DXGI + Direct3D textures + CUDA interoperability + TensorRT + optical flow.
+- [117](../pages/117.md) NVIDIA Optical Flow            Dedicated hardware motion estimation                               NVIDIA 
+- [131](../pages/131.md) NVIDIA Developer Forums                CUDA, GPU and driver problems
+- [166](../pages/166.md) NVIDIA's official best-practices guide emphasizes minimizing CPU-to-GPU transfers, keeping intermediate r
+- [170](../pages/170.md) Recognition                                            Optical flow                                      
+- [009](../pages/009.md) what I told you about the GPU, CPU, GPU acceleration, the NVIDIA Shadow, the AI NPU boost, you know?
+- [010](../pages/010.md) Windows ML provides a common framework for running AI inference across supported hardware from NVIDIA, AM
+- [015](../pages/015.md) CUDA C++ Best Practices
+- [028](../pages/028.md) Motion tracking                       NVIDIA Optical Flow                              OpenCV optical flo
+- [029](../pages/029.md) NVIDIA Optical Flow                                  Hardware-assisted motion analysis
+- [037](../pages/037.md) CPU, GPU, NPU, NVIDIA RTX, optical flow and memory efficiency.
+- [038](../pages/038.md) NVIDIA Research
+- [050](../pages/050.md) TensorRT compatibility discussion
+- [057](../pages/057.md) TensorRT-LLM, llama.cpp, vLLM, MLC-LLM, ExecuTorch, OpenVINO GenAI, ONNX Runtime GenAI.
+- [063](../pages/063.md) Resources: OpenCV image pyramids, NVIDIA Variable Rate Shading.
+- [080](../pages/080.md) CUDA C++ · HLSL · DirectML · SIMD
+- [085](../pages/085.md) NVIDIA NeMo                                Speech and generative AI                               GitHub
+- [091](../pages/091.md) Evaluate modern C++, C#, Rust, C, Python, CUDA C++, HLSL, SIMD, native Windows APIs and heterogeneous com
+- [093](../pages/093.md) NVIDIA dedicated hardware engines                                                                        
+- [114](../pages/114.md) NVIDIA ShadowPlay-inspired capture and GPU texture processing.
+- [119](../pages/119.md) ByteTrack's original research reported approximately 30 FPS on an NVIDIA V100 GPU, with 80.3 MOTA, 77.3 I
+- [124](../pages/124.md) Hardware: NVIDIA capture and media engines, GPU scheduling, CPU architecture, NPU acceleration and simult
+- [126](../pages/126.md) Specialized CUDA and GPU engineering resources, lectures, kernel implementations, optimization techniques
+- [127](../pages/127.md) CUDA Handbook                       GPU architecture and programming                    Custom GPU comput
+- [144](../pages/144.md) NVIDIA GPU and NPU integration                                                                           
+- [147](../pages/147.md) NVIDIA Robotics Research                    Generalist embodied intelligence
+- [152](../pages/152.md) CUDA-only algorithm                               Investigate HLSL, HIP or CPU implementation
+- [169](../pages/169.md) 7. NVIDIA ShadowPlay-inspired architecture
+- [177](../pages/177.md) NVIDIA GPU architecture                                                                                  

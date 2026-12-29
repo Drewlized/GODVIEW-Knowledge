@@ -1,5 +1,5 @@
 # Mandatory archive completeness gate
-Status: BLOCKED — original transcript and visual assets not acquired.
+Status: BLOCKED — [185-page print and static figures acquired](print-2026-12-29/README.md). [Missing replies and source assets](print-2026-12-29/GAPS.md) remain unresolved.
 
 Acceptance checklist:
 - [ ] Acquire authorized complete original conversation, including all historical messages and branches available in export.

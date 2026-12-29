@@ -1,0 +1,111 @@
+# performance · keyword matches by frequency
+
+- [019](../pages/019.md) Profile-guided optimization                                         .NET runtime configuration
+- [016](../pages/016.md) Research collection C — Advanced model optimization
+- [091](../pages/091.md) 10 Language selection benchmarking
+- [007](../pages/007.md) Root-cause analysis · Empirical validation · Reproducible benchmarking · Differential testing · Integrati
+- [021](../pages/021.md) Do not maximize hardware utilization for its own sake. Maximize useful computational work while minimizin
+- [130](../pages/130.md) 6. Hidden AI benchmarking and performance resources
+- [178](../pages/178.md) Intel AI Boost and AMD Ryzen AI model conversion, unsupported operators and actual NPU benchmarks.
+- [008](../pages/008.md) Investigate official documentation, peer-reviewed research, established open-source implementations, tech
+- [126](../pages/126.md) Specialized CUDA and GPU engineering resources, lectures, kernel implementations, optimization techniques
+- [034](../pages/034.md) and benchmarks?
+- [082](../pages/082.md) Google Benchmark                            Microbenchmarking
+- [125](../pages/125.md) Programming: native performance benchmarks, compiler optimization, source-code adaptation and individual 
+- [001](../pages/001.md) optimization, maximum optimization. We need to also find ways to change all the things. Remember the
+- [003](../pages/003.md) Hugging Face                                    AI models and benchmarks
+- [006](../pages/006.md) Maximum performance optimization
+- [010](../pages/010.md) Research phase 01: Hardware acceleration, visual intelligence, tracking, computer control and maximum sys
+- [020](../pages/020.md) Audio interruption latency                      Under 150 ms for local playback cancellation
+- [033](../pages/033.md) Local action dispatch is not the same as total AI reasoning latency. Cloud model response times, network 
+- [050](../pages/050.md) R004 — Hardware-specific model optimization
+- [067](../pages/067.md) Community experiences should generate research hypotheses. They should not replace controlled benchmarks.
+- [094](../pages/094.md) Testing and benchmark methodology                                                                        
+- [096](../pages/096.md) Streaming recognition latency and accuracy                                                  Critical
+- [110](../pages/110.md) Optuna                             Optimization experiments
+- [112](../pages/112.md) Optimization must balance multiple requirements. A faster implementation that becomes less accurate may b
+- [113](../pages/113.md) Optimization: genetic improvement, superoptimization, empirical autotuning, Pareto-optimal selection, pro
+- [114](../pages/114.md) Still missing comprehensive model benchmarks, recognition failure studies and multi-monitor edge cases.
+- [133](../pages/133.md) laboratories, specialized developer communities, GitHub repositories, issue trackers, technical lectures,
+- [159](../pages/159.md) One developer reported reducing response latency from approximately 14.5 seconds to 1.1 seconds by stabil
+- [169](../pages/169.md) Windows ML command-line benchmarking tools
+- [009](../pages/009.md) Optimization strategy
+- [032](../pages/032.md) 7. GODVIEW's hardware optimization center
+- [036](../pages/036.md) 16                 Hardware-aware optimization
+- [045](../pages/045.md) Evidence: Prefer official documentation, reproducible benchmarks and credible research.
+- [058](../pages/058.md) Phase 04 — Hardware optimization                                                                         
+- [065](../pages/065.md) Microsoft also documents flip-model presentation and dirty-region optimizations that can reduce redundant
+- [068](../pages/068.md) This is the type of analysis we should eventually perform for every major optimization.
+- [074](../pages/074.md) Latency · VRAM · utilization · temperature
+- [085](../pages/085.md) 8. Creative optimization — selective native migration
+- [097](../pages/097.md) I. Testing, benchmarking and measurable objectives
+- [098](../pages/098.md) APIs, compatibility, implementation details                              Algorithms, experiments and benc
+- [119](../pages/119.md) Hypothetical serial processing costs. Actual GPU utilization, latency and accuracy require benchmarking. 
+- [120](../pages/120.md) Source code, research papers and benchmark details
+- [127](../pages/127.md) Fabian Giesen's Blog                Graphics, mathematics and low-level optimization    Visual processing
+- [132](../pages/132.md) Technical lectures                                                             Benchmarks
+- [148](../pages/148.md) 5. Creative optimization — action chunking
+- [167](../pages/167.md) 4. Advanced GPU programming and optimization methods
+- [171](../pages/171.md) L1 / L2 / L3 caches                     Reduce memory-access latency
+- [174](../pages/174.md) Benchmarking                                              BenchmarkDotNet, Google Benchmark
+- [176](../pages/176.md) Potential latency reduction                                                     Theoretical speedup
+- [005](../pages/005.md) metering, low-latency capture, streaming recognition, voice synthesis and interruption handling.
+- [011](../pages/011.md) Capability detection · load · latency
+- [012](../pages/012.md) TensorRT documentation                       Model compilation and inference optimization
+- [018](../pages/018.md) Research collection E — CPU, RAM and Windows optimization
+- [022](../pages/022.md) collection has yet been implemented or benchmarked against GODVIEW.
+- [023](../pages/023.md) Reported benchmark durations, not GODVIEW measurements. Different benchmark configurations may produce di
+- [037](../pages/037.md) 04    Hardware acceleration and optimization
+- [040](../pages/040.md) Official documentation                                             Accuracy benchmarks
+- [044](../pages/044.md) Model caching                Eliminate repeated model initialization            Lower startup and first-r
+- [053](../pages/053.md) MODEL COMPATIBILITY + BENCHMARK
+- [054](../pages/054.md) Bounded frame queues                             Prevent growing latency
+- [056](../pages/056.md) The benchmark includes real Windows software and provides a reproducible evaluation environment. The huma
+- [071](../pages/071.md) A13             Speed and latency
+- [078](../pages/078.md) C++                Native Windows, GPU processing, low-latency engines                               ISO 
+- [081](../pages/081.md) Profile-guided optimization            Optimize representative execution paths
+- [089](../pages/089.md) Clang/LLVM               Compilation and optimization                               LLVM
+- [107](../pages/107.md) AlphaEvolve — Algorithm discovery and optimization
+- [109](../pages/109.md) Bayesian optimization                                           Select promising experiments efficiently
+- [111](../pages/111.md) Pareto optimization                  Identify useful speed, accuracy and resource trade-offs
+- [128](../pages/128.md) 4. Hidden tracking benchmark resources
+- [129](../pages/129.md) Accuracy                                            Latency                                Resources
+- [143](../pages/143.md) Mathematics                      Constraint optimization                     Hardware workload placement
+- [166](../pages/166.md) 3. GPU memory — one of the biggest optimization opportunities
+- [177](../pages/177.md) GPU memory optimization                                                                                  
+- [002](../pages/002.md) Native Windows audio endpoint access, configurable buffering and low-latency audio capture. Relevant to o
+- [017](../pages/017.md) NVIDIA reports approximately 30% performance improvement from CUDA Graphs in particular LLM benchmarks an
+- [027](../pages/027.md) We can use this as our central feature inventory. Eventually, every capability will have an implementatio
+- [041](../pages/041.md) Olive                         Hardware-aware model optimization                              GitHub
+- [047](../pages/047.md) This is a particularly valuable optimization.
+- [060](../pages/060.md) Published relative benchmark improvements
+- [066](../pages/066.md) Advanced optimization inventory
+- [069](../pages/069.md) Benchmark datasets                                                                                       
+- [070](../pages/070.md) until we inspect and benchmark GODVIEW itself. The coverage classifications are my provisional research a
+- [072](../pages/072.md) Proposed optimization
+- [073](../pages/073.md) ONNX graph optimization              Simplify inference graphs                 ONNX Runtime
+- [077](../pages/077.md) Scientific research and benchmark database
+- [079](../pages/079.md) The following is a qualitative engineering suitability assessment, not a measured performance benchmark.
+- [087](../pages/087.md) Compile · test · analyze · benchmark
+- [092](../pages/092.md) The next depth of this research needs to include actual language benchmarks, GitHub issue investigations,
+- [093](../pages/093.md) CPU optimization                                                                                         
+- [095](../pages/095.md) AI coding-agent benchmark comparisons                                                High
+- [102](../pages/102.md) hardware optimization and systematic invention.
+- [103](../pages/103.md) Compile, test and benchmark candidates
+- [106](../pages/106.md) Further optimization methods
+- [108](../pages/108.md) Correctness · latency · accuracy · stability
+- [123](../pages/123.md) Tracking update latency                                                         Under 16 ms              
+- [124](../pages/124.md) Tracking performance benchmarks                      Published results collected
+- [131](../pages/131.md) r/cpp                                  Native programming and optimization
+- [137](../pages/137.md) Drake                                      Mathematical control and optimization
+- [140](../pages/140.md) Hypothetical task latency reduction
+- [142](../pages/142.md) 07 Optimization theory
+- [147](../pages/147.md) These are results from the original robotic manipulation experiments across 29 tasks, not Windows desktop
+- [149](../pages/149.md) Potential latency reduction                                                       Theoretical speedup
+- [151](../pages/151.md) Vision capture                                                              Tracking latency
+- [163](../pages/163.md) 6               Network optimization and distributed intelligence
+- [164](../pages/164.md) Latency · accuracy · power · availability
+- [165](../pages/165.md) CUDA Best Practices                                Memory, execution and optimization
+- [168](../pages/168.md) Select providers through compatibility tests and benchmarks
+- [170](../pages/170.md) 8. CPU architecture and optimization
+- [172](../pages/172.md) Latency-sensitive audio                                                          Cache maintenance

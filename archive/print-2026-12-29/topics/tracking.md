@@ -1,0 +1,74 @@
+# tracking · keyword matches by frequency
+
+- [117](../pages/117.md) 2. Comprehensive tracking technology research
+- [118](../pages/118.md) KCF                            Correlation-filter tracking                                             Op
+- [128](../pages/128.md) 4. Hidden tracking benchmark resources
+- [017](../pages/017.md) Research collection D — GODVIEW's eyes, tracking and hands
+- [018](../pages/018.md) MediaPipe Hand Landmarker                 Hand and finger landmark recognition
+- [013](../pages/013.md) A04. NVIDIA hardware optical flow
+- [041](../pages/041.md) Vision and tracking
+- [119](../pages/119.md) Hybrid tracking computational workload
+- [001](../pages/001.md) make it enhance very good tracking, control, hands, visions, and stuff, you know? Like absolutely everyth
+- [095](../pages/095.md) C. Vision, eyes and tracking
+- [006](../pages/006.md) Tracking and visual intelligence
+- [028](../pages/028.md) Persistent local object tracking                                     Not disclosed                       
+- [032](../pages/032.md) Compatible lightweight recognition and classification                     Optical flow, video encoding an
+- [111](../pages/111.md) DXGI + Direct3D textures + CUDA interoperability + TensorRT + optical flow.
+- [123](../pages/123.md) "tracking_state": "confirmed",
+- [124](../pages/124.md) Desktop-specific tracking datasets
+- [003](../pages/003.md) MediaPipe                                       Hand and body tracking
+- [125](../pages/125.md) Visual systems: overlays, accessibility, gesture recognition, OCR benchmarks, model training and visual u
+- [151](../pages/151.md) Vision capture                                                              Tracking latency
+- [165](../pages/165.md) Optical Flow Accelerator    Hardware motion estimation on supported GPUs          Persistent visual track
+- [007](../pages/007.md) Object tracking                            Identity switches and tracking accuracy
+- [012](../pages/012.md) Optical Flow SDK                             Hardware-assisted motion tracking
+- [020](../pages/020.md) Lightweight visual tracking                     30–60 FPS
+- [029](../pages/029.md) SAM 2                                                Segmentation and tracking
+- [037](../pages/037.md) CPU, GPU, NPU, NVIDIA RTX, optical flow and memory efficiency.
+- [055](../pages/055.md) GODVIEW should investigate bounded queues, frame timestamps, maximum observation age and selective frame 
+- [093](../pages/093.md) Persistent tracking                                                                                      
+- [099](../pages/099.md) Voice · text · gestures · user override
+- [114](../pages/114.md) Vision and tracking
+- [115](../pages/115.md) absolutely everything, like tracking, AI stuff, absolutely everything, you know, computer stuff, absolute
+- [004](../pages/004.md) Recognition · tracking · interpretation
+- [008](../pages/008.md) Continuously improve visual perception, object tracking, spatial awareness, semantic interface understand
+- [009](../pages/009.md) My proposed approach is to build one comprehensive master specification alongside specialized directives 
+- [010](../pages/010.md) Research phase 01: Hardware acceleration, visual intelligence, tracking, computer control and maximum sys
+- [021](../pages/021.md) Develop intelligent perception pipelines that combine object detection, persistent tracking, motion estim
+- [022](../pages/022.md) understanding, communicating, tracking, navigating and performing authorized computer actions.
+- [026](../pages/026.md) OCR · detection · tracking · speech
+- [034](../pages/034.md) TrackEval                                    Object tracking accuracy
+- [035](../pages/035.md) 08                    Visual intelligence and tracking
+- [040](../pages/040.md) Detection / tracking                                              NPU / Windows ML
+- [043](../pages/043.md) Local tracking                                                                User intent
+- [044](../pages/044.md) Local tracking               Track between full detection passes                Fewer expensive model eva
+- [049](../pages/049.md) Proposed improvement: use lightweight continuous tracking, local semantic recognition and selective large
+- [051](../pages/051.md) LAYER 5 — TEMPORAL TRACKING
+- [058](../pages/058.md) hardware-aware local inference, persistent visual tracking and independently validated computer control.
+- [068](../pages/068.md) Persistent tracking                                                                                      
+- [070](../pages/070.md) 06 Optical flow accelerators
+- [072](../pages/072.md) Creative combination: bulk accessibility caching + Windows event subscriptions + visual change detection 
+- [080](../pages/080.md) C++ / Rust · capture · tracking · audio
+- [084](../pages/084.md) Image recognition                                                          Object tracking
+- [085](../pages/085.md) MLflow                                     Model and experiment tracking                          MLflow
+- [092](../pages/092.md) Vision and tracking                                                                                      
+- [094](../pages/094.md) NVIDIA optical flow, NVENC and NVDEC integration                                                         
+- [097](../pages/097.md) Tracking accuracy and identity consistency                                         Critical
+- [104](../pages/104.md) A Linux-only object-tracking engine whose mathematical algorithms are portable.
+- [105](../pages/105.md) src/tracking.cpp
+- [108](../pages/108.md) This could eventually allow engineering agents to explore multiple implementations of GODVIEW's tracking,
+- [116](../pages/116.md) PERSISTENT TRACKING
+- [120](../pages/120.md) GODVIEW opportunity: investigate sharing intermediate visual features between object detection, recogniti
+- [122](../pages/122.md) Hand and finger landmarks                                      MediaPipe
+- [129](../pages/129.md) Optical flow                                  Neural tracker                              Hybrid tracker
+- [131](../pages/131.md) r/computervision                       Tracking, detection and recognition
+- [133](../pages/133.md) Tracking benchmark databases                                                                             
+- [141](../pages/141.md) Active visual tracking
+- [143](../pages/143.md) Evaluate the transferability of these methods to GODVIEW's visual perception, auditory processing, reason
+- [153](../pages/153.md) This design could allow us to replace individual AI engines or tracking systems without rewriting the ent
+- [157](../pages/157.md) Anticipate moving interface elements                                Optical flow and motion estimation
+- [160](../pages/160.md) Weights & Biases                 Experiment tracking
+- [166](../pages/166.md) GPU preprocessing and tracking
+- [169](../pages/169.md) Gesture classification                                    High
+- [170](../pages/170.md) Recognition                                            Optical flow                                      
+- [176](../pages/176.md) Windows systems                                                               Robotics / tracking

@@ -1,0 +1,46 @@
+# controls · keyword matches by frequency
+
+- [018](../pages/018.md) Windows UI Automation                     Semantic interface interaction
+- [030](../pages/030.md) Proposed intelligent mouse-control sequence
+- [043](../pages/043.md) One especially important discovery is that Skydive separates model speed from mouse and keyboard action s
+- [005](../pages/005.md) Precise mouse and keyboard interaction.
+- [027](../pages/027.md) Mouse & keys                                        Speech & text                                      Vi
+- [040](../pages/040.md) UI Automation                                                  WASAPI / Parakeet
+- [042](../pages/042.md) SendInput                       Keyboard and mouse input                              Microsoft
+- [059](../pages/059.md) Native APIs                                       UI Automation                                  Live vis
+- [072](../pages/072.md) UI Automation property and control-pattern caching
+- [116](../pages/116.md) Windows · monitors                                             UI Automation · DOM
+- [134](../pages/134.md) Advanced mouse movement and human-computer interaction research.
+- [001](../pages/001.md) Computer control                 Reliable mouse, keyboard and application interaction
+- [004](../pages/004.md) Mouse & keyboard                              Speech output                                Apps & APIs
+- [031](../pages/031.md) Windows SendInput · Windows UI Automation · FlaUI · Windows high-DPI development · Microsoft UFO · Playwr
+- [037](../pages/037.md) Mouse, keyboard, navigation, precise interaction and action verification.
+- [047](../pages/047.md) Native APIs · UIA · mouse · keyboard
+- [068](../pages/068.md) Mouse and keyboard execution                                                                             
+- [088](../pages/088.md) Mouse and keyboard                             Interactive editor assistance           Sensitive to UI ch
+- [093](../pages/093.md) Mouse and keyboard control                                                                               
+- [095](../pages/095.md) Precise mouse positioning and coordinate mapping                                      Critical
+- [097](../pages/097.md) Accessibility and keyboard navigation                                                High
+- [125](../pages/125.md) Computer control: precise mouse algorithms, keyboard handling, Windows application automation, multi-moni
+- [136](../pages/136.md) Mouse · keyboard · voice · overlays · APIs
+- [146](../pages/146.md) Mouse                                          Keyboard                                Native APIs
+- [150](../pages/150.md) Mouse · keyboard · voice · application state
+- [002](../pages/002.md) Microsoft — Windows UI Automation
+- [003](../pages/003.md) FlaUI                                           Windows UI automation
+- [022](../pages/022.md) computer, the things that he can see, or control a mouse, or everything, absolutely everything. We need a
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [029](../pages/029.md) The virtual hands should be an independent execution subsystem, not just a language model generating mous
+- [041](../pages/041.md) UI Automation                   Semantic Windows control                                  Microsoft
+- [046](../pages/046.md) UI Automation and vision fusion                         Improved interface recognition
+- [051](../pages/051.md) UI Automation · windows · accessibility
+- [060](../pages/060.md) Drag an object                    Mouse movement                             Validated visual interaction
+- [062](../pages/062.md) Research foundations: Windows UI Automation, Scene Graph research, SQLite, Microsoft HCU.
+- [064](../pages/064.md) Research resources: Windows UI Automation events, Reactive Extensions, .NET Channels.
+- [071](../pages/071.md) Microsoft documents that retrieving individual UI Automation properties separately incurs repeated cross-
+- [086](../pages/086.md) GODVIEW could potentially become more than an AI that sees the screen and controls the mouse. It could un
+- [111](../pages/111.md) Windows UI Automation + OCR + persistent tracking + spatial indexing + event subscriptions.
+- [117](../pages/117.md) Cursor tracking                         Mouse location and movement
+- [121](../pages/121.md) mouse pointer.      Microsoft Learn
+- [138](../pages/138.md) Virtual mouse movement comparison
+- [145](../pages/145.md) Kinematics                                             Mouse position and movement relationships
+- [172](../pages/172.md) UI Automation                                      Semantic computer control

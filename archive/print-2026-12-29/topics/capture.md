@@ -1,0 +1,49 @@
+# capture · keyword matches by frequency
+
+- [012](../pages/012.md) Capture SDK                                  Specialized GPU screen capture
+- [014](../pages/014.md) Research collection B — Maximum screen-capture efficiency
+- [064](../pages/064.md) Discovery 005 — Alternative Windows graphics and capture technologies
+- [172](../pages/172.md) DXGI                                               Graphics adapters and capture
+- [028](../pages/028.md) Screen capture                        DXGI Desktop Duplication                         Windows Graphics C
+- [015](../pages/015.md) GPU screen capture
+- [041](../pages/041.md) Desktop Duplication                        GPU-accessible desktop frames                       Microsoft
+- [104](../pages/104.md) X11 / Wayland capture                            DXGI or Windows Graphics Capture
+- [169](../pages/169.md) 7. NVIDIA ShadowPlay-inspired architecture
+- [002](../pages/002.md) Microsoft — Desktop Duplication API
+- [005](../pages/005.md) Real-time screen capture and interpretation.
+- [023](../pages/023.md) Capture                              Analyze                                Execute                      
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [031](../pages/031.md) WASAPI capture · format conversion
+- [040](../pages/040.md) DXGI / WGC                                                    CUDA / TensorRT
+- [044](../pages/044.md) Adaptive capture             Reduce idle capture from 60 to 10 FPS              83% fewer idle frames
+- [051](../pages/051.md) DXGI · WGC · GPU textures
+- [080](../pages/080.md) C++ / Rust · capture · tracking · audio
+- [094](../pages/094.md) ShadowPlay-inspired capture alternatives                                                                 
+- [114](../pages/114.md) NVIDIA ShadowPlay-inspired capture and GPU texture processing.
+- [116](../pages/116.md) DESKTOP CAPTURE                                                SEMANTIC CAPTURE
+- [121](../pages/121.md) 6. Desktop capture and selective processing
+- [141](../pages/141.md) This is directly relevant to GODVIEW's microphone capture, voice playback and interruption responsiveness
+- [151](../pages/151.md) Vision capture                                                              Tracking latency
+- [183](../pages/183.md) 4. Press Windows + Shift + S to capture each section.
+- [007](../pages/007.md) Audio capture                              Latency and dropped samples
+- [013](../pages/013.md) For GODVIEW, native Windows capture combined with GPU-resident processing may be a more practical solutio
+- [021](../pages/021.md) capture frequency and elimination of redundant computation.
+- [029](../pages/029.md) Change detection                  DXGI dirty rectangles                          Image comparison
+- [032](../pages/032.md) Local desktop capture                                                   30 FPS                       60–1
+- [033](../pages/033.md) Capture                                                                                                  
+- [035](../pages/035.md) 07                    Screen capture and video processing
+- [054](../pages/054.md) If capture produces 60 frames per second but inference can process only 20, an unbounded queue accumulate
+- [065](../pages/065.md) content, GPU device loss, remote desktop sessions, monitor hot-plugging, overlay capture exclusion and gr
+- [068](../pages/068.md) Screen capture                                                                                           
+- [093](../pages/093.md) Desktop and window capture                                                                               
+- [105](../pages/105.md) godview_native PRIVATE d3d11 dxgi
+- [108](../pages/108.md) This could eventually allow engineering agents to explore multiple implementations of GODVIEW's tracking,
+- [111](../pages/111.md) DXGI + Direct3D textures + CUDA interoperability + TensorRT + optical flow.
+- [118](../pages/118.md) Conceptual simulation, not an actual GODVIEW capture.
+- [119](../pages/119.md) Capture frame rate                                                                                       
+- [123](../pages/123.md) Desktop capture                                                                       30 FPS             
+- [124](../pages/124.md) Hardware: NVIDIA capture and media engines, GPU scheduling, CPU architecture, NPU acceleration and simult
+- [134](../pages/134.md) Cameras                              Desktop capture and webcam
+- [166](../pages/166.md) Capture rate                                                                                             
+- [170](../pages/170.md) OBS, Sunshine and Moonlight are particularly interesting source-code research candidates because they add
+- [178](../pages/178.md) Real-time audio capture, Parakeet speech recognition, voice synthesis and interruption.

@@ -1,0 +1,44 @@
+# models · keyword matches by frequency
+
+- [022](../pages/022.md) goals. Like, what would be the goal? Try to search about skydive, the speed that he does it, the things t
+- [042](../pages/042.md) 4. Newly verified Skydive research
+- [023](../pages/023.md) Skydive                                                                                                  
+- [028](../pages/028.md) Priorities are proposed for GODVIEW. Undisclosed capabilities should not be interpreted as absent from Sk
+- [055](../pages/055.md) 7. Additional Skydive discoveries
+- [035](../pages/035.md) Skydive System Card                                      Fast computer-use safety evaluation
+- [045](../pages/045.md) 02 — Skydive                                               Preliminary official sources verified
+- [058](../pages/058.md) Phase 02 — Skydive investigation                                                                         
+- [162](../pages/162.md) Investigate predictive world models, cognitive architectures, hierarchical memory, knowledge representati
+- [008](../pages/008.md) Transform GODVIEW into an exceptionally capable, reliable, responsive, extensible and resource-efficient 
+- [024](../pages/024.md) Exact speed targets from Skydive's published research
+- [036](../pages/036.md) Our most important discovery from this research round is that Skydive's performance comes from continuous
+- [043](../pages/043.md) Previous task duration                                                       Skydive task duration
+- [067](../pages/067.md) Local multimodal GUI automation — March 2026
+- [146](../pages/146.md) Traditional language models primarily understand and generate language. Vision-language models also under
+- [178](../pages/178.md) Advanced multimodal models                                                                               
+- [001](../pages/001.md) program that we're working on, like the kind of like a skydive, the Drew Orbit, the repository from Drew
+- [002](../pages/002.md) Multimodal intelligence          Combining vision, speech, context and actions
+- [003](../pages/003.md) NVIDIA NeMo                                     Speech and language models
+- [004](../pages/004.md) MULTIMODAL PERCEPTION
+- [012](../pages/012.md) NVIDIA NeMo                                  Speech and multimodal AI research
+- [016](../pages/016.md) llama.cpp                                Efficient local language models
+- [021](../pages/021.md) Local multimodal language and vision models
+- [026](../pages/026.md) MULTIMODAL PERCEPTION
+- [027](../pages/027.md) Capability                                                            Skydive evidence                   
+- [029](../pages/029.md) The virtual hands should be an independent execution subsystem, not just a language model generating mous
+- [031](../pages/031.md) OpenAI Realtime API                      Streaming multimodal interaction research
+- [037](../pages/037.md) 02    Skydive technical investigation
+- [040](../pages/040.md) Multimodal models                                                Overlay / annotations
+- [044](../pages/044.md) Proposed GODVIEW architecture, not a claim about Skydive's proprietary internal implementation.
+- [064](../pages/064.md) Tier 4 — Multimodal reasoning
+- [069](../pages/069.md) Multimodal reasoning                                                                                     
+- [093](../pages/093.md) Multimodal intelligence                                                                                  
+- [095](../pages/095.md) Latest vision-language model comparisons                                             Critical
+- [096](../pages/096.md) Real-time multimodal model architectures                                                   Critical
+- [125](../pages/125.md) AI intelligence: multimodal models, real-time reasoning, memory, predictive intelligence and agent coordi
+- [134](../pages/134.md) Memory, reasoning and multimodal intelligence architectures.
+- [155](../pages/155.md) Multimodal speech, vision and action synchronization.
+- [157](../pages/157.md) MemGPT is a particularly useful research project because it applies operating-system memory-management co
+- [158](../pages/158.md) GODVIEW opportunity: enforce mandatory retrieval of task-critical constraints outside the language model.
+- [169](../pages/169.md) Large multimodal reasoning                                Hardware and memory dependent
+- [179](../pages/179.md) about Skydive too of ChatGPT, about maybe Ada from the new one. I don't know anything, you know, even

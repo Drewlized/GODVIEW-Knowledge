@@ -1,12 +1,19 @@
 {
-  "version": 1,
+  "version": 2,
   "status": "incomplete",
   "entrypoint": "START_HERE.md",
   "records": [
     {
+      "id": "print",
+      "path": "archive/print-2026-12-29/README.md",
+      "pages": 185,
+      "links": 873,
+      "gaps": "archive/print-2026-12-29/GAPS.md"
+    },
+    {
       "id": "archive",
       "path": "archive/README.md",
-      "status": "pending original acquisition"
+      "status": "print acquired, original chat incomplete"
     },
     {
       "id": "status",

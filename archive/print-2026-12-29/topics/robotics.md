@@ -1,0 +1,33 @@
+# robotics · keyword matches by frequency
+
+- [147](../pages/147.md) Model parameters                                                                   Robot training demonst
+- [145](../pages/145.md) We should study how robotic engineers build autonomous systems, how AI researchers develop intelligent mo
+- [137](../pages/137.md) Underactuated Robotics                     MIT control theory and robotics textbook
+- [154](../pages/154.md) ADVANCED AI, ROBOTICS AND INTELLIGENT SYSTEMS ENGINEERING MANDATE
+- [134](../pages/134.md) For this research continuation, I am expanding beyond conventional AI development into robotics, control 
+- [144](../pages/144.md) Robotics and control theory                                                                              
+- [155](../pages/155.md) Robotics developer communities                                 Additional discussions investigated
+- [151](../pages/151.md) Robotics software engineering technology stacks
+- [136](../pages/136.md) SENSOR FUSION
+- [133](../pages/133.md) Investigate relevant techniques from game engines, robotics, computer vision, operating systems, high-per
+- [139](../pages/139.md) Robotics systems frequently separate high-level planning from lower-level execution. Intel's robotics doc
+- [143](../pages/143.md) Robotics                         Closed-loop control                         Verified computer interactio
+- [148](../pages/148.md) Robotics researchers have investigated generating short sequences of future actions instead of predicting
+- [156](../pages/156.md) Meta's JEPA-WMs research provides model weights, training code and datasets for investigating predictive 
+- [162](../pages/162.md) Investigate predictive world models, cognitive architectures, hierarchical memory, knowledge representati
+- [163](../pages/163.md) Phase 01 is not complete. This round added fresh research evidence concerning predictive world models, AI
+- [004](../pages/004.md) CONTEXT & WORLD MODEL
+- [006](../pages/006.md) Feature extraction · Optical flow · Kalman filtering · Sensor fusion · Visual grounding · Occlusion handl
+- [020](../pages/020.md) sensor fusion · Predictive state estimation · Motion-compensated tracking · Occlusion-aware reacquisition
+- [026](../pages/026.md) LIVE WORLD MODEL
+- [047](../pages/047.md) SHARED WORLD MODEL
+- [116](../pages/116.md) LIVE DESKTOP WORLD MODEL
+- [135](../pages/135.md) Proposed digital robotics architecture
+- [146](../pages/146.md) OpenVLA is an open-source robotic manipulation research model that combines visual features from DINOv2 a
+- [149](../pages/149.md) Robotics frameworks such as robosuite already provide facilities for recording human demonstrations, repl
+- [152](../pages/152.md) Foxglove                              Robotics data visualization concepts
+- [153](../pages/153.md) 03 Generalist robotic policies
+- [157](../pages/157.md) These models primarily address research environments, games or robotics. Their underlying principles are 
+- [170](../pages/170.md) DESKTOP WORLD MODEL                                                                                      
+- [176](../pages/176.md) Windows systems                                                               Robotics / tracking
+- [178](../pages/178.md) Optimization about computer robots, AI, computers, optimization globally, about everything. Okay? Come

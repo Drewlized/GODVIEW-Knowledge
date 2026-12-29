@@ -1,0 +1,49 @@
+# audio · keyword matches by frequency
+
+- [031](../pages/031.md) 6. GODVIEW's voice and hearing
+- [042](../pages/042.md) Speech and real-time communication
+- [096](../pages/096.md) E. Audio, ears and voice
+- [003](../pages/003.md) Whisper                                         Speech recognition
+- [040](../pages/040.md) UI Automation                                                  WASAPI / Parakeet
+- [001](../pages/001.md) Voice recognition                Accurate, low-latency speech transcription
+- [055](../pages/055.md) The official product announcement also establishes support for visual annotations, voice and typed instru
+- [124](../pages/124.md) Audio: streaming Parakeet alternatives, speech synthesis, microphone recovery, voice interruption and end
+- [002](../pages/002.md) Multimodal intelligence          Combining vision, speech, context and actions
+- [004](../pages/004.md) Screen & objects                             Voice & audio                               System state
+- [005](../pages/005.md) Hearing and speech
+- [007](../pages/007.md) Speech recognition                         Word error rate
+- [021](../pages/021.md) High-accuracy speech recognition and Parakeet acceleration
+- [027](../pages/027.md) HANDS                                              VOICE                                         OVERLAY
+- [099](../pages/099.md) Voice · text · gestures · user override
+- [114](../pages/114.md) Audio and voice
+- [169](../pages/169.md) Voice activity detection                                  High
+- [178](../pages/178.md) Real-time audio capture, Parakeet speech recognition, voice synthesis and interruption.
+- [008](../pages/008.md) Continuously improve visual perception, object tracking, spatial awareness, semantic interface understand
+- [026](../pages/026.md) DXGI · WGC · WASAPI · UI Automation
+- [032](../pages/032.md) Local speech playback interruption                                     150 ms                            
+- [034](../pages/034.md) LibriSpeech                                  Speech recognition accuracy
+- [035](../pages/035.md) Understand continuous natural speech, recognize corrections and respond to interruptions.
+- [036](../pages/036.md) 11                 Speech recognition and audio
+- [037](../pages/037.md) 07    Audio, speech and communication
+- [069](../pages/069.md) Speech recognition                                                                                       
+- [093](../pages/093.md) Speech recognition                                                                                       
+- [104](../pages/104.md) A speech-recognition model requiring a different inference runtime.
+- [141](../pages/141.md) This is directly relevant to GODVIEW's microphone capture, voice playback and interruption responsiveness
+- [012](../pages/012.md) NVIDIA NeMo                                  Speech and multimodal AI research
+- [013](../pages/013.md) Voice activity detection                                     Efficient background listening
+- [043](../pages/043.md) Mouse · keyboard · overlay · voice
+- [080](../pages/080.md) Win32 · COM · WinRT · WASAPI · DXGI
+- [085](../pages/085.md) NVIDIA NeMo                                Speech and generative AI                               GitHub
+- [097](../pages/097.md) Speech recognition word error rate                                                 Critical
+- [126](../pages/126.md) 550+ AI developer resources       Local models, inference APIs, speech, coding tools, agents and retrieva
+- [134](../pages/134.md) Auditory sensors                     Microphone and audio endpoints
+- [136](../pages/136.md) Mouse · keyboard · voice · overlays · APIs
+- [140](../pages/140.md) Potential event sources include window changes, newly visible controls, cursor movement, speech onset, re
+- [142](../pages/142.md) These tools could help us determine whether GODVIEW is interfering with games, desktop rendering, voice p
+- [143](../pages/143.md) Telecommunications               Jitter management                           Real-time voice streaming
+- [144](../pages/144.md) Speech recognition and synthesis                                                                         
+- [150](../pages/150.md) Mouse · keyboard · voice · application state
+- [155](../pages/155.md) Multimodal speech, vision and action synchronization.
+- [157](../pages/157.md) Predict upcoming audio processing needs                             Streaming speech-state analysis
+- [162](../pages/162.md) 3                Speech recognition, synthesis and interruption
+- [172](../pages/172.md) WASAPI                                             Audio endpoint capture and playback

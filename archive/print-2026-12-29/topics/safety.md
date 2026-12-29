@@ -1,0 +1,53 @@
+# safety · keyword matches by frequency
+
+- [055](../pages/055.md) 8. Real-time safety and permission architecture
+- [042](../pages/042.md) safety system card to establish our reference material.
+- [056](../pages/056.md) Permission and target validation
+- [004](../pages/004.md) ACTION & PERMISSION ENGINE
+- [045](../pages/045.md) Safety: Preserve user control, privacy, permissions and reliable cancellation.
+- [057](../pages/057.md) Safety                                    Reject unauthorized or ambiguous actions
+- [059](../pages/059.md) Understand intent and authorization
+- [091](../pages/091.md) Programming           Compile-time specialization, generic programming, type safety, memory safety
+- [097](../pages/097.md) Independent permission enforcement                                                   Critical
+- [099](../pages/099.md) ACTION AND SAFETY ENGINE
+- [143](../pages/143.md) Aviation                         Independent safety supervision              Emergency interruption
+- [002](../pages/002.md) Security                         Permission boundaries and safe autonomous execution
+- [005](../pages/005.md) Action cancellation and emergency stopping.
+- [008](../pages/008.md) reduction, throughput improvement, concurrency safety and elimination of redundant computation.
+- [020](../pages/020.md) Unintended computer actions                     Zero in the defined safety test suite
+- [021](../pages/021.md) Cybersecurity and permission enforcement
+- [022](../pages/022.md) control and real-time safety validation.      OpenAI +1
+- [026](../pages/026.md) Permissions · confidence · target freshness
+- [027](../pages/027.md) Immediate emergency stop                                              Documented                         
+- [032](../pages/032.md) Emergency input cancellation                                           100 ms                            
+- [033](../pages/033.md) Unintended actions in safety tests                                           0                           
+- [035](../pages/035.md) Skydive System Card                                      Fast computer-use safety evaluation
+- [040](../pages/040.md) Adaptive scheduling                                                Permission controls
+- [047](../pages/047.md) VALIDATION AND PERMISSIONS
+- [048](../pages/048.md) operation requires additional authorization.
+- [068](../pages/068.md) Security                  Least privilege, capability-based permissions, trust boundaries, defense in dep
+- [069](../pages/069.md) Security and permissions                                                                                 
+- [071](../pages/071.md) A16             Security, privacy and permissions
+- [080](../pages/080.md) C# / .NET · task management · permissions
+- [090](../pages/090.md) Security                  Input validation, sandboxing, memory safety, least privilege
+- [092](../pages/092.md) comparisons, interoperability costs, memory-safety trade-offs and alternative architecture experiments.
+- [093](../pages/093.md) Security and permissions                                                                                 
+- [094](../pages/094.md) C++ memory-safety and concurrency defects                                                                
+- [105](../pages/105.md) These are possible substitutions, not necessarily one-to-one equivalents. Differences in behavior, thread
+- [106](../pages/106.md) A production implementation would additionally require explicit buffer-lifetime rules, error handling, ca
+- [108](../pages/108.md) Regression gates · approval · rollback
+- [124](../pages/124.md) Unintended actions in defined safety tests                                         0                     
+- [125](../pages/125.md) Security: permission architecture, prompt injection defense, privacy, dependency licensing and sandboxing
+- [131](../pages/131.md) r/rust                                 Systems programming and memory safety
+- [135](../pages/135.md) Emergency stop                    Immediate user override
+- [141](../pages/141.md) Emergency stop and user override
+- [144](../pages/144.md) memory, reasoning, reflexes, planning and independent safety supervision.
+- [146](../pages/146.md) Permissions · confidence · target freshness
+- [155](../pages/155.md) Robotics-inspired real-time safety controllers.
+- [158](../pages/158.md) Indexing · provenance · versioning · permissions · retention
+- [161](../pages/161.md) Review · compatibility · rollback
+- [162](../pages/162.md) 4                Formal verification and independent safety controllers
+- [170](../pages/170.md) Resource budgeting · user permissions · synchronization
+- [172](../pages/172.md) Windows Security                                   Permission boundaries
+- [173](../pages/173.md) system language, and some require additional permissions.        Microsoft Learn
+- [178](../pages/178.md) Formal safety verification                                                                               
