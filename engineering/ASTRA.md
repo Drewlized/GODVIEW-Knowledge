@@ -1,12 +1,22 @@
-# Astra
+# Astra — single lead engineer
 
-Start with scroll dispatch, browser identity and speech revision fencing. Work on isolated task branches. Hand Luna a pinned commit, tests, limitations and dependencies. Never write the integration branch.
+[Current authority](CURRENT-AUTHORITY.md) · [Implementation package](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/PHASE-02-START-HERE.md) · [Research application playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
 
-[Shared blockers](../routing/current-priorities.md) · [All topics](../INDEX.md) · [Handoff](HANDOFF.md)
+Application-wide implementation and reviewed integration are authorized. No per-file reservations. Preserve history and stop concurrent writers. Use the entire [engineering index](../INDEX.md), not a partitioned subset. Refresh source and evidence before work.
 
-- [SCROLL](../knowledge/SCROLL.md) · Slow native scrolling and stale continuation
-- [BROWSER](../knowledge/BROWSER.md) · Wrong tab, cancelled search or false success
-- [VISION](../knowledge/VISION.md) · Duration disagreement and mixed-DPI targeting
-- [TURN](../knowledge/TURN.md) · Cancellation, conflicting speech and duplicate actions
-- [INFER](../knowledge/INFER.md) · Local llama.cpp startup, DXGI headroom and verified paths
-- [PERF](../knowledge/PERF.md) · Profile latency without losing accuracy
+## Implementation routes
+
+- [ASR](../knowledge/ASR.md)
+- [AUDIO](../knowledge/AUDIO.md)
+- [BROWSER](../knowledge/BROWSER.md)
+- [INFER](../knowledge/INFER.md)
+- [INSTALL](../knowledge/INSTALL.md)
+- [PERF](../knowledge/PERF.md)
+- [PLAYBACK](../knowledge/PLAYBACK.md)
+- [PREFS](../knowledge/PREFS.md)
+- [SCROLL](../knowledge/SCROLL.md)
+- [STARTUP](../knowledge/STARTUP.md)
+- [TURN](../knowledge/TURN.md)
+- [UPDATE](../knowledge/UPDATE.md)
+- [VISION](../knowledge/VISION.md)
+- [WHISPER](../knowledge/WHISPER.md)

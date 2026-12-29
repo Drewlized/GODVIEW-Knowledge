@@ -1,8 +1,17 @@
-# Integration snapshot · 2026-12-29
+# Current priorities — single lead Astra
 
-[Luna integration at 891f4d30](https://github.com/Drewlized/Godview/commit/891f4d30df01198ff995c2a65cba5cbddb1741d6) · [Escalations](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/docs/engineering/EXPERT-ESCALATION.md) · [Backlog](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/docs/BACKLOG.md). Refresh the branch SHA before use. Issue search returned no separate issues. PRs and escalation records carry the evidence.
+[Current authority](../engineering/CURRENT-AUTHORITY.md) supersedes historical AI partitions. Refresh actual integration SHA and PR evidence before acting.
 
-Follow [current authority](../engineering/CURRENT-AUTHORITY.md). Astra owns integration. Start with the [LOCAL-03 evidence](../evidence/RUNS.md#local-03) and check current heads.
+1. Local model startup and repair, adapter budget and real inference contention.
+2. Audio and ASR: named devices, mute/unmute recall, interruption and physical acceptance.
+3. Browser, scrolling, fresh visual targeting and mixed DPI.
+4. Task revision fencing, authorization and verified effects.
+5. Preferences, startup, installer and update trust (activation remains disabled pending trust).
+6. Proactive capability implementation using the [research playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md).
+
+Record evidence in [run ledger](../evidence/RUNS.md). Prior snapshot preserved in Git history.
+
+## [LOCAL-03 follow-up](../evidence/RUNS.md#local-03)
 
 1. [INFER](../knowledge/INFER.md) and [PREFS](../knowledge/PREFS.md) · For a missing or damaged b13805 DLL run the pinned installer again. A marker and server alone cannot establish readiness. Exercise concurrent loads and measure DXGI headroom, first content and cancellation before changing placement.
 2. [AUDIO](../knowledge/AUDIO.md), [ASR](../knowledge/ASR.md) and [TURN](../knowledge/TURN.md) · Separate capture, decoder disagreement and action refusal. Retest physical interruption during speech and before native input. Keep opposite-polarity, negation, echo and focus-loss cases in the acceptance set.
