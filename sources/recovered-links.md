@@ -1,0 +1,31 @@
+# Recovered source leads (verification pending)
+https://developer.nvidia.com/capture-sdk
+https://developer.nvidia.com/video-codec-sdk
+https://learn.microsoft.com/windows/win32/direct3ddxgi/desktop-dup-api
+https://github.com/microsoft/UFO
+https://github.com/simular-ai/Agent-S
+https://github.com/openvla/openvla
+https://github.com/mit-han-lab/streaming-llm
+https://showlab.github.io/videollm-online/
+https://arxiv.org/abs/2509.24871
+https://arxiv.org/abs/2603.12262
+https://arxiv.org/abs/2602.22142
+https://github.com/k2-fsa/sherpa-onnx
+https://github.com/ggml-org/whisper.cpp
+https://github.com/gpu-mode/resource-stream
+https://visionbib.com/
+https://en.algorithmica.org/hpc/
+https://uops.info/
+https://godbolt.org/
+https://underactuated.mit.edu/
+https://mml-book.github.io/
+https://web.stanford.edu/~boyd/cvxbook/
+https://dspy.ai/
+https://github.com/gepa-ai/gepa
+https://arxiv.org/abs/2507.19457
+https://arxiv.org/abs/2406.13352
+https://github.com/uncertainty-toolbox/uncertainty-toolbox
+https://captum.ai/
+https://shap.readthedocs.io/
+https://robustbench.github.io/
+Not an exhaustive bibliography. Prior citations and quantitative claims must be checked against original publications.
