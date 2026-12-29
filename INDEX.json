@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "status": "incomplete",
+  "entrypoint": "START_HERE.md",
+  "records": [
+    {
+      "id": "archive",
+      "path": "archive/README.md",
+      "status": "pending original acquisition"
+    },
+    {
+      "id": "status",
+      "path": "RESEARCH_STATUS.md"
+    },
+    {
+      "id": "recovery",
+      "path": "research/recovery-register.md",
+      "status": "summary, not original"
+    }
+  ]
+}
