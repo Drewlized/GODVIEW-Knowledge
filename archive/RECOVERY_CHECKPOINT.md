@@ -1,0 +1,2 @@
+# Recovery checkpoint
+200 technique names saved; historical details, hypotheses, targets, model families, reconstructed diagrams and consolidated prompts saved as derived records. Original messages, exact prompt wording, full descriptions, original interactive visualization source, images, citations and attachments remain pending. Do not claim lossless completion. Obtain original authorized transcript and compare every message and asset against manifest. Keep Phase 02 blocked.
