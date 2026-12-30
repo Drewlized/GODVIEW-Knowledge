@@ -66,7 +66,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-056 — S-curve motion profiles | PENDING
 - [ ] T-057 — Behavior trees | PENDING
 - [ ] T-058 — Hierarchical task planning | PENDING
-- [ ] T-059 — Action primitives | PENDING
+- [ ] T-059 — Action primitives | IN-PROGRESS · [SiteLaunch](https://github.com/Drewlized/Godview/commit/e42055568f4d4019446222e45254fd1031bbf291) distinguished five timeout categories. [Desktop.Execute and ControlTransition.Toggle](https://github.com/Drewlized/Godview/commit/3909de8c5e91ff14489c10e7d20bf1ebc0f8ea20) passed seven simulated transition cases with at most one dispatch. Next exercise ignored and delayed toggles through typed and live Windows routes.
 - [ ] T-060 — Digital proprioception | PENDING
 - [ ] T-061 — World models | PENDING
 - [ ] T-062 — Latent dynamics models | PENDING
@@ -167,7 +167,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-157 — Deadline propagation | PENDING
 - [ ] T-158 — Lock-free data structures | PENDING
 - [ ] T-159 — Read-copy-update | PENDING
-- [ ] T-160 — Generation-based cancellation | PENDING
+- [ ] T-160 — Generation-based cancellation | IN-PROGRESS · [InspectionGuard.RequireSame and Desktop.ResolveItem](https://github.com/Drewlized/Godview/commit/a2bbc3a79ec0c2edb99765112f6b1271abf780ea) use inspection identity to invalidate stale numbered choices. Four fixture cases passed. Replace the inspection during Windows approval and verify zero clicks. Other cancellation paths remain open.
 - [ ] T-161 — QUIC multiplexing | PENDING
 - [ ] T-162 — WebRTC media transport | PENDING
 - [ ] T-163 — Zero-copy IPC | PENDING
@@ -180,7 +180,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-170 — Application-level flow control | PENDING
 - [ ] T-171 — Semantic entropy | PENDING
 - [ ] T-172 — Conformal prediction | PENDING
-- [ ] T-173 — Selective prediction | PENDING
+- [ ] T-173 — Selective prediction | IN-PROGRESS · [Desktop.MatchGuide](https://github.com/Drewlized/Godview/commit/24200011bbca1e7ee8e81259c6fdffcae7250380) abstains on tied controls even with history. Six substitute-scorer decisions passed. Test duplicate labels with a real UI Automation tree and measure hit and abstention rates. No calibrated confidence claim.
 - [ ] T-174 — Out-of-distribution detection | PENDING
 - [ ] T-175 — Confidence calibration | PENDING
 - [ ] T-176 — Circuit breakers | PENDING
