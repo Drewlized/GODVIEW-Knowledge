@@ -24,3 +24,9 @@ Report WER and correct, rejected and wrong actions by command with denominators.
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Figure 19](../archive/expanded-2026-12-29/figures/01-19.md)
 
 Related · [WHISPER](WHISPER.md) · [AUDIO](AUDIO.md) · [TURN](TURN.md)
+
+## Multilingual app requests
+
+[GODVIEW at 0a32f08](https://github.com/Drewlized/Godview/commit/0a32f08e7b182879603349319c0fd2b882918d04) resolves complete localized app requests through the existing app routes. Examples include “¿puedes abrir la calculadora?” and “Could you abrir la calculadora?”. Unknown destinations, negations and compound requests remain unchanged.
+
+Sixteen production-assembly text checks passed. Verify actual multilingual Whisper models, accents and code switching with recorded or live speech before closing P1-01.
