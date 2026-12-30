@@ -135,7 +135,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-125 — Audio-visual synchronization | PENDING
 - [ ] T-126 — Modality-specific experts | PENDING
 - [ ] T-127 — Multimodal contrastive learning | PENDING
-- [ ] T-128 — Temporal grounding | PENDING
+- [ ] T-128 — Temporal grounding | IN-PROGRESS · [VisualMemory.PointCurrent, PointFrame and Popup.Understand](https://github.com/Drewlized/Godview/commit/9c83ec056491b2ebc2ffa2b8c5f954d9ac9c3584) require a frame within 350 ms of the pointer reference. Eight isolated assertions passed, including the 351 ms rejection. Test changing overlays on a negative-origin display and revoke provider vision during annotation. No live outcome established.
 - [ ] T-129 — Cross-modal verification | PENDING
 - [ ] T-130 — Adaptive modality selection | PENDING
 - [ ] T-131 — Supervised fine-tuning | IN-PROGRESS · See the local example in the implementation record.
