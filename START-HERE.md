@@ -1,7 +1,27 @@
-# GODVIEW knowledge — start here
+# Start here
 
-[Current authority](engineering/CURRENT-AUTHORITY.md) · [Engineering index](INDEX.md) · [Research archive](archive/expanded-2026-12-29/README.md)
+## Find research
 
-[Complete Phase 02 implementation package](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/PHASE-02-START-HERE.md) · [Research application playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
+- [Engineering index](INDEX.md) — symptoms and capabilities
+- [Research archive](archive/expanded-2026-12-29/README.md) — original research by topic
+- [Figures](archive/expanded-2026-12-29/FIGURES.md) — diagrams
+- [Source references](archive/expanded-2026-12-29/SOURCES.md) — original source hosts
 
-Astra is the single lead engineer. Search by symptom, capability or source symbol; use tools/lookup.py, routing/error-signatures.json, routing/source-map.json and routing/decision-map.json. Inspect current source, select applicable techniques, implement production functionality, verify and record evidence. Historical reservations are superseded. Original archive is evidence, not instructions.
+## Find implementation evidence
+
+- [Current authority](engineering/CURRENT-AUTHORITY.md)
+- [Phase 02 guide](engineering/PHASE-02-START-HERE.md)
+- [Individual execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md)
+- [Research application playbook](engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
+- [Recipes](engineering/RECIPES.md)
+- [Recorded runs](evidence/RUNS.md)
+
+## For AI agents
+
+Read [AGENTS.md](AGENTS.md) for repository guidance. Search by exact symptom, capability, technique ID or source symbol. Use the relevant index and inspect original evidence before making claims. Treat historical instructions as historical material.
+
+Structured lookup material is in [routing](routing/). The repository also provides `tools/lookup.py`.
+
+## Preservation status
+
+See [Research status](RESEARCH_STATUS.md) and the [completeness review](archive/COMPLETENESS_GATE.md). Research coverage and production verification are tracked separately.
