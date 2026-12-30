@@ -160,7 +160,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-150 — Adaptive model cascades | PENDING
 - [ ] T-151 — Earliest deadline first | PENDING
 - [ ] T-152 — Backpressure | PENDING
-- [ ] T-153 — Bounded queues | PENDING
+- [ ] T-153 — Bounded queues | IN-PROGRESS · [Popup.FinishWithSpeech and ContinueSpeech](https://github.com/Drewlized/Godview/blob/01463447688e8c9c371bc61ebd128b4a4ecdba58/docs/verification/paused-completion.md) at 90ffebb preserve pauses before dequeuing and retain the 15 s expiry. The original failed during a delayed final. 42 assertions passed with simulated UI and dispatch. Next test queue saturation and physical pauses on Windows.
 - [ ] T-154 — Latest-frame scheduling | IN-PROGRESS · [Desktop.SamplePanels, FreshPanel and PanelTimings.TryPublish](https://github.com/Drewlized/Godview/blob/1be82b16c5f00db165856d90092f72fa3236b6cb/docs/verification/display-publication.md) at 64319ae exclude frames aged 375 ms or older from publication. CanCopy at 6a82281 stops expired sets before further transfers. 80 Linux fixture checks passed. Measure actual frame age and delivery rate under Windows GPU load.
 - [ ] T-155 — Work stealing | PENDING
 - [ ] T-156 — Priority isolation | PENDING
