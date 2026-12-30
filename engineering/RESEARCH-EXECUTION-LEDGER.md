@@ -531,7 +531,7 @@ See the [GPU component map](GPU-COMPONENTS.md).
 ## Supplemental findings
 
 - [ ] R-001 — Located screen text | IN-PROGRESS · Coordinate fixture passed; live OCR evaluation remains open.
-- [ ] R-002 — Partial-turn preparation | IN-PROGRESS · Prediction invalidation fixtures passed; live latency remains open.
+- [ ] R-002 — Partial-turn preparation | IN-PROGRESS · Prediction invalidation fixtures passed. [Final turn guards](IMPLEMENTATION-RECORD-2026-12-30.md#negative-commands-and-audio-intent--2026-12-30) require live interruption and latency trials.
 - [ ] R-003 — Decode speed reporting | IN-PROGRESS · Synthetic timing parsing passed; real throughput remains open.
 - [ ] R-004 — Local model adaptation | IN-PROGRESS · Dataset validation passed; training remains open.
 - [ ] R-005 — Community interaction findings | IN-PROGRESS · [Reports and source links](SKYDIVE-COMMUNITY-RESEARCH.md) identify hypotheses for matched evaluation.
