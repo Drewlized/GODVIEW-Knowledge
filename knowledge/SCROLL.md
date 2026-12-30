@@ -24,3 +24,7 @@ Require zero movement before cancelled dispatch and no repeat after an uncertain
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Scroll percent · WPF 10](https://learn.microsoft.com/en-us/dotnet/api/system.windows.automation.scrollpattern.scrollpatterninformation.verticalscrollpercent?view=windowsdesktop-10.0) · [Figure 18](../archive/expanded-2026-12-29/figures/01-18.md)
 
 Related · [BROWSER](BROWSER.md) · [TURN](TURN.md) · [PERF](PERF.md)
+
+## Production timing change
+
+[5bfaffdc32311ed939b2d61992ea77fb2f6d7870](https://github.com/Drewlized/Godview/commit/5bfaffdc32311ed939b2d61992ea77fb2f6d7870) replaces a fixed number of polls with a monotonic elapsed-time deadline and a 120 ms stable-position interval. Browser wheel settlement still waits at least 660 ms. The 1140 ms limit cannot interrupt a synchronous native provider call. Nine synthetic cases and 225 Windows offline checks passed. Measure physical latency and correct pane targeting before closing P0-11.

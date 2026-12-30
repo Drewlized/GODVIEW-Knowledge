@@ -536,3 +536,5 @@ See the [GPU component map](GPU-COMPONENTS.md).
 - [ ] R-004 — Local model adaptation | IN-PROGRESS · Dataset validation passed; training remains open.
 - [ ] R-005 — Community interaction findings | IN-PROGRESS · [Reports and source links](SKYDIVE-COMMUNITY-RESEARCH.md) identify hypotheses for matched evaluation.
 - [ ] R-006 — Observable Skydive comparison | IN-PROGRESS · [Scorecard](SKYDIVE-SCORECARD.md) and validation tools are available; integrated trials remain open.
+
+- [ ] R-007 — Scroll settlement timing | IN-PROGRESS · [ScrollSettlement and Desktop.ApplyScroll](https://github.com/Drewlized/Godview/commit/5bfaffdc32311ed939b2d61992ea77fb2f6d7870) use elapsed time for stability and polling limits. Nine synthetic cases and 225 Windows offline checks passed. See [scroll research](../knowledge/SCROLL.md). Measure physical provider latency and nested-pane movement; synchronous provider calls may exceed the deadline. |
