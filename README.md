@@ -22,6 +22,8 @@ The application lives in the separate GODVIEW repository. Research proposals and
 
 | I want to | Open |
 |---|---|
+| See the goals and sources by topic | [Engineering goal map](engineering/goal-map/README.md) |
+| Work through the research phases | [Research to production](engineering/RESEARCH-TO-PRODUCTION.md) |
 | Choose a starting point | [Start here](START-HERE.md) |
 | Find a symptom, capability or source symbol | [Engineering index](INDEX.md) |
 | Find an individual research checkpoint | [Execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md) |

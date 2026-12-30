@@ -9,6 +9,8 @@
 
 ## Find implementation evidence
 
+- [Engineering goal map](engineering/goal-map/README.md) — topics, sources and acceptance checks
+- [Research to production](engineering/RESEARCH-TO-PRODUCTION.md) — Phase 01 through Phase 04 workflow
 - [Current authority](engineering/CURRENT-AUTHORITY.md)
 - [Phase 02 guide](engineering/PHASE-02-START-HERE.md)
 - [Individual execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md)
