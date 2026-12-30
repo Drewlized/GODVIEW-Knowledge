@@ -522,7 +522,7 @@ See the [GPU component map](GPU-COMPONENTS.md).
 - [ ] G-003 — Device memory | Compare model and buffer usage with the device memory budget. | PENDING
 - [ ] G-004 — Memory bandwidth | Measure bytes transferred and transfer time. | PENDING
 - [ ] G-005 — Copy and compute overlap | Measure elapsed time and synchronization on the target backend. | PENDING
-- [ ] G-006 — Capture surfaces | Count copies and measure frame age across capture and inference. | PENDING
+- [ ] G-006 — Capture surfaces | IN-PROGRESS · [PanelTimings and Desktop.SamplePanels](https://github.com/Drewlized/Godview/commit/6a470d0e35c37871843f23e8697988f90930966a) report capture duration p95 and separate busy, expired and failed attempts. Four timing assertions and 222 Windows offline checks passed. Measure physical display frame age, copy counts and resource use across capture and inference before closing. |
 - [ ] G-007 — Shared memory | Measure task latency and memory pressure on integrated graphics. | PENDING
 - [ ] G-008 — Execution providers | Inspect actual model placement and fallback. | PENDING
 - [ ] G-009 — Model residency | Compare cold and warm latency against memory use. | PENDING
