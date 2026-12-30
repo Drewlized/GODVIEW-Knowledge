@@ -24,3 +24,7 @@ Require audible playback on the selected output with an operator, no stale audio
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Figure 19](../archive/expanded-2026-12-29/figures/01-19.md)
 
 Related · [AUDIO](AUDIO.md) · [TURN](TURN.md) · [INSTALL](INSTALL.md)
+
+## Echo-delay search measurement
+
+[65f7bdf0ebec85952f9a67d03d7113310169e7be](https://github.com/Drewlized/Godview/commit/65f7bdf0ebec85952f9a67d03d7113310169e7be) searches wide echo-delay ranges with SIMD lanes. Close or threshold-adjacent candidates and unsupported hardware retain the exact scan. The isolated 512-sample benchmark measured 0.33 ms versus 0.51 ms on one Windows machine. Eighteen synthetic cases and 227 Windows offline checks passed. Measure actual echo suppression, double talk, recognition and CPU before closing P0-03. [.NET SIMD guidance](https://learn.microsoft.com/en-us/dotnet/standard/simd) explains the portable vector API.
