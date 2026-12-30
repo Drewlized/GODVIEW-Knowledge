@@ -41,11 +41,11 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-033 — Dynamic token pruning | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-034 — Token merging | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-035 — Foveated perception | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
-- [ ] T-036 — Event-driven recognition | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-036 — Event-driven recognition | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | IN-PROGRESS [7951b88](recall-routing.md) Identical requested endpoints bypass multimodal inference. Local description only.
 - [ ] T-037 — Multiscale feature pyramids | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-038 — Temporal attention | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-039 — Motion-compensated inference | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
-- [ ] T-040 — Adaptive keyframe selection | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-040 — Adaptive keyframe selection | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | IN-PROGRESS [7951b88](recall-routing.md) VisualMemory thins dense intervals while retaining speech anchors. Timed retrieval passed within 12 frames.
 - [ ] T-041 — Optical flow | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
 - [ ] T-042 — Kalman filtering | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
 - [ ] T-043 — Particle filtering | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
@@ -55,7 +55,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-047 — Scene graphs | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
 - [ ] T-048 — Visual SLAM adaptation | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
 - [ ] T-049 — Visual servoing | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
-- [ ] T-050 — Spatiotemporal correspondence | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-050 — Spatiotemporal correspondence | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | IN-PROGRESS [7951b88](recall-routing.md) Middle picks a distinct same-window frame inside both motion timing limits. Duplicate midpoint fixture passed.
 - [ ] T-051 — Real-time action chunking | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
 - [ ] T-052 — Masked action chunking | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
 - [ ] T-053 — Model predictive control | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
@@ -83,14 +83,14 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-075 — Hierarchical memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-076 — Retrieval-augmented generation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-077 — Graph retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
-- [ ] T-078 — Context distillation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-078 — Context distillation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [ed26855](recall-routing.md) Routing ranks existing UIA evidence under 320 characters. Fixture retained requested label at 313 of 511 chars.
 - [ ] T-079 — Memory consolidation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
-- [ ] T-080 — Temporal retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-080 — Temporal retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [7951b88](recall-routing.md) Local recall supports one to four seconds with 350 ms tolerance. Missing samples abstain.
 - [ ] T-081 — Streaming transducers | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS 957f4c21 Windows Release. Native startup recovery and six explicit synthetic toggles passed. Bare recall and live onset remain open. See Knowledge main evidence/RUNS.md under Native recovery and display expiry. ec24d0dc70226e10d23144e838314fbe7485c86a RunRouting -DiagnosticPrimary, 16 synthetic endpoints. Small 0/8 each, Turbo 2/8 mute and 3/8 unmute on both CPU and Vulkan. No routing change. ec24d0d Zipformer 20M INT8 alternate produced 287 endpoints from 289 synthetic clips, 0/8 each and no wrong toggles. Rejected this configuration. Next isolate onset loss with controlled leading silence. See Knowledge main Packet expiry and Zipformer.
 - [ ] T-082 — Cache-aware acoustic inference | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-083 — Incremental decoding | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-084 — Voice activity detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-085 — Adaptive endpointing | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-083 — Incremental decoding | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Feed caches gap classification by hypothesis and copies only the final 32k samples for partial speaker checks.
+- [ ] T-084 — Voice activity detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Speech avoids a repeated negative VAD pass at the identical PCM cursor. Native accuracy not measured.
+- [ ] T-085 — Adaptive endpointing | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Incomplete turn gap survives the former one-second timeout. Boundary fixture passed.
 - [ ] T-086 — Full-duplex interaction | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
 - [ ] T-087 — Barge-in detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
 - [ ] T-088 — Streaming neural synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
@@ -106,7 +106,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-098 — Warp specialization | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
 - [ ] T-099 — Tensor tiling | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
 - [ ] T-100 — Double buffering | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
-- [ ] T-101 — SIMD vectorization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-101 — SIMD vectorization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | IN-PROGRESS [86d9c57](recall-routing.md) ChangeArea vector rejection matched scalar ROI. 0.182 to 0.082 ms at 640x360.
 - [ ] T-102 — Profile-guided optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
 - [ ] T-103 — Link-time optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
 - [ ] T-104 — Cache-aware algorithms | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
