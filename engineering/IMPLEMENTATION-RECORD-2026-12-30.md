@@ -280,3 +280,24 @@ The [Windows capture trial](https://github.com/Drewlized/Godview/actions/runs/52
 [Independent pointer 9](https://github.com/Drewlized/Godview/actions/runs/52850158113/job/163605503192) changed the accessible name on a stationary WinForms and WPF button. The first 335 characters remained identical, the visible label did not change, and the fixture verified the new name at the original bounds. Both refused activation. Neither moved the Windows cursor or hit the decoy. Each restored button and toggle worked once. [Windows 253](https://github.com/Drewlized/Godview/actions/runs/52850158147) passed 448 offline checks, startup and restart. [Explorer](https://github.com/Drewlized/Godview/actions/runs/52850158144/job/163605504350) distinguished Reports and Reports 2024 but skipped full selection because the hosted process was elevated.
 
 [Reproduction and limits](https://github.com/Drewlized/Godview/blob/5fcb6db4eb91d72ee9195d8ed88f78e697b85b82/docs/verification/queued-control-identity.md#full-accessibility-name-before-activation) distinguish independent button feedback from queued speech. Next replace a button and hyperlink with matching text and bounds during the queue wait. Check the runtime ID change, refusal, absence of input leakage and successful recovery after a new command.
+
+### Windows tray startup across source-equivalent builds
+
+[Application main 5fcb6db4eb91d72ee9195d8ed88f78e697b85b82](https://github.com/Drewlized/Godview/commit/5fcb6db4eb91d72ee9195d8ed88f78e697b85b82) changes only evidence after [faebef0](https://github.com/Drewlized/Godview/commit/faebef0d8655bd1d7d4d1af582a314cd75a223a4). [Windows 254](https://github.com/Drewlized/Godview/actions/runs/52851704653) passed all three jobs and 448 offline checks. Runs 250 through 252 have the same application source as one another. Run 251 changed the speech benchmark and 252 updated evidence and tooling. Runs 253 and 254 have the same application source as each other. Separate builds and machines can still differ.
+
+Each row gives medians from three observed tray-ready events and clean exits in startup-evidence.json. The baseline is [a20618e](https://github.com/Drewlized/Godview/commit/a20618e17af29a633843891186ec13dbfaa568f2). All jobs reported four logical processors. CPU is normalized process CPU from a roughly three-second idle sample. The microphone and external inference model were inactive. Run 250 also appears in the application startup table and should only be counted once.
+
+| Run and source | Tray (ms) | CPU (%) | Working set (MiB) | Private (MiB) | Exit (ms) |
+|---|---:|---:|---:|---:|---:|
+| [250 · a20618e](https://github.com/Drewlized/Godview/actions/runs/52847956892/artifacts/18281626036) | 979.36 | 0.52 | 125.17 | 45.86 | 150.83 |
+| [250 · 7a1ad96](https://github.com/Drewlized/Godview/actions/runs/52847956892/artifacts/18280019770) | 951.00 | 0.78 | 132.16 | 48.25 | 175.88 |
+| [251 · a20618e](https://github.com/Drewlized/Godview/actions/runs/52848258544/artifacts/18280229464) | 1063.62 | 2.86 | 126.28 | 45.71 | 168.39 |
+| [251 · 20430f8](https://github.com/Drewlized/Godview/actions/runs/52848258544/artifacts/18280144990) | 853.49 | 4.17 | 131.74 | 47.75 | 165.83 |
+| [252 · a20618e](https://github.com/Drewlized/Godview/actions/runs/52849741835/artifacts/18282525087) | 694.89 | 0.00 | 122.97 | 43.92 | 111.27 |
+| [252 · ab8a92f](https://github.com/Drewlized/Godview/actions/runs/52849741835/artifacts/18281659204) | 1026.07 | 2.07 | 131.64 | 47.56 | 176.25 |
+| [253 · a20618e](https://github.com/Drewlized/Godview/actions/runs/52850158147/artifacts/18282726059) | 963.08 | 2.98 | 127.43 | 46.41 | 161.67 |
+| [253 · faebef0](https://github.com/Drewlized/Godview/actions/runs/52850158147/artifacts/18282385945) | 1500.77 | 5.99 | 132.25 | 48.26 | 214.36 |
+| [254 · a20618e](https://github.com/Drewlized/Godview/actions/runs/52851704653/artifacts/18283251144) | 938.47 | 0.00 | 122.99 | 43.86 | 184.35 |
+| [254 · 5fcb6db](https://github.com/Drewlized/Godview/actions/runs/52851704653/artifacts/18283305598) | 888.84 | 0.39 | 131.76 | 47.84 | 156.22 |
+
+The candidate median working set exceeded its baseline in all five comparisons by 4.82 to 8.77 MiB. Median startup ordering reversed between 253 and 254. The observed variation does not isolate a change caused by the full-name check. Next alternate the two builds on a single host, separate first launch from subsequent launches and sample memory before and after inspecting a dense UI Automation tree. Measure first action separately from tray readiness.
