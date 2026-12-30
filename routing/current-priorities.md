@@ -46,3 +46,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Speech-time visual history](../evidence/RUNS.md#speech-time-visual-history) covers delayed pointer references during animation.
 
 [Display sample consistency](../evidence/RUNS.md#display-sample-consistency) covers capture skew, OCR reuse and panel lifetime.
+
+[Recognition across input reconnects](../evidence/RUNS.md#recognition-across-input-reconnects) covers stale callbacks and unresolved stop confirmation.

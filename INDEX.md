@@ -26,3 +26,5 @@
 [Speech endpoints and bare controls](evidence/RUNS.md#streaming-endpoint-audit)
 
 [Windows speech latency and listener allocations](evidence/RUNS.md#windows-reply-onset) · [Delayed visual questions](evidence/RUNS.md#speech-time-visual-history)
+
+[Multi-display sampling](evidence/RUNS.md#display-sample-consistency) · [Microphone disconnect](evidence/RUNS.md#recognition-across-input-reconnects)
