@@ -4,7 +4,7 @@
 
 Track findings verified in production or verified as already present. Other dispositions remain unchecked here.
 
-Completed in this view: 0 / 223.
+Completed in this view: 0 / 224.
 
 This view is generated from the execution ledger. Edit the ledger and its evidence first, then run the dashboard updater.
 
@@ -231,3 +231,4 @@ This view is generated from the execution ledger. Edit the ledger and its eviden
 - [ ] [R-011](../engineering/RESEARCH-EXECUTION-LEDGER.md#L548) — Relative window placement
 - [ ] [R-012](../engineering/RESEARCH-EXECUTION-LEDGER.md#L550) — Audio endpoint changes during checks
 - [ ] [R-013](../engineering/RESEARCH-EXECUTION-LEDGER.md#L552) — Hand-control display identity
+- [ ] [R-014](../engineering/RESEARCH-EXECUTION-LEDGER.md#L554) — Composed display coordinates

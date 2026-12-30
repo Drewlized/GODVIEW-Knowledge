@@ -20,3 +20,4 @@
 | [PERF](knowledge/PERF.md) | Performance and testing | Profile latency without losing accuracy | PROPOSED |
 | [WINDOW-PLACEMENT](knowledge/WINDOW-PLACEMENT.md) | Windows desktop | Relative placement across usable display areas | EXPERIMENTALLY TESTED |
 | [HAND-CONTROL](knowledge/HAND-CONTROL.md) | Hand tracking | Display identity and layout changes | EXPERIMENTALLY TESTED |
+| [DISPLAY-SHEET](knowledge/DISPLAY-SHEET.md) | Visual understanding | Composite image and desktop coordinate mapping | EXPERIMENTALLY TESTED |
