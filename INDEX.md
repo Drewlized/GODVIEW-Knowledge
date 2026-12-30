@@ -18,3 +18,4 @@
 | [TURN](knowledge/TURN.md) | Orchestration | Cancellation, conflicting speech and duplicate actions | PROPOSED |
 | [INFER](knowledge/INFER.md) | Inference | Local llama.cpp model startup and allocation pressure | EXPERIMENTALLY TESTED |
 | [PERF](knowledge/PERF.md) | Performance and testing | Profile latency without losing accuracy | PROPOSED |
+| [WINDOW-PLACEMENT](knowledge/WINDOW-PLACEMENT.md) | Windows desktop | Relative placement across usable display areas | EXPERIMENTALLY TESTED |

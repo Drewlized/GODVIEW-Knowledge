@@ -4,7 +4,7 @@
 
 Evaluate each technique and record its evidence-backed disposition. A checked item means the disposition is recorded.
 
-Completed in this view: 0 / 220.
+Completed in this view: 0 / 221.
 
 This view is generated from the execution ledger. Edit the ledger and its evidence first, then run the dashboard updater.
 
@@ -228,3 +228,4 @@ This view is generated from the execution ledger. Edit the ledger and its eviden
 - [ ] [R-008](../engineering/RESEARCH-EXECUTION-LEDGER.md#L542) — Microphone packet continuity
 - [ ] [R-009](../engineering/RESEARCH-EXECUTION-LEDGER.md#L544) — Wide echo-delay correlation
 - [ ] [R-010](../engineering/RESEARCH-EXECUTION-LEDGER.md#L546) — Windows motion preferences
+- [ ] [R-011](../engineering/RESEARCH-EXECUTION-LEDGER.md#L548) — Relative window placement
