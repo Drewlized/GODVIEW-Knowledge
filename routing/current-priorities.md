@@ -34,3 +34,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Playback question freshness](../evidence/RUNS.md#playback-question-freshness) covers missed audio and question scheduling.
 
 [Motion tracking and W02](../evidence/RUNS.md#three-frame-motion-and-audio-gate) covers ambiguous motion, missing speech frames and microphone contention.
+
+[Microphone priority](../evidence/RUNS.md#microphone-priority-during-captions) includes the combined 287-check package and synthetic speech limits.
