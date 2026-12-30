@@ -99,3 +99,11 @@ Run `pwsh -NoProfile -File tests/Offline.ps1` on Windows. Totals include concurr
 | [107](https://github.com/Drewlized/Godview/actions/runs/52743402760) | b6d1d23 | 213 |
 
 All five runs passed the Windows job and both startup/restart jobs. The original suite ran without the alternate Paint catalog. No live hardware or benchmark score was inferred.
+
+### Overlapping display searches
+
+[00ac8bea701e39908c3de7ce49b61726c1f044d9](https://github.com/Drewlized/Godview/commit/00ac8bea701e39908c3de7ce49b61726c1f044d9) adds Popup.RunDisplaySearch. Popup.FindOnDisplays now retains the initial opacity across replacements. Cancel the earlier search before capturing the next image. Only the current owner restores opacity. Popup.Verify runs both completion orders with controlled tasks and a starting opacity of 0.75. The obsolete task must reject its result. A physical multi-monitor search with slow OCR, display removal and rapid cancellation remains open.
+
+[WPF threading model](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/threading-model) was consulted via Context7. Capture runs off the UI thread. Window state remains dispatcher-owned.
+
+[Windows run 110](https://github.com/Drewlized/Godview/actions/runs/52743701086) passed all three jobs and 218 offline checks. [Roadmap evidence](https://github.com/Drewlized/Godview/blob/804176d978756003297f4551b8e99733eeb7bd83/docs/verification/movement-and-cancellation.md). Next check cancellation while OCR is stalled and confirm window visibility on each exit path.
