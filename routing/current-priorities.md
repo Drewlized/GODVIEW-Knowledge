@@ -40,3 +40,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Queued foreground binding](../evidence/RUNS.md#queued-foreground-binding) includes speech target changes and the failed native bare-word corpus.
 
 [Streaming endpoint audit](../evidence/RUNS.md#streaming-endpoint-audit) separates first-stage substitutions, verifier thresholds and authorized routes.
+
+[Live gate allocations and transducer comparison](../evidence/RUNS.md#live-gate-allocations-and-transducer-comparison) records beam search results and listener memory use.
