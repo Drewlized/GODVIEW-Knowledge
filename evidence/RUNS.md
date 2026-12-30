@@ -208,3 +208,16 @@ Packaged private desktop 292 checks with 11,320 median managed bytes for five wa
 [853955a](https://github.com/Drewlized/Godview/commit/853955a2e34f92a60b457d8cba323a7d0811b47e), [hosted inference passed](https://github.com/Drewlized/Godview/actions/runs/52646952659). Presence.cs and Live.cs. At 170 ms between captures a 12-frame FIFO could evict the intended view in 2.04 seconds while pointer questions remained valid for five seconds. Reserve up to three existing timeline slots by timestamp on a matching speech observation. Keep the preceding and intermediate observations for a change question and still evict older unreserved frames. Avoid resampling the cursor after non-English offline recognition. This does not add images, extend expiry, authorize sharing or turn a predicted position into an action.
 
 Verify.cs exercised 22 updates with 12 retained slots, the original motion pair and midpoint, a current latest image, provider permissions, expiry and replacement. The private desktop used real captured window pixels from three displays and simulated a 4.8-second recognition delay with 24 updates. Original identity and marker alignment passed on each. Release package 299 checks, 528 file hashes. No unequal DPI or live acoustic measurement. A newer spoken reference can supersede the reservation. A missing first frame still requires a matching view within the existing time tolerance.
+
+## Windows reply onset
+
+[a443df5](https://github.com/Drewlized/Godview/commit/a443df5490dbda16b369140a35096c7b1bc0e388). Voice.cs previously rendered an entire reply into memory and copied it before the first Windows PCM packet. Reuse one synthesizer and MemoryStream per response, render the first sentence or clause and bound subsequent groups to 180 characters. Short replies up to 96 characters retain one synthesis call. Check cancellation between groups. Keep the selected metered player, voice, sample rate and route. [System.Speech output API](https://learn.microsoft.com/en-us/dotnet/api/system.speech.synthesis.speechsynthesizer.setoutputtoaudiostream) and [implementation](https://github.com/dotnet/runtime/blob/main/src/libraries/System.Speech/src/Internal/Synthesis/AudioFileOut.cs).
+
+Compared 853955a to this implementation using Voice.SpeakAsync and the Verify.cs SilentPlayer with the Windows voice. One warmup and ten repetitions per length, cancel on first nonzero block and await return. Test phrase from the new multi-phrase check including trailing space repeated once or 24 times. Process-wide managed allocations are measured through cancellation. Medians in ms and bytes.
+
+| Characters | First nonzero before / after | Cancel to return before / after | Allocation before / after |
+|---|---|---|---|
+| 77 | 62.03 / 59.90 | 0.08 / 2.41 | 3,162,240 / 2,912,056 |
+| 1848 | 203.37 / 58.13 | 0.09 / 2.26 | 66,384,544 / 6,028,480 |
+
+Cleanup increased in both cases. Existing playback cancellation is independent of the return of an in-progress synchronous synthesis call. No acoustic latency, physical voice quality or full-answer memory claim. Check audible phrasing at boundaries with the owner. Private desktop 300 checks and 528 hashes, W02 206 checks including full text delivery to the simulated sink and cancellation before a second group.

@@ -24,3 +24,5 @@
 [Three-frame motion estimation](evidence/RUNS.md#three-frame-motion-and-audio-gate)
 
 [Speech endpoints and bare controls](evidence/RUNS.md#streaming-endpoint-audit)
+
+[Windows speech latency and listener allocations](evidence/RUNS.md#windows-reply-onset) · [Delayed visual questions](evidence/RUNS.md#speech-time-visual-history)
