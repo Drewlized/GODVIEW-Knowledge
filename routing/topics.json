@@ -522,5 +522,82 @@
       "src/Live.cs",
       "Live.Understand"
     ]
+  },
+  "DISPLAY-SHEET": {
+    "path": "knowledge/DISPLAY-SHEET.md",
+    "subsystem": "Visual understanding",
+    "title": "Composite image and desktop coordinate mapping",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-30",
+    "revision": "a6b9585d26ce30c976b06d34aaabbf2460962de8",
+    "keywords": [
+      "composite image",
+      "letterbox margin",
+      "display tile",
+      "negative origin",
+      "portrait display",
+      "composite pixel"
+    ],
+    "tasks": [
+      "P1-03"
+    ],
+    "symbols": [
+      "src/DisplaySheet.cs",
+      "DisplaySheet.Tile",
+      "src/DisplaySheet.cs",
+      "DisplaySheet.Fit",
+      "src/FullDisplays.cs",
+      "Desktop.Compose"
+    ]
+  },
+  "HAND-CONTROL": {
+    "path": "knowledge/HAND-CONTROL.md",
+    "subsystem": "Hand tracking",
+    "title": "Display identity and layout changes",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-30",
+    "revision": "f85daa5f53f157cd668d484df6a47678fceb4db1",
+    "keywords": [
+      "hand control",
+      "gesture display",
+      "monitor unplug",
+      "display device name",
+      "camera tracking"
+    ],
+    "tasks": [
+      "P1-04"
+    ],
+    "symbols": [
+      "src/GestureDisplayLayout.cs",
+      "GestureDisplayLayout.Find",
+      "src/GestureDisplayLayout.cs",
+      "GestureDisplayLayout.Same",
+      "src/Gestures.cs",
+      "Gestures.ReadDisplays"
+    ]
+  },
+  "WINDOW-PLACEMENT": {
+    "path": "knowledge/WINDOW-PLACEMENT.md",
+    "subsystem": "Windows desktop",
+    "title": "Relative placement across usable display areas",
+    "status": "EXPERIMENTALLY TESTED",
+    "checked": "2026-12-30",
+    "revision": "6280a14803fbc282302b8caedfbe62f4ca7a0302",
+    "keywords": [
+      "Screen.WorkingArea",
+      "SetWindowPos",
+      "move window",
+      "oversized window",
+      "taskbar auto-hide"
+    ],
+    "tasks": [
+      "P0-12"
+    ],
+    "symbols": [
+      "src/PanelLayout.cs",
+      "Desktop.FitOnDisplay",
+      "src/WorkDisplay.cs",
+      "Desktop.Place"
+    ]
   }
 }

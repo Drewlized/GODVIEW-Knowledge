@@ -80,5 +80,20 @@
   ],
   "latency regression": [
     "PERF"
+  ],
+  "Invalid display sheet geometry": [
+    "DISPLAY-SHEET"
+  ],
+  "Display layout changed": [
+    "HAND-CONTROL"
+  ],
+  "Choose an available display before starting control": [
+    "HAND-CONTROL"
+  ],
+  "The display has no usable work area": [
+    "WINDOW-PLACEMENT"
+  ],
+  "The display work area changed": [
+    "WINDOW-PLACEMENT"
   ]
 }

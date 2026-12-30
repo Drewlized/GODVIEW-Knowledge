@@ -49,5 +49,8 @@
   "verified model download interrupted": "INSTALL",
   "Parakeet bad command recognition": "ASR",
   "laggy settings dialog": "PREFS",
-  "why does the microphone switch?": "AUDIO"
+  "why does the microphone switch?": "AUDIO",
+  "DisplaySheet.Tile": "DISPLAY-SHEET",
+  "Display layout changed": "HAND-CONTROL",
+  "FitOnDisplay": "WINDOW-PLACEMENT"
 }

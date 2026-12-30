@@ -123,5 +123,29 @@
       "SCROLL",
       "AUDIO"
     ]
+  },
+  "DISPLAY-SHEET": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Report each display rectangle in the composite image together with its physical desktop bounds. Pixels in the black margins belong to no display.",
+    "related": [
+      "VISION",
+      "WINDOW-PLACEMENT"
+    ]
+  },
+  "HAND-CONTROL": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Bind hand control to a Windows display device name and pause when the layout changes. Restart only after the user reviews the selection.",
+    "related": [
+      "DISPLAY-SHEET",
+      "WINDOW-PLACEMENT"
+    ]
+  },
+  "WINDOW-PLACEMENT": {
+    "status": "EXPERIMENTALLY TESTED",
+    "decision": "Keep the relative position of a window between display work areas, fit oversized windows and recheck the destination before moving.",
+    "related": [
+      "DISPLAY-SHEET",
+      "HAND-CONTROL"
+    ]
   }
 }

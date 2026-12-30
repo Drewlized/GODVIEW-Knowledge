@@ -500,5 +500,89 @@
   ],
   "ProfileContentionAsync": [
     "PERF"
+  ],
+  "src/DisplaySheet.cs": [
+    "DISPLAY-SHEET"
+  ],
+  "DisplaySheet.cs": [
+    "DISPLAY-SHEET"
+  ],
+  "DisplaySheet.Tile": [
+    "DISPLAY-SHEET"
+  ],
+  "Tile": [
+    "DISPLAY-SHEET"
+  ],
+  "DisplaySheet.Fit": [
+    "DISPLAY-SHEET"
+  ],
+  "Fit": [
+    "DISPLAY-SHEET"
+  ],
+  "src/FullDisplays.cs": [
+    "DISPLAY-SHEET"
+  ],
+  "FullDisplays.cs": [
+    "DISPLAY-SHEET"
+  ],
+  "Desktop.Compose": [
+    "DISPLAY-SHEET"
+  ],
+  "Compose": [
+    "DISPLAY-SHEET"
+  ],
+  "src/GestureDisplayLayout.cs": [
+    "HAND-CONTROL"
+  ],
+  "GestureDisplayLayout.cs": [
+    "HAND-CONTROL"
+  ],
+  "GestureDisplayLayout.Find": [
+    "HAND-CONTROL"
+  ],
+  "Find": [
+    "HAND-CONTROL"
+  ],
+  "GestureDisplayLayout.Same": [
+    "HAND-CONTROL"
+  ],
+  "Same": [
+    "HAND-CONTROL"
+  ],
+  "src/Gestures.cs": [
+    "HAND-CONTROL"
+  ],
+  "Gestures.cs": [
+    "HAND-CONTROL"
+  ],
+  "Gestures.ReadDisplays": [
+    "HAND-CONTROL"
+  ],
+  "ReadDisplays": [
+    "HAND-CONTROL"
+  ],
+  "src/PanelLayout.cs": [
+    "WINDOW-PLACEMENT"
+  ],
+  "PanelLayout.cs": [
+    "WINDOW-PLACEMENT"
+  ],
+  "Desktop.FitOnDisplay": [
+    "WINDOW-PLACEMENT"
+  ],
+  "FitOnDisplay": [
+    "WINDOW-PLACEMENT"
+  ],
+  "src/WorkDisplay.cs": [
+    "WINDOW-PLACEMENT"
+  ],
+  "WorkDisplay.cs": [
+    "WINDOW-PLACEMENT"
+  ],
+  "Desktop.Place": [
+    "WINDOW-PLACEMENT"
+  ],
+  "Place": [
+    "WINDOW-PLACEMENT"
   ]
 }
