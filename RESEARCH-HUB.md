@@ -22,6 +22,10 @@ Find the original research, a practical goal and the next implementation step fo
 | Browse the complete printed conversation | [285-page reading archive](archive/expanded-2026-12-29/README.md) |
 | Inspect original links and diagrams | [Source index](archive/expanded-2026-12-29/SOURCES.md) · [Figure index](archive/expanded-2026-12-29/FIGURES.md) |
 | Find a goal and upstream references | [Engineering goal map](engineering/goal-map/README.md) |
+| Open or change a Windows setting | [Windows settings](engineering/tutorials/windows-settings/README.md) |
+| Help with a Windows problem, and know when to ask first | [Common Windows problems](engineering/tutorials/windows-problems/README.md) |
+| Find and use controls in apps and websites | [App controls](engineering/tutorials/app-controls/README.md) · [Websites](engineering/tutorials/websites/README.md) · [Icons and logos](engineering/tutorials/icons-logos/README.md) |
+| Join two apps, or explain a click that did nothing | [Making tools work together](engineering/tutorials/connecting-tools/README.md) · [Windows techniques](engineering/tutorials/windows-techniques/README.md) |
 | Find implementation steps and tutorials | [Implementation tutorials](engineering/tutorials/README.md) |
 | Work through the phases | [Research to production](engineering/RESEARCH-TO-PRODUCTION.md) |
 | Track each research finding | [Individual execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md) |

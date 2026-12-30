@@ -1,0 +1,823 @@
+{
+ "checked": "2026-12-30",
+ "risk_levels": {
+  "reversible": "Small change with a simple way back. Do it when the user asked for a fix, unless ask is true. Say how to undo it.",
+  "interrupts": "Closes, restarts or disconnects something. Say what stops, then wait for a yes.",
+  "access": "Gives apps access to the microphone or camera, or turns one on. Wait for a yes.",
+  "system": "Changes drivers, services, system files or app installations, and has no simple undo. Wait for a yes.",
+  "destructive": "Deletes data or saved settings. Wait for a yes that names the item."
+ },
+ "problems": [
+  {
+   "id": "no-sound",
+   "title": "No sound",
+   "say": [
+    "no sound",
+    "i can't hear anything",
+    "sound isn't working",
+    "speakers not working"
+   ],
+   "check": [
+    "Read the default output device, its volume and mute state.",
+    "Read the app's own level in the volume mixer.",
+    "Ask whether the expected headphones or speakers are the default device."
+   ],
+   "steps": [
+    {
+     "do": "Unmute and raise the volume of the default device, then the app.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "tell_user": "Start low, because the sound can return suddenly.",
+     "undo": "Set the previous level again."
+    },
+    {
+     "do": "Choose the right output in Settings > System > Sound (`ms-settings:sound`).",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Choose the previous device again."
+    },
+    {
+     "do": "Turn off Audio enhancements for that device (`ms-settings:sound-defaultoutputproperties`).",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Set Audio enhancements back to its previous value."
+    },
+    {
+     "do": "Open the audio troubleshooter in Get Help.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "It asks for consent to run diagnostics, and it can change settings by itself."
+    },
+    {
+     "do": "Restart Windows Audio and Windows Audio Endpoint Builder in Services.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Sound in every app stops for a moment."
+    },
+    {
+     "do": "Update or roll back the audio driver in Device Manager.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Sound may drop out and a restart may be needed. Windows does not offer Roll Back for every driver."
+    }
+   ],
+   "done": "Play a short test sound and ask the user if they hear it. A moving level meter only proves that Windows is sending audio.",
+   "src": [
+    "https://support.microsoft.com/en-us/windows/troubleshoot-audio-problems-in-windows-73025246-b61c-40fb-671a-2535c7cd56c8",
+    "https://support.microsoft.com/topic/684eb0bb-824e-4003-9755-f263067341fa"
+   ]
+  },
+  {
+   "id": "mic-not-working",
+   "title": "Microphone does not work",
+   "say": [
+    "nobody can hear me",
+    "my mic isn't working",
+    "microphone not working"
+   ],
+   "check": [
+    "List input devices and find the default one.",
+    "Read whether Microphone access and Let desktop apps access your microphone are on.",
+    "Watch the input level while the user speaks."
+   ],
+   "steps": [
+    {
+     "do": "Turn off the headset's own mute switch.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false
+    },
+    {
+     "do": "Turn on Microphone access, Let apps access your microphone and Let desktop apps access your microphone (`ms-settings:privacy-microphone`).",
+     "risk": "access",
+     "ask": true,
+     "admin": false,
+     "tell_user": "This gives apps access to the microphone. Microsoft says desktop apps cannot be switched off one by one.",
+     "undo": "Turn the same switches back off."
+    },
+    {
+     "do": "Choose the device under Settings > System > Sound > Input, then run Start test (`ms-settings:sound-defaultinputproperties`).",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Choose the previous device again."
+    },
+    {
+     "do": "Check the microphone chosen inside the calling app. It can differ from the Windows default.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Choose the previous microphone again."
+    },
+    {
+     "do": "Only when Windows does not detect the microphone at all: uninstall the audio device under Sound, video and game controllers in Device Manager, then restart so Windows installs it again.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Sound stops until the PC restarts, and the maker's driver may need to be installed again. Save open work first."
+    }
+   ],
+   "done": "The input meter moves while the user speaks, and the calling app shows the same device.",
+   "src": [
+    "https://support.microsoft.com/windows/hardware/drivers/fix-microphone-problems"
+   ]
+  },
+  {
+   "id": "bluetooth",
+   "title": "Bluetooth device will not connect",
+   "say": [
+    "bluetooth isn't working",
+    "my headphones won't connect",
+    "can't pair my controller"
+   ],
+   "check": [
+    "Read the Bluetooth radio state.",
+    "Read whether Airplane mode is on.",
+    "Look for the device in the paired list."
+   ],
+   "steps": [
+    {
+     "do": "Turn off Airplane mode, then turn Bluetooth off and on.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Every Bluetooth device disconnects, including a keyboard, mouse or headset. Keep a wired or built-in way to turn it back on."
+    },
+    {
+     "do": "Ask the user to charge the device, turn it off and on, and keep it close.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false
+    },
+    {
+     "do": "Set Bluetooth devices discovery to Advanced under Devices, if the device does not appear.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Set it back to Default."
+    },
+    {
+     "do": "Remove the device and pair it again.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The saved pairing is deleted. The device must be put in pairing mode to add it again."
+    },
+    {
+     "do": "Run the Bluetooth troubleshooter.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "It asks for consent to run diagnostics, and it can change settings by itself."
+    },
+    {
+     "do": "Reinstall the Bluetooth adapter in Device Manager, then shut down and start again.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "The PC shuts down. Bluetooth keyboards and mice stop working until the adapter is back. Save open work first."
+    }
+   ],
+   "done": "The device shows Connected. For headphones, it is also the sound output.",
+   "src": [
+    "https://support.microsoft.com/en-us/help/14169"
+   ]
+  },
+  {
+   "id": "wifi",
+   "title": "No internet or Wi-Fi keeps dropping",
+   "say": [
+    "the internet is down",
+    "wifi isn't working",
+    "i'm connected but nothing loads"
+   ],
+   "check": [
+    "Read the Wi-Fi radio, Airplane mode and the connected network.",
+    "Run `ipconfig` and find the default gateway. An address starting 169.254 means the router gave the PC no address.",
+    "Run `ping` to the gateway. Replies mean the PC reaches the router, so look at the modem or provider.",
+    "Check whether a manual proxy or VPN is on."
+   ],
+   "steps": [
+    {
+     "do": "Turn Wi-Fi off and on.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Calls, downloads and remote sessions stop."
+    },
+    {
+     "do": "Turn off a manual proxy the user does not recognize (`ms-settings:network-proxy`).",
+     "risk": "reversible",
+     "ask": true,
+     "admin": false,
+     "tell_user": "A work, school or filtering service may need its proxy. Write down the address first.",
+     "undo": "Enter the same address and turn it back on."
+    },
+    {
+     "do": "Forget the network and join it again.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The saved password is deleted. Confirm the user has it first."
+    },
+    {
+     "do": "Ask the user to restart the modem and router.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Everyone on that network goes offline for a few minutes."
+    },
+    {
+     "do": "In an administrator prompt run `netsh winsock reset`, `netsh int ip reset`, `ipconfig /release`, `ipconfig /renew` and `ipconfig /flushdns`. Record the current addresses with `ipconfig /all` first.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": true,
+     "tell_user": "It resets the network settings and drops the connection. A custom IP address may need to be entered again. **[Unsourced]**"
+    },
+    {
+     "do": "Use Network reset under Advanced network settings.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Last resort. It removes every network adapter and its settings and the PC restarts. VPN software and virtual switches may need to be set up again, and known networks may become public."
+    }
+   ],
+   "done": "Load a page the user asked for, not one that may be cached.",
+   "src": [
+    "https://support.microsoft.com/help/10741"
+   ]
+  },
+  {
+   "id": "slow-pc",
+   "title": "The PC is slow",
+   "say": [
+    "my computer is slow",
+    "my pc is lagging",
+    "everything is freezing"
+   ],
+   "check": [
+    "Read CPU, memory, disk and GPU use by process, and name the top one.",
+    "Read free space on the Windows drive.",
+    "Count startup apps.",
+    "Check whether a restart is pending."
+   ],
+   "steps": [
+    {
+     "do": "Close the app using the most memory or processor time.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Name the app and ask about unsaved work."
+    },
+    {
+     "do": "Turn off startup apps the user does not need (`ms-settings:startupapps`).",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "tell_user": "Leave security, backup and driver software on.",
+     "undo": "Turn the same switch back on."
+    },
+    {
+     "do": "Set Power mode to Best performance (`ms-settings:powersleep`).",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "tell_user": "It uses the battery faster and the PC may run warmer.",
+     "undo": "Return to the previous mode."
+    },
+    {
+     "do": "Free up space if the drive is nearly full. Follow the disk-full steps.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Each item in those steps needs its own yes."
+    },
+    {
+     "do": "Install Windows updates and restart.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The PC restarts. Save open work first."
+    },
+    {
+     "do": "Run a quick scan in Windows Security (`ms-settings:windowsdefender`).",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Microsoft notes that the PC may restart if the scan requires it."
+    }
+   ],
+   "done": "Read the same numbers again and compare them. Report the before and after values.",
+   "src": [
+    "https://support.microsoft.com/en-us/help/4002019"
+   ]
+  },
+  {
+   "id": "disk-full",
+   "title": "The drive is full",
+   "say": [
+    "my disk is full",
+    "i'm out of space",
+    "free up space"
+   ],
+   "check": [
+    "Read free space per drive.",
+    "Open Cleanup recommendations and read what each section would free."
+   ],
+   "steps": [
+    {
+     "do": "Open Cleanup recommendations (`ms-settings:storagerecommendations`) and let the user pick.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Deleted files may not be recoverable. Show names and sizes first."
+    },
+    {
+     "do": "Uninstall apps the user names (`ms-settings:appsfeatures`).",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "App data can be lost."
+    },
+    {
+     "do": "Move large personal files to another drive.",
+     "risk": "reversible",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Apps and shortcuts that expect the old place will not find the files. Name the files, and check the copies before removing the originals.",
+     "undo": "Move them back."
+    },
+    {
+     "do": "Empty the Recycle Bin.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Everything in it is deleted for good. Show what it holds first."
+    },
+    {
+     "do": "Remove the previous Windows version.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": true,
+     "tell_user": "After this the user cannot go back to the earlier version of Windows."
+    }
+   ],
+   "done": "Read free space again. Report how much was gained.",
+   "src": [
+    "https://support.microsoft.com/en-us/windows/free-up-drive-space-in-windows-85529ccb-c365-490d-b548-831022bc9b32"
+   ]
+  },
+  {
+   "id": "print-stuck",
+   "title": "Printer will not print",
+   "say": [
+    "my printer isn't working",
+    "the print job is stuck",
+    "it won't print"
+   ],
+   "check": [
+    "Read the default printer and whether it is offline.",
+    "Read the print queue."
+   ],
+   "steps": [
+    {
+     "do": "Cancel the stuck jobs in the print queue (`ms-settings:printers`).",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The waiting document has to be printed again. Cancel only jobs the user names."
+    },
+    {
+     "do": "Restart the Print Spooler service.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Printing stops for a moment."
+    },
+    {
+     "do": "Stop the spooler, delete the files in `C:\\Windows\\System32\\spool\\PRINTERS`, then start it.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Every waiting print job is deleted. Delete only the files inside this folder, not the folder."
+    },
+    {
+     "do": "Ask the user to turn the printer off for 60 seconds, then restart the PC.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The PC restarts. Save open work first."
+    }
+   ],
+   "done": "Ask the user before printing a test page, then ask if paper came out.",
+   "src": [
+    "https://support.microsoft.com/en-us/windows/fix-print-job-stuck-in-queue-errors-in-windows-9ee21bad-4488-45b5-b497-2d8299bd74aa"
+   ]
+  },
+  {
+   "id": "windows-update",
+   "title": "Windows Update fails",
+   "say": [
+    "windows won't update",
+    "update error",
+    "update is stuck"
+   ],
+   "check": [
+    "Read the error code on the Windows Update page and look it up in the source.",
+    "Read free space, power and internet connection.",
+    "Check date and time."
+   ],
+   "steps": [
+    {
+     "do": "Restart, then choose Check for updates (`ms-settings:windowsupdate`).",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The PC restarts. Save open work first."
+    },
+    {
+     "do": "Run the Windows Update troubleshooter.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "It asks for consent to run diagnostics, and it can change settings by itself."
+    },
+    {
+     "do": "Free up space with the disk-full steps. Microsoft asks for at least 20 GB free to upgrade 64-bit Windows.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Each item in those steps needs its own yes."
+    },
+    {
+     "do": "Ask the user to unplug storage drives and docks they do not need.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Eject drives first. A dock may also carry the screen, keyboard and network."
+    },
+    {
+     "do": "Repair system files. Follow the corrupted-files steps.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "It changes Windows system files."
+    },
+    {
+     "do": "Stop the Windows Update service, delete the contents of `C:\\Windows\\SoftwareDistribution`, then start the service.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": true,
+     "tell_user": "Downloaded updates are deleted and download again. Microsoft says to back up personal files before these steps. The update history list may be emptied. **[Unsourced]**"
+    }
+   ],
+   "done": "The update appears as installed in Update history, not only as downloaded.",
+   "src": [
+    "https://support.microsoft.com/help/10164"
+   ]
+  },
+  {
+   "id": "app-frozen",
+   "title": "An app is frozen",
+   "say": [
+    "chrome is frozen",
+    "it's not responding",
+    "it's stuck"
+   ],
+   "check": [
+    "Ask Windows whether the window is responding. See WindowFacts.WhyBlocked.",
+    "Look for a dialog hidden behind the window."
+   ],
+   "steps": [
+    {
+     "do": "Bring a hidden dialog forward. Waiting for an answer looks the same as frozen.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Nothing to undo."
+    },
+    {
+     "do": "Wait a little. A window counts as not responding after 5 seconds without handling messages, so it may be working.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Nothing to undo."
+    },
+    {
+     "do": "Ask the app to close normally.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "It may ask about unsaved work. Let the user answer that."
+    },
+    {
+     "do": "End the task in Task Manager (Ctrl+Shift+Esc). The user does this step.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Unsaved work in that app is lost."
+    }
+   ],
+   "done": "The window responds, or the app reopens and the document is back.",
+   "src": [
+    "https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-ishungappwindow",
+    "https://support.microsoft.com/help/12445"
+   ]
+  },
+  {
+   "id": "app-broken",
+   "title": "An app will not open or keeps crashing",
+   "say": [
+    "it won't open",
+    "it keeps crashing",
+    "the app is broken"
+   ],
+   "check": [
+    "Check whether the app is already running without a window.",
+    "Check for a pending app or Windows update."
+   ],
+   "steps": [
+    {
+     "do": "Close the app fully and open it again.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Ask about unsaved work."
+    },
+    {
+     "do": "Update the app.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The app closes, and going back to the old version may not be possible."
+    },
+    {
+     "do": "Choose Repair under Installed apps > Advanced options (`ms-settings:appsfeatures`). Not every app has it.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The app closes. Microsoft's page does not say whether its data is kept, so back up anything important."
+    },
+    {
+     "do": "For a classic program, choose Repair or Change in Programs and Features.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "The program's own installer runs. Read what it offers before choosing."
+    },
+    {
+     "do": "Choose Reset under Advanced options.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Treat this as deleting the app's data and sign-in."
+    }
+   ],
+   "done": "The app opens and stays open while doing what the user wanted.",
+   "src": [
+    "https://support.microsoft.com/help/4028054"
+   ]
+  },
+  {
+   "id": "file-in-use",
+   "title": "A file cannot be deleted or renamed because it is in use",
+   "say": [
+    "it says the file is open",
+    "can't delete this file",
+    "file in use"
+   ],
+   "check": [
+    "Ask Windows which program holds the file. Use the Restart Manager API or PowerToys File Locksmith."
+   ],
+   "steps": [
+    {
+     "do": "Close the file in the program that holds it.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Save changes first."
+    },
+    {
+     "do": "Close that program.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Name it and ask about unsaved work."
+    },
+    {
+     "do": "End the process.",
+     "risk": "destructive",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Unsaved work is lost. Never end a Windows system process."
+    }
+   ],
+   "done": "Repeat the original rename or delete and check the folder.",
+   "src": [
+    "https://learn.microsoft.com/windows/powertoys/file-locksmith",
+    "https://learn.microsoft.com/en-us/windows/win32/api/restartmanager/nf-restartmanager-rmgetlist"
+   ]
+  },
+  {
+   "id": "monitor",
+   "title": "A second monitor is not detected or the screen is black",
+   "say": [
+    "my second monitor isn't showing",
+    "my monitor is black",
+    "no signal"
+   ],
+   "check": [
+    "List the displays Windows reports.",
+    "Read the projection mode."
+   ],
+   "steps": [
+    {
+     "do": "Press Windows+P and choose Extend.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Press Windows+P and choose the previous mode."
+    },
+    {
+     "do": "Ask the user to check the cable, then try another cable or port.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false
+    },
+    {
+     "do": "Reset the graphics driver with Windows+Ctrl+Shift+B.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The screen goes black for a moment. Games or video editors may close. **[Unsourced]**"
+    },
+    {
+     "do": "Disconnect docks and adapters and test one monitor alone.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Anything connected through the dock stops, such as network, keyboard and drives. Eject drives first."
+    },
+    {
+     "do": "Roll back or reinstall the display driver.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "The screen may go black for a moment and the PC may restart."
+    }
+   ],
+   "done": "The display is listed again and the user confirms they see a picture.",
+   "src": [
+    "https://support.microsoft.com/en-us/help/4481332"
+   ]
+  },
+  {
+   "id": "camera",
+   "title": "The camera does not work",
+   "say": [
+    "my camera isn't working",
+    "my webcam is black"
+   ],
+   "check": [
+    "Read Camera access and Let desktop apps access your camera.",
+    "Find which app is using the camera."
+   ],
+   "steps": [
+    {
+     "do": "Ask the user to open the camera cover or press its key.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false
+    },
+    {
+     "do": "Turn on camera access (`ms-settings:privacy-webcam`).",
+     "risk": "access",
+     "ask": true,
+     "admin": false,
+     "tell_user": "This gives apps access to the camera. Microsoft says desktop apps cannot be switched off one by one.",
+     "undo": "Turn the same switches back off."
+    },
+    {
+     "do": "Close the other app using the camera.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Name the app. A call in progress may end."
+    },
+    {
+     "do": "Test in the Camera app. If it works there, fix the setting in the other app.",
+     "risk": "access",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The camera turns on.",
+     "undo": "Close the Camera app."
+    },
+    {
+     "do": "Run the camera troubleshooter.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "It asks for consent to run diagnostics, and it can change settings by itself."
+    },
+    {
+     "do": "Roll back or reinstall the camera driver.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "The PC may restart. Windows Hello face sign-in may stop until the maker's driver is back."
+    }
+   ],
+   "done": "The preview shows a picture in the app the user wanted.",
+   "src": [
+    "https://support.microsoft.com/help/13753"
+   ]
+  },
+  {
+   "id": "corrupted-files",
+   "title": "Windows system files are damaged",
+   "say": [
+    "repair windows",
+    "system files are corrupted"
+   ],
+   "check": [
+    "Confirm there is a real symptom, such as failing updates or crashing Windows tools. This is not a speed-up."
+   ],
+   "steps": [
+    {
+     "do": "In an administrator prompt run `DISM.exe /Online /Cleanup-image /Restorehealth`.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "It repairs Windows files, downloads them through Windows Update and can take several minutes."
+    },
+    {
+     "do": "Then run `sfc /scannow` and wait for 100%.",
+     "risk": "system",
+     "ask": true,
+     "admin": true,
+     "tell_user": "It replaces damaged system files. Do not close the window before 100%."
+    },
+    {
+     "do": "Restart and test the original symptom.",
+     "risk": "interrupts",
+     "ask": true,
+     "admin": false,
+     "tell_user": "The PC restarts. Save open work first."
+    }
+   ],
+   "done": "sfc reports no integrity violations, or that it repaired the files, and the original symptom is gone.",
+   "src": [
+    "https://support.microsoft.com/kb/929833"
+   ]
+  },
+  {
+   "id": "python-opens-store",
+   "title": "Typing python opens the Microsoft Store or starts an install",
+   "say": [
+    "python opened the store",
+    "why is python installing",
+    "python install manager opened"
+   ],
+   "check": [
+    "Run `where.exe python`. It only lists paths. A path inside `Microsoft\\WindowsApps` is a Windows shortcut or a Store install, not proof that Python works.",
+    "Do not run `python`, `python3`, `py` or `pymanager` to find out. That is what triggers the Store or the install."
+   ],
+   "steps": [
+    {
+     "do": "Start the Python that is already there by its full path.",
+     "risk": "reversible",
+     "ask": false,
+     "admin": false,
+     "undo": "Nothing to undo."
+    },
+    {
+     "do": "Search Start for Manage app execution aliases and switch the App Installer entries for `python.exe` and `python3.exe` to Off.",
+     "risk": "reversible",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Other tools that rely on the short command will stop finding it.",
+     "undo": "Turn the same entries back on."
+    },
+    {
+     "do": "Install Python if the user wants it.",
+     "risk": "system",
+     "ask": true,
+     "admin": false,
+     "tell_user": "Name the publisher and version first."
+    }
+   ],
+   "done": "`where.exe python` no longer lists the shortcut, or the full path starts the version the user expected.",
+   "src": [
+    "https://learn.microsoft.com/en-us/windows/dev-environment/python",
+    "https://docs.python.org/3/using/windows.html"
+   ]
+  }
+ ],
+ "rule": "ask is the deciding field. When it is true, do nothing until the user says yes to that step. A yes to one step is not a yes to the next."
+}

@@ -20,3 +20,10 @@ Choose a topic to see an integration path. Each tutorial links to the goal guide
 - [Skydive experience reference](skydive/README.md)
 - [Agent instructions and retrieval](prompts/README.md)
 - [Hand tracking](hands/README.md) — includes a standalone code example.
+- [Windows settings](windows-settings/README.md) — includes code and a lookup table.
+- [Common Windows problems](windows-problems/README.md) — includes a lookup file.
+- [App controls](app-controls/README.md) — includes code.
+- [Using websites](websites/README.md) — includes code.
+- [Icons and logos](icons-logos/README.md) — includes code and measured results.
+- [Making tools work together](connecting-tools/README.md) — includes code.
+- [Windows techniques that are easy to miss](windows-techniques/README.md) — includes code.
