@@ -1,3 +1,7 @@
+# Mandatory execution entry point
+
+[Research execution ledger](RESEARCH-EXECUTION-LEDGER.md) — individually evaluate every technique, page and calculator; update after each disposition.
+
 > Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
 
 # GODVIEW Phase 02 — Astra implementation package
