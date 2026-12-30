@@ -8,6 +8,9 @@ Find the original research, a practical goal and the next implementation step fo
 
 | I need to | Open |
 |---|---|
+| Review Phase 01 gaps | [Gap register](archive/reconciliation/PHASE-01-GAPS.md) |
+| Improve prompts and reusable skills | [Prompts and skills](engineering/PROMPTS-AND-SKILLS.md) |
+| Compare local and cloud models | [Model research guide](engineering/MODEL-RESEARCH-GUIDE.md) |
 | Investigate adapters and alternatives | [Compatibility guide](engineering/COMPATIBILITY-AND-ALTERNATIVES.md) |
 | Understand the main goal and compatibility approach | [GODVIEW engineering goal](engineering/GODVIEW-NORTH-STAR.md) |
 | Browse the complete printed conversation | [285-page reading archive](archive/expanded-2026-12-29/README.md) |

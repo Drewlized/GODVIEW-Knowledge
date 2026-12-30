@@ -1,5 +1,7 @@
 # Phase 01 preservation review · 2026-12-29
 
+[Phase 01 gap register](PHASE-01-GAPS.md) · [Supplemental resources](SUPPLEMENTAL-RESOURCES.md)
+
 **Open.** Use the [engineering guides](../../START-HERE.md) during recovery. The archive is searchable today. Phase 02 still requires a separate review.
 
 | Evidence | Result | Remaining check |

@@ -1,5 +1,7 @@
 # Local multimodal models
 
+See [Model research guide](../MODEL-RESEARCH-GUIDE.md) for local and cloud comparison sources.
+
 [Goal map](README.md) · [Archived topic](../../archive/expanded-2026-12-29/topics/models.md)
 
 ## Goal

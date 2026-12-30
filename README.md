@@ -48,4 +48,4 @@ The application lives in the separate GODVIEW repository. Research proposals and
 
 Preserve original research and stable IDs. Check the [current authority](engineering/CURRENT-AUTHORITY.md) for active engineering direction and [research status](RESEARCH_STATUS.md) for preservation progress.
 
-[Static banner](visuals/branding/vortex-banner.png)
+[Static banner](visuals/branding/vortex-banner.png) · [Knowledge mark](visuals/branding/knowledge-mark.png)

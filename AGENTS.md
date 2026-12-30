@@ -8,6 +8,7 @@ This repository preserves research and implementation evidence. Preserve origina
 
 - Start with [Start here](START-HERE.md) and [Engineering index](INDEX.md).
 - Use the [research hub](RESEARCH-HUB.md) to find the relevant tutorial and original source.
+- Use [Prompts and skills](engineering/PROMPTS-AND-SKILLS.md) for reusable research workflows and prompt evaluation.
 - Use the [engineering goal](engineering/GODVIEW-NORTH-STAR.md) to compare compatibility options and measurable outcomes.
 - Consult [Compatibility and alternatives](engineering/COMPATIBILITY-AND-ALTERNATIVES.md) when an existing component cannot directly use a research technique.
 - Use the [goal map](engineering/goal-map/README.md) and [phase workflow](engineering/RESEARCH-TO-PRODUCTION.md) to find topic sources and the next implementation step.
