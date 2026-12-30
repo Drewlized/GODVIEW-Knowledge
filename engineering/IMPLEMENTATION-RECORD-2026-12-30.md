@@ -127,3 +127,18 @@ All five runs passed the Windows job and both startup/restart jobs. The original
 [Windows run 127](https://github.com/Drewlized/Godview/actions/runs/52744447132) passed all three jobs and 222 offline checks at 923e7e2. Its [Chrome job](https://github.com/Drewlized/Godview/actions/runs/52744446963/job/163245539846) repeated the same one correct navigation and four abstentions. The separate duration gate still failed at that revision. [Run 11](https://github.com/Drewlized/Godview/actions/runs/52744703816) also failed the initial decision after the 2× retry. No allocation or latency improvement is established by those failed runs.
 
 Next compare raw synthetic clock text across magnifications and interpolation modes, then require the original 60 exact decisions, swapped cards, duplicates and unreadable competitor to pass. Use the same fixture to compare uncached and cached native bitmap counts and latency. No scorecard change.
+
+### Native-scale duration rerun
+
+[Scale probe 15](https://github.com/Drewlized/Godview/actions/runs/52744983481/job/163247352062) read 7:12 at native scale. Nearest-neighbor resampling returned 7:42 at 2× and 3×. [ada03b57437594c2905d84c0cbaa039de46f63b4](https://github.com/Drewlized/Godview/commit/ada03b57437594c2905d84c0cbaa039de46f63b4) changes CardDurationEvidence.ReadCrop to retry blank 3× crops at native size. The parser still rejects contradictory evidence.
+
+[Run 16 offline](https://github.com/Drewlized/Godview/actions/runs/52745259740/job/163248301615) passed 225 checks. Results for the same synthetic pair in milliseconds follow.
+
+| Cache | Exact | Hits | New OCR bitmaps | Median | p95 |
+|---|---:|---:|---:|---:|---:|
+| Cleared per iteration | 30/30 | 0 | 90 | 202.628 | 223.338 |
+| Warm | 30/30 | 90 | 0 | 13.750 | 18.899 |
+
+Swapping durations selected the second card. Duplicates and a blank competitor produced no selection. This compares cache states on one revision. It does not isolate the time saved by allocation deferral or measure process memory.
+
+[Run 16 Chrome](https://github.com/Drewlized/Godview/actions/runs/52745259740/job/163248302042) recorded one click on /hit/videos/lake and opened /videos/lake. Move, late move, rename and duration swap produced zero clicks each. Next test unfamiliar grids with duplicate titles, ads and missing metadata, and measure both wrong selections and abstentions. P0-08 remains in progress.

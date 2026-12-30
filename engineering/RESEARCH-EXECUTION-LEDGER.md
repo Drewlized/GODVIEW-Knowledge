@@ -111,7 +111,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-101 — SIMD vectorization | PENDING
 - [ ] T-102 — Profile-guided optimization | PENDING
 - [ ] T-103 — Link-time optimization | PENDING
-- [ ] T-104 — Cache-aware algorithms | IN-PROGRESS · [Panel OCR allocation](IMPLEMENTATION-RECORD-2026-12-30.md#display-cancellation-and-card-ocr) skips bitmap creation for cached crops. Measure matched accuracy, cache hits and resident memory.
+- [ ] T-104 — Cache-aware algorithms | IN-PROGRESS · [Panel OCR allocation](IMPLEMENTATION-RECORD-2026-12-30.md#display-cancellation-and-card-ocr) skips bitmap creation for cached crops. Measure matched accuracy, cache hits and resident memory. [Native-scale Windows results](IMPLEMENTATION-RECORD-2026-12-30.md#native-scale-duration-rerun) separate bitmap counts from timing and working set.
 - [ ] T-105 — Branch reduction | PENDING
 - [ ] T-106 — Structure of arrays | PENDING
 - [ ] T-107 — Allocation pooling | PENDING
