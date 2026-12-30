@@ -80,11 +80,11 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-072 — Episodic memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-073 — Semantic memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-074 — Procedural memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
-- [ ] T-075 — Hierarchical memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
-- [ ] T-076 — Retrieval-augmented generation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-075 — Hierarchical memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [831aa8a](model-context.md) Pointer evidence stays turn-local while the original question enters history and model selection.
+- [ ] T-076 — Retrieval-augmented generation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [4829047](model-context.md) Display-scoped lexical retrieval supplies ranked OCR lines and neighboring values. 2150 to 57 characters in a 64-character fixture.
 - [ ] T-077 — Graph retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-078 — Context distillation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [ed26855](recall-routing.md) Routing ranks existing UIA evidence under 320 characters. Fixture retained requested label at 313 of 511 chars.
-- [ ] T-079 — Memory consolidation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-079 — Memory consolidation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [831aa8a](model-context.md) Coalesce adjacent identical exchanges and preserve both ends of an oversized reply under the 5500-character budget.
 - [ ] T-080 — Temporal retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | IN-PROGRESS [7951b88](recall-routing.md) Local recall supports one to four seconds with 350 ms tolerance. Missing samples abstain.
 - [ ] T-081 — Streaming transducers | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS 957f4c21 Windows Release. Native startup recovery and six explicit synthetic toggles passed. Bare recall and live onset remain open. See Knowledge main evidence/RUNS.md under Native recovery and display expiry. ec24d0dc70226e10d23144e838314fbe7485c86a RunRouting -DiagnosticPrimary, 16 synthetic endpoints. Small 0/8 each, Turbo 2/8 mute and 3/8 unmute on both CPU and Vulkan. No routing change. ec24d0d Zipformer 20M INT8 alternate produced 287 endpoints from 289 synthetic clips, 0/8 each and no wrong toggles. Rejected this configuration. Next isolate onset loss with controlled leading silence. See Knowledge main Packet expiry and Zipformer.
 - [ ] T-082 — Cache-aware acoustic inference | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
@@ -109,7 +109,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-101 — SIMD vectorization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | IN-PROGRESS [86d9c57](recall-routing.md) ChangeArea vector rejection matched scalar ROI. 0.182 to 0.082 ms at 640x360.
 - [ ] T-102 — Profile-guided optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
 - [ ] T-103 — Link-time optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
-- [ ] T-104 — Cache-aware algorithms | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-104 — Cache-aware algorithms | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | IN-PROGRESS [4829047](model-context.md) PanelReader replaces one cold result at capacity without extending the original expiry. OCR hit and changed-pixel checks passed.
 - [ ] T-105 — Branch reduction | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
 - [ ] T-106 — Structure of arrays | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
 - [ ] T-107 — Allocation pooling | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
@@ -123,7 +123,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-115 — Operator substitution | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
 - [ ] T-116 — Accelerator admission control | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
 - [ ] T-117 — Asynchronous device execution | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
-- [ ] T-118 — Model residency scheduling | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-118 — Model residency scheduling | INFER | Brain.StartCore | Measure provider support, residency and contention | IN-PROGRESS [831aa8a](model-context.md) Balanced detailed routing reuses an already ready 27B session. Cold and ordinary requests select 4B. Policy fixtures only.
 - [ ] T-119 — Hardware-aware architecture search | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
 - [ ] T-120 — Dynamic workload migration | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
 - [ ] T-121 — Early fusion | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
