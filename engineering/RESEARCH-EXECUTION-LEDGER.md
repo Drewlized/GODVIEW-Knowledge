@@ -133,9 +133,9 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-125 — Audio-visual synchronization | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
 - [ ] T-126 — Modality-specific experts | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
 - [ ] T-127 — Multimodal contrastive learning | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
-- [ ] T-128 — Temporal grounding | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
-- [ ] T-129 — Cross-modal verification | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
-- [ ] T-130 — Adaptive modality selection | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-128 — Temporal grounding | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | IN-PROGRESS [b4015d1](voice-duration-caption.md) Scope caption evidence to 1–45 second intervals and label gaps. Page anchor coverage open.
+- [ ] T-129 — Cross-modal verification | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | IN-PROGRESS [4ca1b05](voice-duration-caption.md) Compare normalized spoken and numeric clip lengths before existing UIA and OCR consensus.
+- [ ] T-130 — Adaptive modality selection | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | IN-PROGRESS [4ca1b05](voice-duration-caption.md) Unsolvable duration labels abstain before screenshot or OCR. Missing labels still require pixel checks.
 - [ ] T-131 — Supervised fine-tuning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
 - [ ] T-132 — LoRA | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
 - [ ] T-133 — QLoRA | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
@@ -149,13 +149,13 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-141 — Verifier-guided generation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-142 — Self-consistency | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | IN-PROGRESS [1493cba](conversation-continuity.md) Streaming and final number conflicts ask for clarification. Overlay freshness and stop controls passed. Planner sampling still open.
 - [ ] T-143 — Process supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
-- [ ] T-144 — Outcome supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-144 — Outcome supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | IN-PROGRESS [19adb40](voice-duration-caption.md) Read back the same Windows volume endpoint after one write. Competing change rejected without retry.
 - [ ] T-145 — Test-time computation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-146 — Hierarchical reasoning | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-147 — Constraint solving | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-148 — Program synthesis | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-149 — Symbolic planning | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
-- [ ] T-150 — Adaptive model cascades | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-150 — Adaptive model cascades | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | IN-PROGRESS [b4015d1](voice-duration-caption.md) Latest caption retrieval bypasses generation. Explanations still use local inference.
 - [ ] T-151 — Earliest deadline first | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
 - [ ] T-152 — Backpressure | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | IN-PROGRESS c1af0afd3233ce2774ae99b301f448168ec5b963 Streaming.Listen rejects packet age >=2048 ms and gaps >=3000 ms. W02 208 passes, native offline 251. No physical overload test or dispatch queue claim. [f89eb6a](text-read-f89eb6a.md) propagates the visible-text deadline into OCR and stops waiting on canceled UIA reads.
 - [ ] T-153 — Bounded queues | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | IN-PROGRESS 118911e408276ff858de7fcc73b4da39f523e8bc LiveControlReader.Observe retires waits on cancellation. Private Windows fixture and stalled provider stub, 0.392 ms single retirement, newest read recovered, 255 checks. Task dispatch queue remains separate and open. [f89eb6a](text-read-f89eb6a.md) caps selected and visible text at one worker each with no backlog. 64 overlap rejections and two recoveries in a stub fixture.
@@ -175,10 +175,10 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-167 — Connection pooling | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
 - [ ] T-168 — Binary serialization | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
 - [ ] T-169 — Jitter buffering | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
-- [ ] T-170 — Application-level flow control | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-170 — Application-level flow control | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | IN-PROGRESS [b4015d1](voice-duration-caption.md) Share an active caption drain when no new samples arrived. Closing releases pending and draining callers.
 - [ ] T-171 — Semantic entropy | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
 - [ ] T-172 — Conformal prediction | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
-- [ ] T-173 — Selective prediction | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-173 — Selective prediction | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | IN-PROGRESS [19adb40](voice-duration-caption.md) Reject disagreement on explicit levels and opposite adjustments. High volume uses existing confirmation.
 - [ ] T-174 — Out-of-distribution detection | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
 - [ ] T-175 — Confidence calibration | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
 - [ ] T-176 — Circuit breakers | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
