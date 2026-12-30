@@ -24,3 +24,7 @@ Require the same endpoint after reorder, an explicit unavailable state on remova
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Endpoint identity · Win32](https://learn.microsoft.com/windows/desktop/coreaudio/endpoint-id-strings) · [Figure 19](../archive/expanded-2026-12-29/figures/01-19.md)
 
 Related · [ASR](ASR.md) · [PLAYBACK](PLAYBACK.md) · [STARTUP](STARTUP.md)
+
+## Packet timing and interruptions
+
+[ad34fb8525ac47cdbe58df0ddb086105f12c4851](https://github.com/Drewlized/Godview/commit/ad34fb8525ac47cdbe58df0ddb086105f12c4851) reports first-packet delay and maximum callback gap, and counts gaps of at least 100 ms. A gap of 500 ms or longer retires the live stream before the next block reaches speech processing. Callback scheduling can cause a false interruption, so test the threshold on actual endpoints under load. Nine synthetic cases and 225 Windows offline checks passed. Physical accuracy and reconnect remain unverified.

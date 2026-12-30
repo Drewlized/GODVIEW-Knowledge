@@ -538,3 +538,5 @@ See the [GPU component map](GPU-COMPONENTS.md).
 - [ ] R-006 — Observable Skydive comparison | IN-PROGRESS · [Scorecard](SKYDIVE-SCORECARD.md) and validation tools are available; integrated trials remain open.
 
 - [ ] R-007 — Scroll settlement timing | IN-PROGRESS · [ScrollSettlement and Desktop.ApplyScroll](https://github.com/Drewlized/Godview/commit/5bfaffdc32311ed939b2d61992ea77fb2f6d7870) use elapsed time for stability and polling limits. Nine synthetic cases and 225 Windows offline checks passed. See [scroll research](../knowledge/SCROLL.md). Measure physical provider latency and nested-pane movement; synchronous provider calls may exceed the deadline. |
+
+- [ ] R-008 — Microphone packet continuity | IN-PROGRESS · [MicHealth and Streaming.Listen](https://github.com/Drewlized/Godview/commit/ad34fb8525ac47cdbe58df0ddb086105f12c4851) report callback gaps and retire the stream at 500 ms before feeding another block. Nine synthetic cases and 225 Windows offline checks passed. See [audio research](../knowledge/AUDIO.md). Verify real endpoints and false interruptions under load. |
