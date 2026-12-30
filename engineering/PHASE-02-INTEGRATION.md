@@ -1,10 +1,10 @@
-> Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
+[Engineering guidance](CURRENT-AUTHORITY.md) applies to this matrix.
 
 # Phase 02 — research application baseline
 Owner authorized proceeding with Phase 02 while Phase 01 recovery remains open. This is not a lossless archive certification. Preserve [completeness gate](../archive/COMPLETENESS_GATE.md), [coverage](../archive/expanded-2026-12-29/COVERAGE.md) and original bytes. Do not replace the existing application.
 
 ## Baseline and ownership
-Application: [Drewlized/Godview](https://github.com/Drewlized/Godview). Existing Windows 11/.NET 10 DrewOrbit application, llama.cpp, UI Automation and local speech. Reference integration SHA [891f4d30](https://github.com/Drewlized/Godview/commit/891f4d30df01198ff995c2a65cba5cbddb1741d6) is historical, refresh before changes. Luna integrates; Astra uses isolated reservations. Follow [handoff](HANDOFF.md). No merge or deployment authorized by this document.
+Application: [Drewlized/Godview](https://github.com/Drewlized/Godview). Existing Windows 11/.NET 10 DrewOrbit application, llama.cpp, UI Automation and local speech. Reference integration SHA [891f4d30](https://github.com/Drewlized/Godview/commit/891f4d30df01198ff995c2a65cba5cbddb1741d6) is historical, refresh before changes. Use the shared engineering workflow. Follow [handoff](HANDOFF.md). No merge or deployment authorized by this document.
 
 ## Research-to-engineering acceptance matrix
 | Knowledge | Application requirement | Acceptance evidence |

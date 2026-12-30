@@ -1,0 +1,241 @@
+# Phase 03 — Production implementation
+
+[Phase dashboard](../PHASES.md) · [Research hub](../RESEARCH-HUB.md)
+
+Track findings verified in production or verified as already present. Other dispositions remain unchecked here.
+
+Completed in this view: 0 / 231.
+
+This view is generated from the execution ledger. Edit the ledger and its evidence first, then run the dashboard updater.
+
+- [ ] [T-001](../engineering/RESEARCH-EXECUTION-LEDGER.md#L9) — Mixture of Experts
+- [ ] [T-002](../engineering/RESEARCH-EXECUTION-LEDGER.md#L10) — State-space models
+- [ ] [T-003](../engineering/RESEARCH-EXECUTION-LEDGER.md#L11) — Linear attention
+- [ ] [T-004](../engineering/RESEARCH-EXECUTION-LEDGER.md#L12) — Sparse attention
+- [ ] [T-005](../engineering/RESEARCH-EXECUTION-LEDGER.md#L13) — Grouped-query attention
+- [ ] [T-006](../engineering/RESEARCH-EXECUTION-LEDGER.md#L14) — Multi-head latent attention
+- [ ] [T-007](../engineering/RESEARCH-EXECUTION-LEDGER.md#L15) — Recurrent transformers
+- [ ] [T-008](../engineering/RESEARCH-EXECUTION-LEDGER.md#L16) — Adaptive computation time
+- [ ] [T-009](../engineering/RESEARCH-EXECUTION-LEDGER.md#L17) — Early-exit networks
+- [ ] [T-010](../engineering/RESEARCH-EXECUTION-LEDGER.md#L18) — Neuro-symbolic architecture
+- [ ] [T-011](../engineering/RESEARCH-EXECUTION-LEDGER.md#L19) — Speculative decoding
+- [ ] [T-012](../engineering/RESEARCH-EXECUTION-LEDGER.md#L20) — Medusa decoding
+- [ ] [T-013](../engineering/RESEARCH-EXECUTION-LEDGER.md#L21) — Multi-token prediction
+- [ ] [T-014](../engineering/RESEARCH-EXECUTION-LEDGER.md#L22) — FlashAttention
+- [ ] [T-015](../engineering/RESEARCH-EXECUTION-LEDGER.md#L23) — Flash-Decoding
+- [ ] [T-016](../engineering/RESEARCH-EXECUTION-LEDGER.md#L24) — PagedAttention
+- [ ] [T-017](../engineering/RESEARCH-EXECUTION-LEDGER.md#L25) — Continuous batching
+- [ ] [T-018](../engineering/RESEARCH-EXECUTION-LEDGER.md#L26) — Prefix caching
+- [ ] [T-019](../engineering/RESEARCH-EXECUTION-LEDGER.md#L27) — Disaggregated inference
+- [ ] [T-020](../engineering/RESEARCH-EXECUTION-LEDGER.md#L28) — Chunked prefill
+- [ ] [T-021](../engineering/RESEARCH-EXECUTION-LEDGER.md#L29) — Weight quantization
+- [ ] [T-022](../engineering/RESEARCH-EXECUTION-LEDGER.md#L30) — Activation quantization
+- [ ] [T-023](../engineering/RESEARCH-EXECUTION-LEDGER.md#L31) — KV-cache quantization
+- [ ] [T-024](../engineering/RESEARCH-EXECUTION-LEDGER.md#L32) — Knowledge distillation
+- [ ] [T-025](../engineering/RESEARCH-EXECUTION-LEDGER.md#L33) — Structured pruning
+- [ ] [T-026](../engineering/RESEARCH-EXECUTION-LEDGER.md#L34) — Unstructured sparsity
+- [ ] [T-027](../engineering/RESEARCH-EXECUTION-LEDGER.md#L35) — Low-rank factorization
+- [ ] [T-028](../engineering/RESEARCH-EXECUTION-LEDGER.md#L36) — Mixed-precision inference
+- [ ] [T-029](../engineering/RESEARCH-EXECUTION-LEDGER.md#L37) — Quantization-aware training
+- [ ] [T-030](../engineering/RESEARCH-EXECUTION-LEDGER.md#L38) — Neural architecture search
+- [ ] [T-031](../engineering/RESEARCH-EXECUTION-LEDGER.md#L39) — Streaming visual tokenization
+- [ ] [T-032](../engineering/RESEARCH-EXECUTION-LEDGER.md#L40) — Temporal feature reuse
+- [ ] [T-033](../engineering/RESEARCH-EXECUTION-LEDGER.md#L41) — Dynamic token pruning
+- [ ] [T-034](../engineering/RESEARCH-EXECUTION-LEDGER.md#L42) — Token merging
+- [ ] [T-035](../engineering/RESEARCH-EXECUTION-LEDGER.md#L43) — Foveated perception
+- [ ] [T-036](../engineering/RESEARCH-EXECUTION-LEDGER.md#L44) — Event-driven recognition
+- [ ] [T-037](../engineering/RESEARCH-EXECUTION-LEDGER.md#L45) — Multiscale feature pyramids
+- [ ] [T-038](../engineering/RESEARCH-EXECUTION-LEDGER.md#L46) — Temporal attention
+- [ ] [T-039](../engineering/RESEARCH-EXECUTION-LEDGER.md#L47) — Motion-compensated inference
+- [ ] [T-040](../engineering/RESEARCH-EXECUTION-LEDGER.md#L48) — Adaptive keyframe selection
+- [ ] [T-041](../engineering/RESEARCH-EXECUTION-LEDGER.md#L49) — Optical flow
+- [ ] [T-042](../engineering/RESEARCH-EXECUTION-LEDGER.md#L50) — Kalman filtering
+- [ ] [T-043](../engineering/RESEARCH-EXECUTION-LEDGER.md#L51) — Particle filtering
+- [ ] [T-044](../engineering/RESEARCH-EXECUTION-LEDGER.md#L52) — Appearance embeddings
+- [ ] [T-045](../engineering/RESEARCH-EXECUTION-LEDGER.md#L53) — Track-by-detection
+- [ ] [T-046](../engineering/RESEARCH-EXECUTION-LEDGER.md#L54) — Occlusion reasoning
+- [ ] [T-047](../engineering/RESEARCH-EXECUTION-LEDGER.md#L55) — Scene graphs
+- [ ] [T-048](../engineering/RESEARCH-EXECUTION-LEDGER.md#L56) — Visual SLAM adaptation
+- [ ] [T-049](../engineering/RESEARCH-EXECUTION-LEDGER.md#L57) — Visual servoing
+- [ ] [T-050](../engineering/RESEARCH-EXECUTION-LEDGER.md#L58) — Spatiotemporal correspondence
+- [ ] [T-051](../engineering/RESEARCH-EXECUTION-LEDGER.md#L59) — Real-time action chunking
+- [ ] [T-052](../engineering/RESEARCH-EXECUTION-LEDGER.md#L60) — Masked action chunking
+- [ ] [T-053](../engineering/RESEARCH-EXECUTION-LEDGER.md#L61) — Model predictive control
+- [ ] [T-054](../engineering/RESEARCH-EXECUTION-LEDGER.md#L62) — Inverse kinematics
+- [ ] [T-055](../engineering/RESEARCH-EXECUTION-LEDGER.md#L63) — Minimum-jerk trajectories
+- [ ] [T-056](../engineering/RESEARCH-EXECUTION-LEDGER.md#L64) — S-curve motion profiles
+- [ ] [T-057](../engineering/RESEARCH-EXECUTION-LEDGER.md#L65) — Behavior trees
+- [ ] [T-058](../engineering/RESEARCH-EXECUTION-LEDGER.md#L66) — Hierarchical task planning
+- [ ] [T-059](../engineering/RESEARCH-EXECUTION-LEDGER.md#L67) — Action primitives
+- [ ] [T-060](../engineering/RESEARCH-EXECUTION-LEDGER.md#L68) — Digital proprioception
+- [ ] [T-061](../engineering/RESEARCH-EXECUTION-LEDGER.md#L69) — World models
+- [ ] [T-062](../engineering/RESEARCH-EXECUTION-LEDGER.md#L70) — Latent dynamics models
+- [ ] [T-063](../engineering/RESEARCH-EXECUTION-LEDGER.md#L71) — Counterfactual simulation
+- [ ] [T-064](../engineering/RESEARCH-EXECUTION-LEDGER.md#L72) — Predictive coding
+- [ ] [T-065](../engineering/RESEARCH-EXECUTION-LEDGER.md#L73) — Active inference
+- [ ] [T-066](../engineering/RESEARCH-EXECUTION-LEDGER.md#L74) — Monte Carlo tree search
+- [ ] [T-067](../engineering/RESEARCH-EXECUTION-LEDGER.md#L75) — Beam search planning
+- [ ] [T-068](../engineering/RESEARCH-EXECUTION-LEDGER.md#L76) — Receding-horizon planning
+- [ ] [T-069](../engineering/RESEARCH-EXECUTION-LEDGER.md#L77) — Causal inference
+- [ ] [T-070](../engineering/RESEARCH-EXECUTION-LEDGER.md#L78) — Temporal abstraction
+- [ ] [T-071](../engineering/RESEARCH-EXECUTION-LEDGER.md#L79) — Attention sinks
+- [ ] [T-072](../engineering/RESEARCH-EXECUTION-LEDGER.md#L80) — Episodic memory
+- [ ] [T-073](../engineering/RESEARCH-EXECUTION-LEDGER.md#L81) — Semantic memory
+- [ ] [T-074](../engineering/RESEARCH-EXECUTION-LEDGER.md#L82) — Procedural memory
+- [ ] [T-075](../engineering/RESEARCH-EXECUTION-LEDGER.md#L83) — Hierarchical memory
+- [ ] [T-076](../engineering/RESEARCH-EXECUTION-LEDGER.md#L84) — Retrieval-augmented generation
+- [ ] [T-077](../engineering/RESEARCH-EXECUTION-LEDGER.md#L85) — Graph retrieval
+- [ ] [T-078](../engineering/RESEARCH-EXECUTION-LEDGER.md#L86) — Context distillation
+- [ ] [T-079](../engineering/RESEARCH-EXECUTION-LEDGER.md#L87) — Memory consolidation
+- [ ] [T-080](../engineering/RESEARCH-EXECUTION-LEDGER.md#L88) — Temporal retrieval
+- [ ] [T-081](../engineering/RESEARCH-EXECUTION-LEDGER.md#L89) — Streaming transducers
+- [ ] [T-082](../engineering/RESEARCH-EXECUTION-LEDGER.md#L90) — Cache-aware acoustic inference
+- [ ] [T-083](../engineering/RESEARCH-EXECUTION-LEDGER.md#L91) — Incremental decoding
+- [ ] [T-084](../engineering/RESEARCH-EXECUTION-LEDGER.md#L92) — Voice activity detection
+- [ ] [T-085](../engineering/RESEARCH-EXECUTION-LEDGER.md#L93) — Adaptive endpointing
+- [ ] [T-086](../engineering/RESEARCH-EXECUTION-LEDGER.md#L94) — Full-duplex interaction
+- [ ] [T-087](../engineering/RESEARCH-EXECUTION-LEDGER.md#L95) — Barge-in detection
+- [ ] [T-088](../engineering/RESEARCH-EXECUTION-LEDGER.md#L96) — Streaming neural synthesis
+- [ ] [T-089](../engineering/RESEARCH-EXECUTION-LEDGER.md#L97) — Phoneme-aware synthesis
+- [ ] [T-090](../engineering/RESEARCH-EXECUTION-LEDGER.md#L98) — Timestamp alignment
+- [ ] [T-091](../engineering/RESEARCH-EXECUTION-LEDGER.md#L99) — Kernel fusion
+- [ ] [T-092](../engineering/RESEARCH-EXECUTION-LEDGER.md#L100) — CUDA graphs
+- [ ] [T-093](../engineering/RESEARCH-EXECUTION-LEDGER.md#L101) — Tensor-core acceleration
+- [ ] [T-094](../engineering/RESEARCH-EXECUTION-LEDGER.md#L102) — Asynchronous GPU streams
+- [ ] [T-095](../engineering/RESEARCH-EXECUTION-LEDGER.md#L103) — GPU-resident pipelines
+- [ ] [T-096](../engineering/RESEARCH-EXECUTION-LEDGER.md#L104) — Persistent kernels
+- [ ] [T-097](../engineering/RESEARCH-EXECUTION-LEDGER.md#L105) — Memory coalescing
+- [ ] [T-098](../engineering/RESEARCH-EXECUTION-LEDGER.md#L106) — Warp specialization
+- [ ] [T-099](../engineering/RESEARCH-EXECUTION-LEDGER.md#L107) — Tensor tiling
+- [ ] [T-100](../engineering/RESEARCH-EXECUTION-LEDGER.md#L108) — Double buffering
+- [ ] [T-101](../engineering/RESEARCH-EXECUTION-LEDGER.md#L109) — SIMD vectorization
+- [ ] [T-102](../engineering/RESEARCH-EXECUTION-LEDGER.md#L110) — Profile-guided optimization
+- [ ] [T-103](../engineering/RESEARCH-EXECUTION-LEDGER.md#L111) — Link-time optimization
+- [ ] [T-104](../engineering/RESEARCH-EXECUTION-LEDGER.md#L112) — Cache-aware algorithms
+- [ ] [T-105](../engineering/RESEARCH-EXECUTION-LEDGER.md#L113) — Branch reduction
+- [ ] [T-106](../engineering/RESEARCH-EXECUTION-LEDGER.md#L114) — Structure of arrays
+- [ ] [T-107](../engineering/RESEARCH-EXECUTION-LEDGER.md#L115) — Allocation pooling
+- [ ] [T-108](../engineering/RESEARCH-EXECUTION-LEDGER.md#L116) — Escape analysis
+- [ ] [T-109](../engineering/RESEARCH-EXECUTION-LEDGER.md#L117) — Function multiversioning
+- [ ] [T-110](../engineering/RESEARCH-EXECUTION-LEDGER.md#L118) — Superoptimization
+- [ ] [T-111](../engineering/RESEARCH-EXECUTION-LEDGER.md#L119) — Graph partitioning
+- [ ] [T-112](../engineering/RESEARCH-EXECUTION-LEDGER.md#L120) — Static-shape specialization
+- [ ] [T-113](../engineering/RESEARCH-EXECUTION-LEDGER.md#L121) — Execution-provider routing
+- [ ] [T-114](../engineering/RESEARCH-EXECUTION-LEDGER.md#L122) — Hardware-aware quantization
+- [ ] [T-115](../engineering/RESEARCH-EXECUTION-LEDGER.md#L123) — Operator substitution
+- [ ] [T-116](../engineering/RESEARCH-EXECUTION-LEDGER.md#L124) — Accelerator admission control
+- [ ] [T-117](../engineering/RESEARCH-EXECUTION-LEDGER.md#L125) — Asynchronous device execution
+- [ ] [T-118](../engineering/RESEARCH-EXECUTION-LEDGER.md#L126) — Model residency scheduling
+- [ ] [T-119](../engineering/RESEARCH-EXECUTION-LEDGER.md#L127) — Hardware-aware architecture search
+- [ ] [T-120](../engineering/RESEARCH-EXECUTION-LEDGER.md#L128) — Dynamic workload migration
+- [ ] [T-121](../engineering/RESEARCH-EXECUTION-LEDGER.md#L129) — Early fusion
+- [ ] [T-122](../engineering/RESEARCH-EXECUTION-LEDGER.md#L130) — Late fusion
+- [ ] [T-123](../engineering/RESEARCH-EXECUTION-LEDGER.md#L131) — Cross-modal attention
+- [ ] [T-124](../engineering/RESEARCH-EXECUTION-LEDGER.md#L132) — Shared embedding spaces
+- [ ] [T-125](../engineering/RESEARCH-EXECUTION-LEDGER.md#L133) — Audio-visual synchronization
+- [ ] [T-126](../engineering/RESEARCH-EXECUTION-LEDGER.md#L134) — Modality-specific experts
+- [ ] [T-127](../engineering/RESEARCH-EXECUTION-LEDGER.md#L135) — Multimodal contrastive learning
+- [ ] [T-128](../engineering/RESEARCH-EXECUTION-LEDGER.md#L136) — Temporal grounding
+- [ ] [T-129](../engineering/RESEARCH-EXECUTION-LEDGER.md#L137) — Cross-modal verification
+- [ ] [T-130](../engineering/RESEARCH-EXECUTION-LEDGER.md#L138) — Adaptive modality selection
+- [ ] [T-131](../engineering/RESEARCH-EXECUTION-LEDGER.md#L139) — Supervised fine-tuning
+- [ ] [T-132](../engineering/RESEARCH-EXECUTION-LEDGER.md#L140) — LoRA
+- [ ] [T-133](../engineering/RESEARCH-EXECUTION-LEDGER.md#L141) — QLoRA
+- [ ] [T-134](../engineering/RESEARCH-EXECUTION-LEDGER.md#L142) — Imitation learning
+- [ ] [T-135](../engineering/RESEARCH-EXECUTION-LEDGER.md#L143) — Offline reinforcement learning
+- [ ] [T-136](../engineering/RESEARCH-EXECUTION-LEDGER.md#L144) — Curriculum learning
+- [ ] [T-137](../engineering/RESEARCH-EXECUTION-LEDGER.md#L145) — Active learning
+- [ ] [T-138](../engineering/RESEARCH-EXECUTION-LEDGER.md#L146) — Self-supervised learning
+- [ ] [T-139](../engineering/RESEARCH-EXECUTION-LEDGER.md#L147) — Contrastive learning
+- [ ] [T-140](../engineering/RESEARCH-EXECUTION-LEDGER.md#L148) — Continual learning
+- [ ] [T-141](../engineering/RESEARCH-EXECUTION-LEDGER.md#L149) — Verifier-guided generation
+- [ ] [T-142](../engineering/RESEARCH-EXECUTION-LEDGER.md#L150) — Self-consistency
+- [ ] [T-143](../engineering/RESEARCH-EXECUTION-LEDGER.md#L151) — Process supervision
+- [ ] [T-144](../engineering/RESEARCH-EXECUTION-LEDGER.md#L152) — Outcome supervision
+- [ ] [T-145](../engineering/RESEARCH-EXECUTION-LEDGER.md#L153) — Test-time computation
+- [ ] [T-146](../engineering/RESEARCH-EXECUTION-LEDGER.md#L154) — Hierarchical reasoning
+- [ ] [T-147](../engineering/RESEARCH-EXECUTION-LEDGER.md#L155) — Constraint solving
+- [ ] [T-148](../engineering/RESEARCH-EXECUTION-LEDGER.md#L156) — Program synthesis
+- [ ] [T-149](../engineering/RESEARCH-EXECUTION-LEDGER.md#L157) — Symbolic planning
+- [ ] [T-150](../engineering/RESEARCH-EXECUTION-LEDGER.md#L158) — Adaptive model cascades
+- [ ] [T-151](../engineering/RESEARCH-EXECUTION-LEDGER.md#L159) — Earliest deadline first
+- [ ] [T-152](../engineering/RESEARCH-EXECUTION-LEDGER.md#L160) — Backpressure
+- [ ] [T-153](../engineering/RESEARCH-EXECUTION-LEDGER.md#L161) — Bounded queues
+- [ ] [T-154](../engineering/RESEARCH-EXECUTION-LEDGER.md#L162) — Latest-frame scheduling
+- [ ] [T-155](../engineering/RESEARCH-EXECUTION-LEDGER.md#L163) — Work stealing
+- [ ] [T-156](../engineering/RESEARCH-EXECUTION-LEDGER.md#L164) — Priority isolation
+- [ ] [T-157](../engineering/RESEARCH-EXECUTION-LEDGER.md#L165) — Deadline propagation
+- [ ] [T-158](../engineering/RESEARCH-EXECUTION-LEDGER.md#L166) — Lock-free data structures
+- [ ] [T-159](../engineering/RESEARCH-EXECUTION-LEDGER.md#L167) — Read-copy-update
+- [ ] [T-160](../engineering/RESEARCH-EXECUTION-LEDGER.md#L168) — Generation-based cancellation
+- [ ] [T-161](../engineering/RESEARCH-EXECUTION-LEDGER.md#L169) — QUIC multiplexing
+- [ ] [T-162](../engineering/RESEARCH-EXECUTION-LEDGER.md#L170) — WebRTC media transport
+- [ ] [T-163](../engineering/RESEARCH-EXECUTION-LEDGER.md#L171) — Zero-copy IPC
+- [ ] [T-164](../engineering/RESEARCH-EXECUTION-LEDGER.md#L172) — Shared-memory ring buffers
+- [ ] [T-165](../engineering/RESEARCH-EXECUTION-LEDGER.md#L173) — Delta encoding
+- [ ] [T-166](../engineering/RESEARCH-EXECUTION-LEDGER.md#L174) — Adaptive bitrate
+- [ ] [T-167](../engineering/RESEARCH-EXECUTION-LEDGER.md#L175) — Connection pooling
+- [ ] [T-168](../engineering/RESEARCH-EXECUTION-LEDGER.md#L176) — Binary serialization
+- [ ] [T-169](../engineering/RESEARCH-EXECUTION-LEDGER.md#L177) — Jitter buffering
+- [ ] [T-170](../engineering/RESEARCH-EXECUTION-LEDGER.md#L178) — Application-level flow control
+- [ ] [T-171](../engineering/RESEARCH-EXECUTION-LEDGER.md#L179) — Semantic entropy
+- [ ] [T-172](../engineering/RESEARCH-EXECUTION-LEDGER.md#L180) — Conformal prediction
+- [ ] [T-173](../engineering/RESEARCH-EXECUTION-LEDGER.md#L181) — Selective prediction
+- [ ] [T-174](../engineering/RESEARCH-EXECUTION-LEDGER.md#L182) — Out-of-distribution detection
+- [ ] [T-175](../engineering/RESEARCH-EXECUTION-LEDGER.md#L183) — Confidence calibration
+- [ ] [T-176](../engineering/RESEARCH-EXECUTION-LEDGER.md#L184) — Circuit breakers
+- [ ] [T-177](../engineering/RESEARCH-EXECUTION-LEDGER.md#L185) — Watchdog supervision
+- [ ] [T-178](../engineering/RESEARCH-EXECUTION-LEDGER.md#L186) — Fault injection
+- [ ] [T-179](../engineering/RESEARCH-EXECUTION-LEDGER.md#L187) — Systematic concurrency testing
+- [ ] [T-180](../engineering/RESEARCH-EXECUTION-LEDGER.md#L188) — Formal model checking
+- [ ] [T-181](../engineering/RESEARCH-EXECUTION-LEDGER.md#L189) — Abstract syntax tree transformation
+- [ ] [T-182](../engineering/RESEARCH-EXECUTION-LEDGER.md#L190) — Compiler intermediate representation analysis
+- [ ] [T-183](../engineering/RESEARCH-EXECUTION-LEDGER.md#L191) — Counterexample-guided synthesis
+- [ ] [T-184](../engineering/RESEARCH-EXECUTION-LEDGER.md#L192) — Symbolic execution
+- [ ] [T-185](../engineering/RESEARCH-EXECUTION-LEDGER.md#L193) — Differential testing
+- [ ] [T-186](../engineering/RESEARCH-EXECUTION-LEDGER.md#L194) — Property-based testing
+- [ ] [T-187](../engineering/RESEARCH-EXECUTION-LEDGER.md#L195) — Mutation testing
+- [ ] [T-188](../engineering/RESEARCH-EXECUTION-LEDGER.md#L196) — Automated program repair
+- [ ] [T-189](../engineering/RESEARCH-EXECUTION-LEDGER.md#L197) — Genetic improvement
+- [ ] [T-190](../engineering/RESEARCH-EXECUTION-LEDGER.md#L198) — Translation validation
+- [ ] [T-191](../engineering/RESEARCH-EXECUTION-LEDGER.md#L199) — Neuromorphic processing
+- [ ] [T-192](../engineering/RESEARCH-EXECUTION-LEDGER.md#L200) — Spiking neural networks
+- [ ] [T-193](../engineering/RESEARCH-EXECUTION-LEDGER.md#L201) — Reservoir computing
+- [ ] [T-194](../engineering/RESEARCH-EXECUTION-LEDGER.md#L202) — Liquid neural networks
+- [ ] [T-195](../engineering/RESEARCH-EXECUTION-LEDGER.md#L203) — Differentiable programming
+- [ ] [T-196](../engineering/RESEARCH-EXECUTION-LEDGER.md#L204) — Evolutionary architecture search
+- [ ] [T-197](../engineering/RESEARCH-EXECUTION-LEDGER.md#L205) — Bayesian optimization
+- [ ] [T-198](../engineering/RESEARCH-EXECUTION-LEDGER.md#L206) — Pareto optimization
+- [ ] [T-199](../engineering/RESEARCH-EXECUTION-LEDGER.md#L207) — Digital twin simulation
+- [ ] [T-200](../engineering/RESEARCH-EXECUTION-LEDGER.md#L208) — Self-healing architecture
+- [ ] [R-201](../engineering/RESEARCH-EXECUTION-LEDGER.md#L212) — Supplemental finding 201
+- [ ] [R-202](../engineering/RESEARCH-EXECUTION-LEDGER.md#L213) — Supplemental finding 202
+- [ ] [R-203](../engineering/RESEARCH-EXECUTION-LEDGER.md#L214) — Supplemental finding 203
+- [ ] [R-204](../engineering/RESEARCH-EXECUTION-LEDGER.md#L215) — Supplemental finding 204
+- [ ] [R-205](../engineering/RESEARCH-EXECUTION-LEDGER.md#L216) — Supplemental finding 205
+- [ ] [R-206](../engineering/RESEARCH-EXECUTION-LEDGER.md#L217) — Supplemental finding 206
+- [ ] [R-207](../engineering/RESEARCH-EXECUTION-LEDGER.md#L218) — Supplemental finding 207
+- [ ] [R-208](../engineering/RESEARCH-EXECUTION-LEDGER.md#L219) — Supplemental finding 208
+- [ ] [R-209](../engineering/RESEARCH-EXECUTION-LEDGER.md#L220) — Supplemental finding 209
+- [ ] [R-210](../engineering/RESEARCH-EXECUTION-LEDGER.md#L221) — Supplemental finding 210
+- [ ] [R-211](../engineering/RESEARCH-EXECUTION-LEDGER.md#L222) — Supplemental finding 211
+- [ ] [R-212](../engineering/RESEARCH-EXECUTION-LEDGER.md#L223) — Supplemental finding 212
+- [ ] [R-213](../engineering/RESEARCH-EXECUTION-LEDGER.md#L224) — Supplemental finding 213
+- [ ] [R-214](../engineering/RESEARCH-EXECUTION-LEDGER.md#L225) — Supplemental finding 214
+- [ ] [R-215](../engineering/RESEARCH-EXECUTION-LEDGER.md#L226) — Supplemental finding 215
+- [ ] [R-216](../engineering/RESEARCH-EXECUTION-LEDGER.md#L227) — Supplemental finding 216
+- [ ] [R-217](../engineering/RESEARCH-EXECUTION-LEDGER.md#L228) — Supplemental finding 217
+- [ ] [R-218](../engineering/RESEARCH-EXECUTION-LEDGER.md#L229) — Supplemental finding 218
+- [ ] [R-219](../engineering/RESEARCH-EXECUTION-LEDGER.md#L230) — Supplemental finding 219
+- [ ] [R-220](../engineering/RESEARCH-EXECUTION-LEDGER.md#L231) — Supplemental finding 220
+- [ ] [R-221](../engineering/RESEARCH-EXECUTION-LEDGER.md#L232) — Supplemental finding 221
+- [ ] [G-001](../engineering/RESEARCH-EXECUTION-LEDGER.md#L544) — Compute units
+- [ ] [G-002](../engineering/RESEARCH-EXECUTION-LEDGER.md#L545) — Tensor acceleration
+- [ ] [G-003](../engineering/RESEARCH-EXECUTION-LEDGER.md#L546) — Device memory
+- [ ] [G-004](../engineering/RESEARCH-EXECUTION-LEDGER.md#L547) — Memory bandwidth
+- [ ] [G-005](../engineering/RESEARCH-EXECUTION-LEDGER.md#L548) — Copy and compute overlap
+- [ ] [G-006](../engineering/RESEARCH-EXECUTION-LEDGER.md#L549) — Capture surfaces
+- [ ] [G-007](../engineering/RESEARCH-EXECUTION-LEDGER.md#L550) — Shared memory
+- [ ] [G-008](../engineering/RESEARCH-EXECUTION-LEDGER.md#L551) — Execution providers
+- [ ] [G-009](../engineering/RESEARCH-EXECUTION-LEDGER.md#L552) — Model residency
+- [ ] [G-010](../engineering/RESEARCH-EXECUTION-LEDGER.md#L553) — Concurrent workloads

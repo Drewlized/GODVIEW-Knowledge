@@ -1,5 +1,5 @@
 # Research application playbook — Phase 01 / 02
-Current authority: [single lead Astra](CURRENT-AUTHORITY.md). Research is not an implementation mandate. Select compatible techniques and implement complete user-facing slices.
+Follow the [engineering guidance](CURRENT-AUTHORITY.md). Select compatible techniques and implement complete user-facing slices.
 
 ## Capability-driven retrieval
 | Goal | Research route | First practical implementation | Evidence required |
@@ -19,9 +19,9 @@ See [all 200 opportunities](IMPLEMENTATION-OPPORTUNITIES.md), [master specificat
 ## Rules for applying knowledge
 1. Every implementation task must identify relevant technique IDs, archive references or an existing knowledge entry, current source and expected user benefit. If none applies, explain why rather than forcing a technique.
 2. Inspect the real application first. Classify each candidate as present, partial, missing, incompatible, or deferred. Do not equate a flag with verified execution.
-3. Choose a coherent combination, implement a production vertical slice, and preserve working behavior. Test the changed path and its failure modes; avoid test-only work unless the missing evidence is the actual blocker.
+3. Choose a coherent combination, implement a production vertical slice, and preserve working behavior. Test the changed path and its failure modes; avoid test-only work unless the missing evidence is the actual open issue.
 4. Compare actual baseline/candidate evidence. Record source SHA, fixture, environment, measurements, failures and remaining limits. Use calculators as estimates, not measurements.
-5. Integrate reviewed changes under current single-lead authority. Record reusable results in the knowledge ledger. Continue with the next highest-value improvement.
+5. Integrate reviewed changes using the shared workflow. Record reusable results in the knowledge ledger. Continue with the next highest-value improvement.
 6. No speculative or predicted action may bypass authorization. No unnecessary microphone filtering, external audio changes, unauthorized data collection, new dependency adoption without provenance review, or blind overwrite.
 
 ## Skydive evidence boundary

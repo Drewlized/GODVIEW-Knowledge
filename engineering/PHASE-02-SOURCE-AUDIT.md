@@ -14,6 +14,6 @@ Pinned historical application revision: 891f4d30df01198ff995c2a65cba5cbddb1741d6
 | 160 Generation-based cancellation | Route identity fences in capture and generation checks in inference | [Voice.cs 159–211](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/Voice.cs#L159-L211), [Brain.cs 428–438](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/Brain.cs#L428-L438) | Effect-boundary coverage unverified |
 
 ## Discrepancies requiring resolution
-- Pinned Streaming.cs instantiates MicrophoneFilter with output reference and applies configurable gain. Inspect filter and actual call path before deciding whether it violates the owner requirement for no unnecessary extra processing. Do not change OBS or Windows settings. Coordinate with Luna.
+- Pinned Streaming.cs instantiates MicrophoneFilter with output reference and applies configurable gain. Inspect filter and actual call path before deciding whether it violates the owner requirement for no unnecessary extra processing. Do not change OBS or Windows settings. Record the finding in the execution ledger.
 - TaskOrchestration.cs returned HTTP 404 at the pinned revision despite the knowledge source map naming it. Do not treat the link as verified; resolve revision/path mismatch before effect-admission audit.
 - 9 techniques examined, 191 remain. Configuration flags and related mechanisms are not full implementation verification. No runtime tests executed.

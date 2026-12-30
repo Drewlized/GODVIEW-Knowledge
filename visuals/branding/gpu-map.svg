@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 160" role="img" aria-label="GPU research map: compute, memory, transfers and providers">
+  <title>GPU research map</title>
+  <rect width="960" height="160" rx="18" fill="#10182d"/>
+  <g fill="#192841" stroke="#476088">
+    <rect x="18" y="18" width="220" height="124" rx="14"/><rect x="252" y="18" width="220" height="124" rx="14"/>
+    <rect x="486" y="18" width="220" height="124" rx="14"/><rect x="720" y="18" width="220" height="124" rx="14"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g fill="#73dce9" font-size="13" font-weight="700"><text x="34" y="46">01 · PROCESS</text><text x="268" y="46">02 · STORE</text></g>
+    <g fill="#c5a5ff" font-size="13" font-weight="700"><text x="502" y="46">03 · MOVE</text><text x="736" y="46">04 · SELECT</text></g>
+    <g fill="#f1f5ff" font-size="21" font-weight="700"><text x="34" y="79">Compute</text><text x="268" y="79">Memory</text><text x="502" y="79">Transfers</text><text x="736" y="79">Providers</text></g>
+    <g fill="#b7c6df" font-size="14"><text x="34" y="106">Cores and tensor units</text><text x="268" y="106">VRAM and budgets</text><text x="502" y="106">Copies and overlap</text><text x="736" y="106">CPU, GPU and NPU</text></g>
+  </g>
+</svg>

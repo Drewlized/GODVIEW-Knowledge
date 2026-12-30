@@ -2,7 +2,7 @@
 
 **Keep named input and output independent. Verified scope is the source path and unnamed-endpoint refusal. Live device recovery remains open.**
 
-Luna · Audio devices · VERIFIED IN GODVIEW  
+Audio devices · VERIFIED IN GODVIEW
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#13](https://github.com/Drewlized/Godview/pull/13) · P0-02 · GV-P0-02-HW-01
 
 ## Diagnosis

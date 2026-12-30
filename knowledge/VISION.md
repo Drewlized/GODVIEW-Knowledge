@@ -2,7 +2,7 @@
 
 **Associate text, pixels and accessible elements with one visible target at one observation generation. Reject disagreement before invocation.**
 
-Astra · Visual understanding · EXPERIMENTALLY TESTED  
+Visual understanding · EXPERIMENTALLY TESTED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#1](https://github.com/Drewlized/Godview/pull/1) · [#5](https://github.com/Drewlized/Godview/pull/5) · [#14](https://github.com/Drewlized/Godview/pull/14) · [#19](https://github.com/Drewlized/Godview/pull/19) · P0-07 · P0-08
 
 ## Diagnosis

@@ -2,7 +2,7 @@
 
 **Instrument ownership lookup, native dispatch and settlement separately. PR #20 improved checks but its reported candidate median was 943.5 ms versus 939.2 ms historical. This is not a speed improvement.**
 
-Astra · Native execution · EXPERIMENTALLY TESTED  
+Native execution · EXPERIMENTALLY TESTED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#8](https://github.com/Drewlized/Godview/pull/8) · [#20](https://github.com/Drewlized/Godview/pull/20) · [#19](https://github.com/Drewlized/Godview/pull/19) · P0-11
 
 ## Diagnosis

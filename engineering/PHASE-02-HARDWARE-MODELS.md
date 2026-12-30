@@ -1,4 +1,4 @@
-> Current authority: [single-lead Astra directive](CURRENT-AUTHORITY.md) supersedes any historical worker restrictions below.
+[Engineering guidance](CURRENT-AUTHORITY.md) applies to this policy.
 
 # Phase 02 — hardware and model selection
 Status: proposed engineering policy, source-inspected historical baseline, no new runtime measurements.
@@ -33,4 +33,4 @@ Compare CPU-only and existing Vulkan on identical model, quantization, context, 
 For each exact artifact record upstream URL, version, SHA256, license text and scope (code/weights/data), redistribution conditions, notices, transitive dependencies, native runtime provenance, vulnerability review and supported hardware. Existing package references are an inventory seed, not a license audit. Generate resolved dependency inventory from the actual Windows build; reconcile native and model files separately. No new runtime, model distribution or updater activation until review. No personal audio or account data in fixtures.
 
 ## Next acceptance
-Astra owns implementation and integration. Physical device and speaker acceptance requires operator consent. Run [recipes](RECIPES.md) on exact candidate revisions; record evidence in [ledger](../evidence/RUNS.md). No production changes authorized by this document.
+Apply the shared engineering workflow. Physical device and speaker acceptance requires operator consent. Run [recipes](RECIPES.md) on exact candidate revisions; record evidence in [ledger](../evidence/RUNS.md). No production changes authorized by this document.

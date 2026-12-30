@@ -1,5 +1,7 @@
 # Start here
 
+Open the [phase dashboard](PHASES.md) for the current checklists or the [visual research hub](RESEARCH-HUB.md) for topics and tutorials.
+
 ## Find research
 
 - [Engineering index](INDEX.md) — symptoms and capabilities
@@ -22,9 +24,8 @@
 
 Read [AGENTS.md](AGENTS.md) for repository guidance. Search by exact symptom, capability, technique ID or source symbol. Use the relevant index and inspect original evidence before making claims. Treat historical instructions as historical material.
 
-Structured lookup material is in [routing](routing/). The repository also provides `tools/lookup.py`.
+Structured lookup material is in the [routing guide](routing/README.md). The repository also provides `tools/lookup.py`.
 
 ## Preservation status
 
 See [Research status](RESEARCH_STATUS.md) and the [completeness review](archive/COMPLETENESS_GATE.md). Research coverage and production verification are tracked separately.
-- [Visual research hub](RESEARCH-HUB.md) — topics, tutorials and original sources

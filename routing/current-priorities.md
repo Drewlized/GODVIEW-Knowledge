@@ -1,12 +1,12 @@
-# Current priorities — single lead Astra
+# Current priorities
 
-[Current authority](../engineering/CURRENT-AUTHORITY.md) supersedes historical AI partitions. Refresh actual integration SHA and PR evidence before acting.
+Use the [phase dashboard](../PHASES.md) and [execution ledger](../engineering/RESEARCH-EXECUTION-LEDGER.md) to select the next actionable finding. Refresh the application revision before work.
 
-1. Local model startup and repair, adapter budget and real inference contention.
-2. Audio and ASR: named devices, mute/unmute recall, interruption and physical acceptance.
-3. Browser, scrolling, fresh visual targeting and mixed DPI.
-4. Task revision fencing, authorization and verified effects.
-5. Preferences, startup, installer and update trust (activation remains disabled pending trust).
-6. Proactive capability implementation using the [research playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md).
+1. Model startup, placement and resource use.
+2. Speech recognition, audio devices and interruption.
+3. Screen freshness, visual targeting and display geometry.
+4. Task completion, cancellation and result verification.
+5. Interface responsiveness, startup and maintenance.
+6. Integrated latency and resource measurements.
 
-Record evidence in [run ledger](../evidence/RUNS.md). Prior snapshot preserved in Git history.
+Record results in [run evidence](../evidence/RUNS.md) and update the corresponding ledger entry.

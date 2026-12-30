@@ -9,6 +9,7 @@ Find the original research, a practical goal and the next implementation step fo
 | I need to | Open |
 |---|---|
 | Review Phase 01 gaps | [Gap register](archive/reconciliation/PHASE-01-GAPS.md) |
+| Explore GPU components | [GPU component map](engineering/GPU-COMPONENTS.md) |
 | Improve prompts and reusable skills | [Prompts and skills](engineering/PROMPTS-AND-SKILLS.md) |
 | Compare local and cloud models | [Model research guide](engineering/MODEL-RESEARCH-GUIDE.md) |
 | Investigate adapters and alternatives | [Compatibility guide](engineering/COMPATIBILITY-AND-ALTERNATIVES.md) |

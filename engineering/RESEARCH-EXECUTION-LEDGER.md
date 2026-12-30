@@ -1,8 +1,8 @@
 # Mandatory research execution ledger
 
-Astra is sole lead. Every entry must receive an individual evidence-backed disposition. Unchecked means not yet independently evaluated; historical evidence may be linked but never invented. Work in dependency order, prioritize actual production defects, and update this ledger after each decision. No requirement to install incompatible or redundant technology. For each entry inspect current source, original archive and upstream documentation; identify applicability, try a justified implementation or bounded experiment, compare against existing behavior, and integrate beneficial changes. If infeasible, document exact constraint and alternative. Do not mark done solely because a test compiles.
+Every entry must receive an individual evidence-backed disposition. Unchecked means not yet independently evaluated; historical evidence may be linked but never invented. Work in dependency order, prioritize actual production defects, and update this ledger after each decision. No requirement to install incompatible or redundant technology. For each entry inspect current source, original archive and upstream documentation; identify applicability, try a justified implementation or bounded experiment, compare against existing behavior, and integrate beneficial changes. If infeasible, document exact constraint and alternative. Do not mark done solely because a test compiles.
 
-Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WITH-EVIDENCE, NOT-APPLICABLE-WITH-REASON, BLOCKED (open), IN-PROGRESS (open). Record application SHA, source symbols, baseline/candidate evidence, hardware/runtime, limitations and next action. Check a box only for a supported terminal disposition; revisit when dependencies change. Keep failed experiments as evidence, not production dependencies. No exhaustive test campaign before useful implementation; use focused verification and batch full regression at integration boundaries.
+Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WITH-EVIDENCE, NOT-APPLICABLE-WITH-REASON, PENDING (open), IN-PROGRESS (open). Record application SHA, source symbols, baseline/candidate evidence, hardware/runtime, limitations and next action. Check a box only for a supported terminal disposition; revisit when dependencies change. Keep failed experiments as evidence, not production dependencies. No exhaustive test campaign before useful implementation; use focused verification and batch full regression at integration boundaries.
 
 ## Original 200 techniques
 
@@ -536,3 +536,18 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] C-259 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
 
 Review figure index, source index, all 14 knowledge modules and new research for additional unique actionable claims; append stable IDs rather than silently omit them. Archive gaps remain open. Preserve private material locally.
+
+## GPU component research
+
+These supplemental goals link to the [GPU component map](GPU-COMPONENTS.md). They remain open until the relevant application behavior and evidence are reviewed.
+
+- [ ] G-001 — Compute units | Map inference stages to device execution and compare stage timings. | OPEN
+- [ ] G-002 — Tensor acceleration | Compare supported precision and operators against output quality and latency. | OPEN
+- [ ] G-003 — Device memory | Compare model and buffer usage with the device memory budget. | OPEN
+- [ ] G-004 — Memory bandwidth | Measure bytes transferred and transfer time. | OPEN
+- [ ] G-005 — Copy and compute overlap | Measure elapsed time and synchronization on the target backend. | OPEN
+- [ ] G-006 — Capture surfaces | Count copies and measure frame age across capture and inference. | OPEN
+- [ ] G-007 — Shared memory | Measure task latency and memory pressure on integrated graphics. | OPEN
+- [ ] G-008 — Execution providers | Inspect actual model placement and fallback. | OPEN
+- [ ] G-009 — Model residency | Compare cold and warm latency against memory use. | OPEN
+- [ ] G-010 — Concurrent workloads | Measure interface and speech responsiveness under matched inference load. | OPEN
