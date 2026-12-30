@@ -154,3 +154,30 @@ Popup.Verify covers matching and mismatched indices, repeated titles, an incompl
 An accessible name can include channel or view metadata absent from the visible heading. Strict matching may ask for clarification in that case. Next measure abstentions on unfamiliar cards with extra accessibility metadata and adjacent advertisements. Use verified separate heading evidence before accepting abbreviated names.
 
 [Windows integration 151](https://github.com/Drewlized/Godview/actions/runs/52746159814) passed all three jobs. [Card verification 21](https://github.com/Drewlized/Godview/actions/runs/52746159801) passed 227 offline checks and 60/60 duration decisions. The [Chrome log](https://github.com/Drewlized/Godview/actions/runs/52746159801/job/163251305625) shows exactly one click on /hit/videos/lake and verified /videos/lake for the stable page. Movement, late movement, rename, duration swap, peer movement, symbol change and duplicate title each produced zero clicks. There were no wrong or unverified actions in these eight cases. P0-08 remains open.
+
+## Results from the Windows workspace
+
+These ran on the owner's Windows 11 PC with synthetic windows on a private desktop. No personal window, microphone or speaker was used.
+
+| Topic | Result | Record |
+|---|---|---|
+| Local model setup | 25 setup and damage checks pass | [local-model-setup](https://github.com/Drewlized/Godview/blob/c2d0f379f9baa74a54bb2368acd4841aeae2a58d/docs/verification/local-model-setup.md) |
+| Spoken corrections | 90 of 102 phrases right, 3 wrong, 9 left to the model. Before: 22 right, 23 wrong | [evidence](https://github.com/Drewlized/Godview/tree/c2d0f379f9baa74a54bb2368acd4841aeae2a58d/tests/spoken-intent) |
+| Speech startup, mute, volume, long replies | 394 offline and 199 state checks pass | [recovered-voice-fixes](https://github.com/Drewlized/Godview/blob/c2d0f379f9baa74a54bb2368acd4841aeae2a58d/docs/verification/recovered-voice-fixes.md) |
+| Named and covered controls | 96 of 100 right, 2 wrong, 1 missed, 1 refused. Before: 59 right, 8 wrong | [named-controls](https://github.com/Drewlized/Godview/blob/c2d0f379f9baa74a54bb2368acd4841aeae2a58d/docs/verification/named-controls.md) |
+| Tabs, notes, searches, slow answers | 16 bugs fixed. The request rules had 30 failures before and none after | [tabs-notes-and-lost-answers](https://github.com/Drewlized/Godview/blob/c2d0f379f9baa74a54bb2368acd4841aeae2a58d/docs/verification/tabs-notes-and-lost-answers.md) |
+
+### Live speech model comparison
+
+GitHub's Windows machines ran both models on the same clips at Godview revision 67e0a9f. Nemotron ran with 160 ms chunks.
+
+| Clips | Model | Words wrong | Exact | Empty | Lost "not" or "don't" | CPU per second of audio |
+|---|---|---:|---:|---:|---:|---:|
+| Commands, 240 | Current | 18.30% | 119 | 1 | 8 of 30 | 0.10 |
+| Commands, 240 | Nemotron | 11.02% | 137 | 14 | 10 of 30 | 0.62 |
+| Commands with babble, 240 | Current | 28.64% | 87 | 1 | 12 of 30 | 0.10 |
+| Commands with babble, 240 | Nemotron | 15.90% | 113 | 24 | 11 of 30 | 0.62 |
+| Human recordings, 160 | Current | 2.61% | 116 | 0 | 0 of 26 | 0.11 |
+| Human recordings, 160 | Nemotron | 3.06% | 113 | 0 | 0 of 26 | 0.69 |
+
+Nemotron gets more command words right and finishes sooner. It also returns nothing for more commands and uses about six times the processor. The current model stays. Both models drop "don't" from some synthetic commands, so a live transcript must never be the only evidence before closing or deleting something. Next measure how often the second, full transcription restores the lost "don't".
