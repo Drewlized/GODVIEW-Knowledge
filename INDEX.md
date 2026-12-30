@@ -22,3 +22,5 @@
 [Computer audio and stale caption answers](evidence/RUNS.md#playback-question-freshness)
 
 [Three-frame motion estimation](evidence/RUNS.md#three-frame-motion-and-audio-gate)
+
+[Speech endpoints and bare controls](evidence/RUNS.md#streaming-endpoint-audit)

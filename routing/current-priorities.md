@@ -38,3 +38,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Microphone priority](../evidence/RUNS.md#microphone-priority-during-captions) includes the combined 287-check package and synthetic speech limits.
 
 [Queued foreground binding](../evidence/RUNS.md#queued-foreground-binding) includes speech target changes and the failed native bare-word corpus.
+
+[Streaming endpoint audit](../evidence/RUNS.md#streaming-endpoint-audit) separates first-stage substitutions, verifier thresholds and authorized routes.

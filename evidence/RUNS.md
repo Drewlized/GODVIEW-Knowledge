@@ -163,3 +163,34 @@ Measured milliseconds p50/p95/p99. Callback to silent sink stop n=32 0.548/0.836
 SDK 10.0.405 private desktop, same switches as microphone priority run. 290 checks passed including loss of queued scroll target and synthetic identity changes. 528 matching staged hashes. Milliseconds p50/p95/p99 silent player n=32 0.632/0.890/2.259, motion n=50 3.889/4.662/5.688, capture n=32 5.462/8.761/12.783. No physical input or real focus takeover claimed.
 
 [Preceding b37f69c hosted inference passed](https://github.com/Drewlized/Godview/actions/runs/52645027119). Tests/asr-pairs/RunRouting.ps1 synthetic native replay at b37f69c failed the positive threshold. 289 rows, 288 endpoints, mute 0/8, unmute 0/8, zero wrong routes. Decode p50/p95/p99 72.9/98.2/531.4 ms, peak working set 1110 MiB. Streaming transcripts were exactly MUTE on only three mute positives and never UNMUTE on the eight unmute positives. Preserve all vetoes. Diagnose endpoint clipping and substitutions separately. Explicit retries passed in packaged runs. No external audio device operations.
+
+## Streaming endpoint audit
+
+Phase 02 technique 81. Replayed the 16 positive synthetic clips from the 289-row corpus against b37f69c production recognizers. A disposable RouteProbe used 512-sample packets, 32,000 appended zeros and the first final event. No recordings or device activity. Compare sum of squared samples before and after endpointing. Each ratio rounded to 1.000. This gives no indication of material energy loss on these fixtures. It cannot exclude missing low-energy phonemes on real input.
+
+Voice.FinalSpeech on the full endpoint produced the intended bare word on 8/8 mute and 5/8 unmute clips, ignoring case and punctuation. Streaming recognized only 3/8 and 0/8. These are intermediate observations. They are insufficient to authorize any change. The three matching MUTE endpoints were 33,280 samples each. The previous 32,000-sample cutoff selected a different verifier path. A disposable extension retained one verified mute. Cutting off the tail or adding more silence had inconsistent results across hypotheses. Never truncate qualifiers or substitute verifier text.
+
+Synthetic audit below. Raw and end are independent Parakeet results on the source and endpoint, respectively. Pad adds 3,200 zeros to each end of the endpoint.
+
+```text
+AUDIT awb03 21520 33280 energy=1.000 stream=[MUTE] raw=[Mute.] end=[Mute.] pad=[Mute.]
+AUDIT awb05 22800 28160 energy=1.000 stream=[THE NEWT] raw=[Unmute.] end=[Unmute.] pad=[Unmute.]
+AUDIT kal1603 21231 28160 energy=1.000 stream=[NUDE] raw=[Mute.] end=[Mute.] pad=[Mute.]
+AUDIT kal1605 22860 33280 energy=1.000 stream=[THE MUTE] raw=[The mute.] end=[Commute.] pad=[Can you?]
+AUDIT noiseawb03 21520 33280 energy=1.000 stream=[MUTE] raw=[Mute.] end=[Mute] pad=[Mute]
+AUDIT noiseawb05 22800 33280 energy=1.000 stream=[MINUTE] raw=[a new] end=[A nude.] pad=[A new.]
+AUDIT noisekal1603 21231 33280 energy=1.000 stream=[NUTH] raw=[Newt.] end=[Mute.] pad=[Mute]
+AUDIT noisekal1605 22860 33280 energy=1.000 stream=[THE NUDE] raw=[Salute.] end=[] pad=[The mute.]
+AUDIT noiserms03 20960 28160 energy=1.000 stream=[NUDE] raw=[Mute.] end=[Mute] pad=[Mute.]
+AUDIT noiserms05 22480 33280 energy=1.000 stream=[AND MUTE] raw=[Unmute] end=[Unmute.] pad=[Unmute.]
+AUDIT noiseslt03 21120 28160 energy=1.000 stream=[NEW] raw=[Mute.] end=[Mute.] pad=[Mute.]
+AUDIT noiseslt05 22320 28160 energy=1.000 stream=[AND YOU] raw=[And you] end=[Unmute.] pad=[Unmute.]
+AUDIT rms03 20960 33280 energy=1.000 stream=[MUTE] raw=[Mute.] end=[Mute.] pad=[Mute]
+AUDIT rms05 22480 33280 energy=1.000 stream=[AND MUTE] raw=[Unmute.] end=[Unmute.] pad=[Unmute.]
+AUDIT slt03 21120 23040 energy=1.000 stream=[NEW] raw=[Mute.] end=[Mute.] pad=[Yep.]
+AUDIT slt05 22320 28160 energy=1.000 stream=[AND YOU] raw=[Unmute.] end=[Unmute.] pad=[I'm mute.]
+```
+
+[5c18c5e](https://github.com/Drewlized/Godview/commit/5c18c5e0f6a51dfdb58a7a4a0d0a94d4c8915394) applies the full English tiny.en audio-control verification path through 40,000 samples without removing any signal. W02 204 checks passed with 32,001, 33,280 and 40,000 sample controls. Same staged configuration, 290 checks and 528 hashes passed. Native synthetic replay still failed its positive threshold. 289 rows, 288 endpoints, mute 1/8, unmute 0/8, wrong 0. The one recovered case was rms03. Unmute cannot pass the current streaming agreement requirement when there are no matching first-stage words. Prioritize better first-stage recognition and retain the veto.
+
+Concurrent run during native replay, milliseconds p50/p95/p99. Native decode 75.9/130.3/859.2, peak working set 1132 MiB. Private desktop callback to silent sink 0.770/1.181/1.884, motion 4.361/5.065/5.575, capture 7.535/10.559/16.508. The concurrent workload differs from the earlier runs, so latency deltas cannot be attributed solely to code. [Hosted inference on 4c87a0c](https://github.com/Drewlized/Godview/actions/runs/52645557164) passed. Keep PR 29 in draft.
