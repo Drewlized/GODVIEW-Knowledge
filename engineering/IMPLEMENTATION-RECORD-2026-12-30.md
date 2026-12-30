@@ -189,3 +189,33 @@ On 2026-12-30 [Godview 0f7d49f](https://github.com/Drewlized/Godview/commit/0f7d
 [Godview 9d6c75d](https://github.com/Drewlized/Godview/commit/9d6c75dba09f1715ab62535963560686a93cef91) passes the Desktop.MovePointer cancellation token through Popup to PointerFrames.Offer and Drain. One pending callback holds the latest position. [Windows 229](https://github.com/Drewlized/Godview/actions/runs/52793631945) passed 405 offline checks including one final draw from 501 samples, cancellation during motion and after enqueue, and closure. [Disposable Chrome](https://github.com/Drewlized/Godview/actions/runs/52793631801) produced 8 correct actions, 19 abstentions and zero wrong or unverified results. Elevated Explorer skipped full tab selection. These cases establish queue behavior and browser regressions only. Measure cancellation to last displayed frame, hotspot alignment, drag and release on real mixed-DPI monitors.
 
 The [WPF dispatcher model](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/threading-model) informs the decision to bound posted work before the UI thread sees it. The [Sherpa offline stream](https://github.com/k2-fsa/sherpa-onnx/blob/master/scripts/dotnet/OfflineStream.cs) supports a separate full waveform pass. Neither source establishes GODVIEW performance.
+
+### Spoken withdrawal under decoder load
+
+[Godview 11593a3](https://github.com/Drewlized/Godview/commit/11593a358dc1fd621e7fd478c69ace74af6f74c5) keeps input blocked while a final correction is pending. A later partial can end the short preview hold but no longer releases the endpoint check. QueueSpeakerFinal also withdraws the old task when the speaker queue cannot accept a correction. [Windows 232](https://github.com/Drewlized/Godview/actions/runs/52794814490) passed 409 offline checks, including delayed “No” followed by a newer partial and a full queue. Windows 230 had failed compilation after a field rename. [EndTurn](https://github.com/Drewlized/Godview/commit/00ba57b106b9b447fd8af13705224c7ef1648b4d) corrected that reset site.
+
+[Windows replay 1](https://github.com/Drewlized/Godview/actions/runs/52795581194) at [7e83992](https://github.com/Drewlized/Godview/commit/7e83992df2983157098987c93eaffec477b8a875) exercised CheckSpeaker with empty streaming text and actual local Parakeet decoding. It now accepts exact “stop it” and “cancel that” along with “stop” and “cancel”. Microsoft David Desktop at three rates produced 12/12 cancellations, 0/24 false stops and a successful warm endpoint-to-return p95 of 608.4 ms. This is a synthetic owner on a private desktop. Measure cue to last input on selected physical and virtual microphones, with echo and a speaker profile, before scoring interruption.
+
+The [first streaming comparison](https://github.com/Drewlized/Godview/actions/runs/52770756189/job/163341767629) helps explain the blank-stream case. All 12 standalone “stop” clips were empty with Nemotron. The current model matched 5/6 clean and 3/6 noisy standalone stops. “Cancel that” favored Nemotron at 6/6 and 5/6 versus 2/6 in both current sets. These figures count normalized text matches only. No model change follows from this evidence.
+
+### CPU cost of recovered interruptions
+
+At [eaaaa98](https://github.com/Drewlized/Godview/commit/eaaaa980726e380bd58a6e7224f02d72706c8289), [replay 2](https://github.com/Drewlized/Godview/actions/runs/52796114315) ran the same 36 files through fresh Windows processes on one VM with four logical processors. Each pass canceled 12/12 requests and 0/24 controls.
+
+| Parakeet threads | Successful p95 ms | Batch wall ms | Process CPU ms | Peak working set MiB |
+|---:|---:|---:|---:|---:|
+| 5 | 623.3 | 18859 | 70484 | 916.2 |
+| 2 | 378.0 | 11019 | 36797 | 910.6 |
+| 5 | 587.8 | 17054 | 65688 | 913.6 |
+
+[ONNX Runtime thread guidance](https://onnxruntime.ai/docs/performance/tune-performance/threading.html) motivated a smaller pool. [Voice.FinalDecoderThreads](https://github.com/Drewlized/Godview/commit/1ede185544a0b84628ae91b4de45bffc2e3b52c3) uses one thread on a single logical processor, two on 2–4 and retains five above four. Only the four-processor comparison has timing evidence. Test long dictation and contention on other machines before widening that change.
+
+[Production replay 3](https://github.com/Drewlized/Godview/actions/runs/52796776134) confirmed the two-thread policy and 12/12 cancellations with 0/24 false stops. Warm success p95 was 691.5 ms, batch wall 21,459 ms, process CPU 81,578 ms and peak working set 916.9 MiB. The earlier absolute timing did not reproduce on this separate four-processor host. [Windows 238](https://github.com/Drewlized/Godview/actions/runs/52796776132) passed 409 offline checks and both startup jobs. No general speedup is established.
+
+### Moved and covered controls on Windows
+
+[VirtualPointerTest](https://github.com/Drewlized/Godview/commit/0571d8236da1e5f1a4df286962cac0b6fcc74512) changes the target after the final independent pointer feedback and waits for a hit-test acknowledgment. A small displacement leaves the original point inside the same button. A separate trial places a different button over it. The first attempt ran elevated and production correctly refused it. The next used a standard account but the test counted the hidden overlay during restoration. The fixture now skips invisible children and counts duplicate activations.
+
+[Windows trial 4](https://github.com/Drewlized/Godview/actions/runs/52797150864) passed on actual WinForms and WPF controls under a disposable standard account. Each framework blocked cancellation, motion and coverage with zero decoy hits. Each activated one restored button and one checkbox. The OS cursor remained unchanged. The pointer feedback callback was controlled, so this cannot establish rendered hotspot accuracy. Next repeat with a competing physical pointer and a cross-monitor target at differing scales.
+
+[Application evidence and commands](https://github.com/Drewlized/Godview/blob/70dcc4fb8c59fc83dbef56114087292cf39e7dc8/docs/verification/endpoint-and-pointer.md) cover these trials. The associated roadmap retains partial status. The two corpora generated for the model comparison have different aggregate hashes. Pair current and alternative recognizers within the same run.
