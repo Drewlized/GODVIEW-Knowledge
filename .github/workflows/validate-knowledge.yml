@@ -1,0 +1,24 @@
+name: Knowledge consistency
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.md'
+      - 'routing/**'
+      - 'tools/**'
+      - '.github/workflows/validate-knowledge.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check links, topic metadata and search cases
+        run: python3 tools/check.py
+      - name: Check all four generated phase views
+        shell: pwsh
+        run: ./tools/Update-PhaseDashboard.ps1 -Check
