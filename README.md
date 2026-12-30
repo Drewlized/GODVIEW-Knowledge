@@ -2,7 +2,21 @@
 
 ![GODVIEW Knowledge animated violet vortex banner](visuals/branding/vortex-animated.gif)
 
-Research, source material and implementation evidence for GODVIEW. Use the indexes below to find the relevant topic before opening the full archive.
+## What is GODVIEW Knowledge?
+
+**GODVIEW Knowledge is the research and evidence library for the GODVIEW Windows assistant.** It brings together original research, diagrams, technical references, implementation guidance and recorded experiments.
+
+![GODVIEW Knowledge overview showing the source archive, topic indexes, and evidence](visuals/branding/overview.svg)
+
+The library helps people and AI agents find relevant material quickly. Start with a topic, symptom, technique ID or source symbol, then follow the linked evidence to understand what has been proposed, tested or verified.
+
+| Resource | What it provides |
+|---|---|
+| Source archive | Preserved research and references for deeper reading. |
+| Topic indexes | Routes to specific capabilities, techniques and symptoms. |
+| Evidence | Recorded results, limitations and individual checkpoints. |
+
+The application lives in the separate GODVIEW repository. Research proposals and verified production behavior are tracked separately.
 
 ## Find information
 
