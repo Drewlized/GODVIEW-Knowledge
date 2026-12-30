@@ -36,3 +36,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Motion tracking and W02](../evidence/RUNS.md#three-frame-motion-and-audio-gate) covers ambiguous motion, missing speech frames and microphone contention.
 
 [Microphone priority](../evidence/RUNS.md#microphone-priority-during-captions) includes the combined 287-check package and synthetic speech limits.
+
+[Queued foreground binding](../evidence/RUNS.md#queued-foreground-binding) includes speech target changes and the failed native bare-word corpus.
