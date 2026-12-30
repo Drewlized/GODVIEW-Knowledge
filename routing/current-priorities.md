@@ -29,4 +29,6 @@ For stop ending a conversation, stale pointer answers or overlapping capture aft
 
 ## [Broad real-time interaction](../evidence/RUNS.md#speech-routing-and-live-integration)
 
-Prioritize simultaneous listening, speech, desktop context, general conversation and verified application effects. Avoid optimizing isolated tokens at the expense of that experience. The latest owner instruction stops tests during implementation. Keep unverified candidates separate from the active build.
+Prioritize simultaneous listening, speech, desktop context, general conversation and verified application effects. Avoid optimizing isolated tokens at the expense of that experience. Focused tests and milestone verification have resumed. Keep unverified candidates separate from the active build.
+
+[Playback question freshness](../evidence/RUNS.md#playback-question-freshness) covers missed audio and question scheduling.

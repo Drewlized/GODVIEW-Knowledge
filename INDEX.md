@@ -18,3 +18,5 @@
 | [TURN](knowledge/TURN.md) | Astra | Cancellation, conflicting speech and duplicate actions | PROPOSED |
 | [INFER](knowledge/INFER.md) | Astra | Local llama.cpp startup, DXGI headroom and verified paths | EXPERIMENTALLY TESTED |
 | [PERF](knowledge/PERF.md) | Astra | Profile latency without losing accuracy | PROPOSED |
+
+[Computer audio and stale caption answers](evidence/RUNS.md#playback-question-freshness)
