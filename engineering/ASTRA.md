@@ -24,3 +24,5 @@ Application-wide implementation and reviewed integration are authorized. No per-
 [Native recovery and display expiry](../evidence/RUNS.md#native-recovery-and-display-expiry)
 
 [Owned forecasts and delayed controls](../evidence/RUNS.md#owned-forecasts-and-delayed-controls)
+
+[Packet expiry and Zipformer](../evidence/RUNS.md#packet-expiry-and-zipformer)
