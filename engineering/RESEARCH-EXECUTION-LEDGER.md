@@ -1,0 +1,538 @@
+# Mandatory research execution ledger
+
+Astra is sole lead. Every entry must receive an individual evidence-backed disposition. Unchecked means not yet independently evaluated; historical evidence may be linked but never invented. Work in dependency order, prioritize actual production defects, and update this ledger after each decision. No requirement to install incompatible or redundant technology. For each entry inspect current source, original archive and upstream documentation; identify applicability, try a justified implementation or bounded experiment, compare against existing behavior, and integrate beneficial changes. If infeasible, document exact constraint and alternative. Do not mark done solely because a test compiles.
+
+Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WITH-EVIDENCE, NOT-APPLICABLE-WITH-REASON, BLOCKED (open), IN-PROGRESS (open). Record application SHA, source symbols, baseline/candidate evidence, hardware/runtime, limitations and next action. Check a box only for a supported terminal disposition; revisit when dependencies change. Keep failed experiments as evidence, not production dependencies. No exhaustive test campaign before useful implementation; use focused verification and batch full regression at integration boundaries.
+
+## Original 200 techniques
+
+- [ ] T-001 — Mixture of Experts | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-002 — State-space models | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-003 — Linear attention | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-004 — Sparse attention | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-005 — Grouped-query attention | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-006 — Multi-head latent attention | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-007 — Recurrent transformers | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-008 — Adaptive computation time | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-009 — Early-exit networks | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-010 — Neuro-symbolic architecture | INFER | Brain.StartCore | Model architecture selection; compare supported models, quality and memory | OPEN
+- [ ] T-011 — Speculative decoding | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-012 — Medusa decoding | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-013 — Multi-token prediction | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-014 — FlashAttention | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-015 — Flash-Decoding | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-016 — PagedAttention | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-017 — Continuous batching | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-018 — Prefix caching | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-019 — Disaggregated inference | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-020 — Chunked prefill | INFER | Brain.GenerateCore | Compare backend decoding and cache options, TTFT and throughput | OPEN
+- [ ] T-021 — Weight quantization | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-022 — Activation quantization | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-023 — KV-cache quantization | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-024 — Knowledge distillation | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-025 — Structured pruning | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-026 — Unstructured sparsity | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-027 — Low-rank factorization | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-028 — Mixed-precision inference | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-029 — Quantization-aware training | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-030 — Neural architecture search | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
+- [ ] T-031 — Streaming visual tokenization | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-032 — Temporal feature reuse | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-033 — Dynamic token pruning | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-034 — Token merging | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-035 — Foveated perception | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-036 — Event-driven recognition | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-037 — Multiscale feature pyramids | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-038 — Temporal attention | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-039 — Motion-compensated inference | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-040 — Adaptive keyframe selection | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-041 — Optical flow | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-042 — Kalman filtering | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-043 — Particle filtering | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-044 — Appearance embeddings | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-045 — Track-by-detection | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-046 — Occlusion reasoning | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-047 — Scene graphs | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-048 — Visual SLAM adaptation | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-049 — Visual servoing | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-050 — Spatiotemporal correspondence | VISION | PageLinks.PageAnchor | Evaluate tracking and re-acquisition; never authorize from prediction alone | OPEN
+- [ ] T-051 — Real-time action chunking | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-052 — Masked action chunking | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-053 — Model predictive control | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-054 — Inverse kinematics | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-055 — Minimum-jerk trajectories | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-056 — S-curve motion profiles | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-057 — Behavior trees | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-058 — Hierarchical task planning | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-059 — Action primitives | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-060 — Digital proprioception | TURN | TaskOrchestration.TryConsumeDispatchAdmission | Bound action sequences and verify each consequential effect | OPEN
+- [ ] T-061 — World models | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-062 — Latent dynamics models | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-063 — Counterfactual simulation | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-064 — Predictive coding | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-065 — Active inference | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-066 — Monte Carlo tree search | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-067 — Beam search planning | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-068 — Receding-horizon planning | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-069 — Causal inference | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-070 — Temporal abstraction | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-071 — Attention sinks | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-072 — Episodic memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-073 — Semantic memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-074 — Procedural memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-075 — Hierarchical memory | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-076 — Retrieval-augmented generation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-077 — Graph retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-078 — Context distillation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-079 — Memory consolidation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-080 — Temporal retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
+- [ ] T-081 — Streaming transducers | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-082 — Cache-aware acoustic inference | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-083 — Incremental decoding | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-084 — Voice activity detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-085 — Adaptive endpointing | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-086 — Full-duplex interaction | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-087 — Barge-in detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-088 — Streaming neural synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-089 — Phoneme-aware synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-090 — Timestamp alignment | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-091 — Kernel fusion | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-092 — CUDA graphs | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-093 — Tensor-core acceleration | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-094 — Asynchronous GPU streams | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-095 — GPU-resident pipelines | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-096 — Persistent kernels | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-097 — Memory coalescing | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-098 — Warp specialization | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-099 — Tensor tiling | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-100 — Double buffering | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
+- [ ] T-101 — SIMD vectorization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-102 — Profile-guided optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-103 — Link-time optimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-104 — Cache-aware algorithms | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-105 — Branch reduction | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-106 — Structure of arrays | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-107 — Allocation pooling | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-108 — Escape analysis | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-109 — Function multiversioning | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-110 — Superoptimization | PERF | Brain.Complete | Profile allocations and CPU hot paths; differential correctness | OPEN
+- [ ] T-111 — Graph partitioning | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-112 — Static-shape specialization | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-113 — Execution-provider routing | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-114 — Hardware-aware quantization | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-115 — Operator substitution | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-116 — Accelerator admission control | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-117 — Asynchronous device execution | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-118 — Model residency scheduling | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-119 — Hardware-aware architecture search | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-120 — Dynamic workload migration | INFER | Brain.StartCore | Measure provider support, residency and contention | OPEN
+- [ ] T-121 — Early fusion | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-122 — Late fusion | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-123 — Cross-modal attention | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-124 — Shared embedding spaces | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-125 — Audio-visual synchronization | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-126 — Modality-specific experts | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-127 — Multimodal contrastive learning | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-128 — Temporal grounding | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-129 — Cross-modal verification | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-130 — Adaptive modality selection | VISION | PageLinks.PageAnchor | Fuse independent observations; test conflicting modalities | OPEN
+- [ ] T-131 — Supervised fine-tuning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-132 — LoRA | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-133 — QLoRA | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-134 — Imitation learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-135 — Offline reinforcement learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-136 — Curriculum learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-137 — Active learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-138 — Self-supervised learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-139 — Contrastive learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-140 — Continual learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
+- [ ] T-141 — Verifier-guided generation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-142 — Self-consistency | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-143 — Process supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-144 — Outcome supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-145 — Test-time computation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-146 — Hierarchical reasoning | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-147 — Constraint solving | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-148 — Program synthesis | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-149 — Symbolic planning | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-150 — Adaptive model cascades | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-151 — Earliest deadline first | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-152 — Backpressure | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-153 — Bounded queues | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-154 — Latest-frame scheduling | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-155 — Work stealing | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-156 — Priority isolation | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-157 — Deadline propagation | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-158 — Lock-free data structures | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-159 — Read-copy-update | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-160 — Generation-based cancellation | TURN | TaskOrchestration.InvalidateDispatchAdmission | Stress queues, deadlines, cancellation and stale effects | OPEN
+- [ ] T-161 — QUIC multiplexing | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-162 — WebRTC media transport | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-163 — Zero-copy IPC | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-164 — Shared-memory ring buffers | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-165 — Delta encoding | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-166 — Adaptive bitrate | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-167 — Connection pooling | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-168 — Binary serialization | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-169 — Jitter buffering | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-170 — Application-level flow control | PLAYBACK | Voice.StreamPcm16 | Evaluate transport only if needed; bounded buffers and flow control | OPEN
+- [ ] T-171 — Semantic entropy | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-172 — Conformal prediction | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-173 — Selective prediction | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-174 — Out-of-distribution detection | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-175 — Confidence calibration | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-176 — Circuit breakers | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-177 — Watchdog supervision | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-178 — Fault injection | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-179 — Systematic concurrency testing | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-180 — Formal model checking | ASR | Voice.SameAudioControl | Calibrate abstention and fault recovery; test false actions and races | OPEN
+- [ ] T-181 — Abstract syntax tree transformation | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-182 — Compiler intermediate representation analysis | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-183 — Counterexample-guided synthesis | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-184 — Symbolic execution | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-185 — Differential testing | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-186 — Property-based testing | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-187 — Mutation testing | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-188 — Automated program repair | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-189 — Genetic improvement | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-190 — Translation validation | PERF | Brain.Complete | Offline engineering tooling; differential and property tests before optimization | OPEN
+- [ ] T-191 — Neuromorphic processing | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-192 — Spiking neural networks | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-193 — Reservoir computing | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-194 — Liquid neural networks | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-195 — Differentiable programming | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-196 — Evolutionary architecture search | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-197 — Bayesian optimization | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-198 — Pareto optimization | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-199 — Digital twin simulation | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+- [ ] T-200 — Self-healing architecture | PERF | AudioHardwareAcceptance.ProfileContentionAsync | Research alternatives; require measured benefit before dependency or architecture change | OPEN
+
+## Supplemental research
+
+- [ ] R-201 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-202 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-203 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-204 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-205 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-206 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-207 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-208 — OPEN; consult RESEARCH-WINDOWS-INFERENCE-20261229.md
+- [ ] R-209 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-210 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-211 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-212 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-213 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-214 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-215 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-216 — OPEN; consult RESEARCH-PERCEPTION-COMPATIBILITY.md
+- [ ] R-217 — OPEN; consult RESEARCH-PERCEPTION-RELIABILITY.md
+- [ ] R-218 — OPEN; consult RESEARCH-PERCEPTION-RELIABILITY.md
+- [ ] R-219 — OPEN; consult RESEARCH-PERCEPTION-RELIABILITY.md
+- [ ] R-220 — OPEN; consult RESEARCH-PERCEPTION-RELIABILITY.md
+- [ ] R-221 — OPEN; consult RESEARCH-PERCEPTION-RELIABILITY.md
+
+## Archive coverage
+
+- [ ] P-001 — [archive page](../archive/expanded-2026-12-29/pages/001.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-002 — [archive page](../archive/expanded-2026-12-29/pages/002.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-003 — [archive page](../archive/expanded-2026-12-29/pages/003.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-004 — [archive page](../archive/expanded-2026-12-29/pages/004.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-005 — [archive page](../archive/expanded-2026-12-29/pages/005.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-006 — [archive page](../archive/expanded-2026-12-29/pages/006.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-007 — [archive page](../archive/expanded-2026-12-29/pages/007.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-008 — [archive page](../archive/expanded-2026-12-29/pages/008.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-009 — [archive page](../archive/expanded-2026-12-29/pages/009.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-010 — [archive page](../archive/expanded-2026-12-29/pages/010.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-011 — [archive page](../archive/expanded-2026-12-29/pages/011.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-012 — [archive page](../archive/expanded-2026-12-29/pages/012.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-013 — [archive page](../archive/expanded-2026-12-29/pages/013.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-014 — [archive page](../archive/expanded-2026-12-29/pages/014.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-015 — [archive page](../archive/expanded-2026-12-29/pages/015.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-016 — [archive page](../archive/expanded-2026-12-29/pages/016.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-017 — [archive page](../archive/expanded-2026-12-29/pages/017.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-018 — [archive page](../archive/expanded-2026-12-29/pages/018.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-019 — [archive page](../archive/expanded-2026-12-29/pages/019.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-020 — [archive page](../archive/expanded-2026-12-29/pages/020.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-021 — [archive page](../archive/expanded-2026-12-29/pages/021.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-022 — [archive page](../archive/expanded-2026-12-29/pages/022.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-023 — [archive page](../archive/expanded-2026-12-29/pages/023.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-024 — [archive page](../archive/expanded-2026-12-29/pages/024.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-025 — [archive page](../archive/expanded-2026-12-29/pages/025.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-026 — [archive page](../archive/expanded-2026-12-29/pages/026.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-027 — [archive page](../archive/expanded-2026-12-29/pages/027.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-028 — [archive page](../archive/expanded-2026-12-29/pages/028.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-029 — [archive page](../archive/expanded-2026-12-29/pages/029.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-030 — [archive page](../archive/expanded-2026-12-29/pages/030.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-031 — [archive page](../archive/expanded-2026-12-29/pages/031.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-032 — [archive page](../archive/expanded-2026-12-29/pages/032.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-033 — [archive page](../archive/expanded-2026-12-29/pages/033.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-034 — [archive page](../archive/expanded-2026-12-29/pages/034.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-035 — [archive page](../archive/expanded-2026-12-29/pages/035.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-036 — [archive page](../archive/expanded-2026-12-29/pages/036.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-037 — [archive page](../archive/expanded-2026-12-29/pages/037.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-038 — [archive page](../archive/expanded-2026-12-29/pages/038.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-039 — [archive page](../archive/expanded-2026-12-29/pages/039.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-040 — [archive page](../archive/expanded-2026-12-29/pages/040.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-041 — [archive page](../archive/expanded-2026-12-29/pages/041.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-042 — [archive page](../archive/expanded-2026-12-29/pages/042.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-043 — [archive page](../archive/expanded-2026-12-29/pages/043.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-044 — [archive page](../archive/expanded-2026-12-29/pages/044.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-045 — [archive page](../archive/expanded-2026-12-29/pages/045.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-046 — [archive page](../archive/expanded-2026-12-29/pages/046.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-047 — [archive page](../archive/expanded-2026-12-29/pages/047.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-048 — [archive page](../archive/expanded-2026-12-29/pages/048.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-049 — [archive page](../archive/expanded-2026-12-29/pages/049.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-050 — [archive page](../archive/expanded-2026-12-29/pages/050.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-051 — [archive page](../archive/expanded-2026-12-29/pages/051.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-052 — [archive page](../archive/expanded-2026-12-29/pages/052.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-053 — [archive page](../archive/expanded-2026-12-29/pages/053.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-054 — [archive page](../archive/expanded-2026-12-29/pages/054.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-055 — [archive page](../archive/expanded-2026-12-29/pages/055.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-056 — [archive page](../archive/expanded-2026-12-29/pages/056.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-057 — [archive page](../archive/expanded-2026-12-29/pages/057.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-058 — [archive page](../archive/expanded-2026-12-29/pages/058.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-059 — [archive page](../archive/expanded-2026-12-29/pages/059.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-060 — [archive page](../archive/expanded-2026-12-29/pages/060.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-061 — [archive page](../archive/expanded-2026-12-29/pages/061.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-062 — [archive page](../archive/expanded-2026-12-29/pages/062.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-063 — [archive page](../archive/expanded-2026-12-29/pages/063.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-064 — [archive page](../archive/expanded-2026-12-29/pages/064.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-065 — [archive page](../archive/expanded-2026-12-29/pages/065.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-066 — [archive page](../archive/expanded-2026-12-29/pages/066.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-067 — [archive page](../archive/expanded-2026-12-29/pages/067.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-068 — [archive page](../archive/expanded-2026-12-29/pages/068.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-069 — [archive page](../archive/expanded-2026-12-29/pages/069.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-070 — [archive page](../archive/expanded-2026-12-29/pages/070.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-071 — [archive page](../archive/expanded-2026-12-29/pages/071.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-072 — [archive page](../archive/expanded-2026-12-29/pages/072.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-073 — [archive page](../archive/expanded-2026-12-29/pages/073.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-074 — [archive page](../archive/expanded-2026-12-29/pages/074.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-075 — [archive page](../archive/expanded-2026-12-29/pages/075.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-076 — [archive page](../archive/expanded-2026-12-29/pages/076.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-077 — [archive page](../archive/expanded-2026-12-29/pages/077.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-078 — [archive page](../archive/expanded-2026-12-29/pages/078.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-079 — [archive page](../archive/expanded-2026-12-29/pages/079.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-080 — [archive page](../archive/expanded-2026-12-29/pages/080.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-081 — [archive page](../archive/expanded-2026-12-29/pages/081.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-082 — [archive page](../archive/expanded-2026-12-29/pages/082.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-083 — [archive page](../archive/expanded-2026-12-29/pages/083.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-084 — [archive page](../archive/expanded-2026-12-29/pages/084.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-085 — [archive page](../archive/expanded-2026-12-29/pages/085.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-086 — [archive page](../archive/expanded-2026-12-29/pages/086.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-087 — [archive page](../archive/expanded-2026-12-29/pages/087.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-088 — [archive page](../archive/expanded-2026-12-29/pages/088.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-089 — [archive page](../archive/expanded-2026-12-29/pages/089.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-090 — [archive page](../archive/expanded-2026-12-29/pages/090.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-091 — [archive page](../archive/expanded-2026-12-29/pages/091.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-092 — [archive page](../archive/expanded-2026-12-29/pages/092.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-093 — [archive page](../archive/expanded-2026-12-29/pages/093.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-094 — [archive page](../archive/expanded-2026-12-29/pages/094.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-095 — [archive page](../archive/expanded-2026-12-29/pages/095.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-096 — [archive page](../archive/expanded-2026-12-29/pages/096.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-097 — [archive page](../archive/expanded-2026-12-29/pages/097.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-098 — [archive page](../archive/expanded-2026-12-29/pages/098.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-099 — [archive page](../archive/expanded-2026-12-29/pages/099.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-100 — [archive page](../archive/expanded-2026-12-29/pages/100.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-101 — [archive page](../archive/expanded-2026-12-29/pages/101.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-102 — [archive page](../archive/expanded-2026-12-29/pages/102.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-103 — [archive page](../archive/expanded-2026-12-29/pages/103.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-104 — [archive page](../archive/expanded-2026-12-29/pages/104.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-105 — [archive page](../archive/expanded-2026-12-29/pages/105.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-106 — [archive page](../archive/expanded-2026-12-29/pages/106.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-107 — [archive page](../archive/expanded-2026-12-29/pages/107.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-108 — [archive page](../archive/expanded-2026-12-29/pages/108.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-109 — [archive page](../archive/expanded-2026-12-29/pages/109.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-110 — [archive page](../archive/expanded-2026-12-29/pages/110.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-111 — [archive page](../archive/expanded-2026-12-29/pages/111.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-112 — [archive page](../archive/expanded-2026-12-29/pages/112.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-113 — [archive page](../archive/expanded-2026-12-29/pages/113.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-114 — [archive page](../archive/expanded-2026-12-29/pages/114.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-115 — [archive page](../archive/expanded-2026-12-29/pages/115.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-116 — [archive page](../archive/expanded-2026-12-29/pages/116.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-117 — [archive page](../archive/expanded-2026-12-29/pages/117.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-118 — [archive page](../archive/expanded-2026-12-29/pages/118.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-119 — [archive page](../archive/expanded-2026-12-29/pages/119.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-120 — [archive page](../archive/expanded-2026-12-29/pages/120.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-121 — [archive page](../archive/expanded-2026-12-29/pages/121.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-122 — [archive page](../archive/expanded-2026-12-29/pages/122.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-123 — [archive page](../archive/expanded-2026-12-29/pages/123.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-124 — [archive page](../archive/expanded-2026-12-29/pages/124.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-125 — [archive page](../archive/expanded-2026-12-29/pages/125.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-126 — [archive page](../archive/expanded-2026-12-29/pages/126.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-127 — [archive page](../archive/expanded-2026-12-29/pages/127.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-128 — [archive page](../archive/expanded-2026-12-29/pages/128.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-129 — [archive page](../archive/expanded-2026-12-29/pages/129.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-130 — [archive page](../archive/expanded-2026-12-29/pages/130.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-131 — [archive page](../archive/expanded-2026-12-29/pages/131.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-132 — [archive page](../archive/expanded-2026-12-29/pages/132.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-133 — [archive page](../archive/expanded-2026-12-29/pages/133.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-134 — [archive page](../archive/expanded-2026-12-29/pages/134.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-135 — [archive page](../archive/expanded-2026-12-29/pages/135.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-136 — [archive page](../archive/expanded-2026-12-29/pages/136.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-137 — [archive page](../archive/expanded-2026-12-29/pages/137.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-138 — [archive page](../archive/expanded-2026-12-29/pages/138.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-139 — [archive page](../archive/expanded-2026-12-29/pages/139.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-140 — [archive page](../archive/expanded-2026-12-29/pages/140.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-141 — [archive page](../archive/expanded-2026-12-29/pages/141.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-142 — [archive page](../archive/expanded-2026-12-29/pages/142.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-143 — [archive page](../archive/expanded-2026-12-29/pages/143.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-144 — [archive page](../archive/expanded-2026-12-29/pages/144.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-145 — [archive page](../archive/expanded-2026-12-29/pages/145.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-146 — [archive page](../archive/expanded-2026-12-29/pages/146.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-147 — [archive page](../archive/expanded-2026-12-29/pages/147.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-148 — [archive page](../archive/expanded-2026-12-29/pages/148.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-149 — [archive page](../archive/expanded-2026-12-29/pages/149.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-150 — [archive page](../archive/expanded-2026-12-29/pages/150.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-151 — [archive page](../archive/expanded-2026-12-29/pages/151.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-152 — [archive page](../archive/expanded-2026-12-29/pages/152.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-153 — [archive page](../archive/expanded-2026-12-29/pages/153.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-154 — [archive page](../archive/expanded-2026-12-29/pages/154.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-155 — [archive page](../archive/expanded-2026-12-29/pages/155.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-156 — [archive page](../archive/expanded-2026-12-29/pages/156.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-157 — [archive page](../archive/expanded-2026-12-29/pages/157.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-158 — [archive page](../archive/expanded-2026-12-29/pages/158.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-159 — [archive page](../archive/expanded-2026-12-29/pages/159.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-160 — [archive page](../archive/expanded-2026-12-29/pages/160.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-161 — [archive page](../archive/expanded-2026-12-29/pages/161.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-162 — [archive page](../archive/expanded-2026-12-29/pages/162.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-163 — [archive page](../archive/expanded-2026-12-29/pages/163.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-164 — [archive page](../archive/expanded-2026-12-29/pages/164.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-165 — [archive page](../archive/expanded-2026-12-29/pages/165.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-166 — [archive page](../archive/expanded-2026-12-29/pages/166.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-167 — [archive page](../archive/expanded-2026-12-29/pages/167.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-168 — [archive page](../archive/expanded-2026-12-29/pages/168.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-169 — [archive page](../archive/expanded-2026-12-29/pages/169.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-170 — [archive page](../archive/expanded-2026-12-29/pages/170.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-171 — [archive page](../archive/expanded-2026-12-29/pages/171.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-172 — [archive page](../archive/expanded-2026-12-29/pages/172.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-173 — [archive page](../archive/expanded-2026-12-29/pages/173.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-174 — [archive page](../archive/expanded-2026-12-29/pages/174.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-175 — [archive page](../archive/expanded-2026-12-29/pages/175.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-176 — [archive page](../archive/expanded-2026-12-29/pages/176.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-177 — [archive page](../archive/expanded-2026-12-29/pages/177.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-178 — [archive page](../archive/expanded-2026-12-29/pages/178.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-179 — [archive page](../archive/expanded-2026-12-29/pages/179.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-180 — [archive page](../archive/expanded-2026-12-29/pages/180.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-181 — [archive page](../archive/expanded-2026-12-29/pages/181.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-182 — [archive page](../archive/expanded-2026-12-29/pages/182.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-183 — [archive page](../archive/expanded-2026-12-29/pages/183.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-184 — [archive page](../archive/expanded-2026-12-29/pages/184.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-185 — [archive page](../archive/expanded-2026-12-29/pages/185.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-186 — [archive page](../archive/expanded-2026-12-29/pages/186.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-187 — [archive page](../archive/expanded-2026-12-29/pages/187.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-188 — [archive page](../archive/expanded-2026-12-29/pages/188.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-189 — [archive page](../archive/expanded-2026-12-29/pages/189.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-190 — [archive page](../archive/expanded-2026-12-29/pages/190.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-191 — [archive page](../archive/expanded-2026-12-29/pages/191.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-192 — [archive page](../archive/expanded-2026-12-29/pages/192.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-193 — [archive page](../archive/expanded-2026-12-29/pages/193.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-194 — [archive page](../archive/expanded-2026-12-29/pages/194.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-195 — [archive page](../archive/expanded-2026-12-29/pages/195.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-196 — [archive page](../archive/expanded-2026-12-29/pages/196.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-197 — [archive page](../archive/expanded-2026-12-29/pages/197.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-198 — [archive page](../archive/expanded-2026-12-29/pages/198.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-199 — [archive page](../archive/expanded-2026-12-29/pages/199.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-200 — [archive page](../archive/expanded-2026-12-29/pages/200.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-201 — [archive page](../archive/expanded-2026-12-29/pages/201.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-202 — [archive page](../archive/expanded-2026-12-29/pages/202.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-203 — [archive page](../archive/expanded-2026-12-29/pages/203.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-204 — [archive page](../archive/expanded-2026-12-29/pages/204.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-205 — [archive page](../archive/expanded-2026-12-29/pages/205.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-206 — [archive page](../archive/expanded-2026-12-29/pages/206.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-207 — [archive page](../archive/expanded-2026-12-29/pages/207.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-208 — [archive page](../archive/expanded-2026-12-29/pages/208.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-209 — [archive page](../archive/expanded-2026-12-29/pages/209.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-210 — [archive page](../archive/expanded-2026-12-29/pages/210.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-211 — [archive page](../archive/expanded-2026-12-29/pages/211.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-212 — [archive page](../archive/expanded-2026-12-29/pages/212.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-213 — [archive page](../archive/expanded-2026-12-29/pages/213.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-214 — [archive page](../archive/expanded-2026-12-29/pages/214.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-215 — [archive page](../archive/expanded-2026-12-29/pages/215.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-216 — [archive page](../archive/expanded-2026-12-29/pages/216.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-217 — [archive page](../archive/expanded-2026-12-29/pages/217.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-218 — [archive page](../archive/expanded-2026-12-29/pages/218.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-219 — [archive page](../archive/expanded-2026-12-29/pages/219.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-220 — [archive page](../archive/expanded-2026-12-29/pages/220.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-221 — [archive page](../archive/expanded-2026-12-29/pages/221.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-222 — [archive page](../archive/expanded-2026-12-29/pages/222.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-223 — [archive page](../archive/expanded-2026-12-29/pages/223.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-224 — [archive page](../archive/expanded-2026-12-29/pages/224.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-225 — [archive page](../archive/expanded-2026-12-29/pages/225.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-226 — [archive page](../archive/expanded-2026-12-29/pages/226.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-227 — [archive page](../archive/expanded-2026-12-29/pages/227.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-228 — [archive page](../archive/expanded-2026-12-29/pages/228.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-229 — [archive page](../archive/expanded-2026-12-29/pages/229.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-230 — [archive page](../archive/expanded-2026-12-29/pages/230.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-231 — [archive page](../archive/expanded-2026-12-29/pages/231.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-232 — [archive page](../archive/expanded-2026-12-29/pages/232.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-233 — [archive page](../archive/expanded-2026-12-29/pages/233.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-234 — [archive page](../archive/expanded-2026-12-29/pages/234.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-235 — [archive page](../archive/expanded-2026-12-29/pages/235.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-236 — [archive page](../archive/expanded-2026-12-29/pages/236.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-237 — [archive page](../archive/expanded-2026-12-29/pages/237.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-238 — [archive page](../archive/expanded-2026-12-29/pages/238.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-239 — [archive page](../archive/expanded-2026-12-29/pages/239.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-240 — [archive page](../archive/expanded-2026-12-29/pages/240.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-241 — [archive page](../archive/expanded-2026-12-29/pages/241.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-242 — [archive page](../archive/expanded-2026-12-29/pages/242.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-243 — [archive page](../archive/expanded-2026-12-29/pages/243.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-244 — [archive page](../archive/expanded-2026-12-29/pages/244.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-245 — [archive page](../archive/expanded-2026-12-29/pages/245.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-246 — [archive page](../archive/expanded-2026-12-29/pages/246.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-247 — [archive page](../archive/expanded-2026-12-29/pages/247.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-248 — [archive page](../archive/expanded-2026-12-29/pages/248.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-249 — [archive page](../archive/expanded-2026-12-29/pages/249.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-250 — [archive page](../archive/expanded-2026-12-29/pages/250.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-251 — [archive page](../archive/expanded-2026-12-29/pages/251.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-252 — [archive page](../archive/expanded-2026-12-29/pages/252.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-253 — [archive page](../archive/expanded-2026-12-29/pages/253.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-254 — [archive page](../archive/expanded-2026-12-29/pages/254.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-255 — [archive page](../archive/expanded-2026-12-29/pages/255.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-256 — [archive page](../archive/expanded-2026-12-29/pages/256.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-257 — [archive page](../archive/expanded-2026-12-29/pages/257.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-258 — [archive page](../archive/expanded-2026-12-29/pages/258.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-259 — [archive page](../archive/expanded-2026-12-29/pages/259.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-260 — [archive page](../archive/expanded-2026-12-29/pages/260.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-261 — [archive page](../archive/expanded-2026-12-29/pages/261.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-262 — [archive page](../archive/expanded-2026-12-29/pages/262.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-263 — [archive page](../archive/expanded-2026-12-29/pages/263.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-264 — [archive page](../archive/expanded-2026-12-29/pages/264.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-265 — [archive page](../archive/expanded-2026-12-29/pages/265.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-266 — [archive page](../archive/expanded-2026-12-29/pages/266.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-267 — [archive page](../archive/expanded-2026-12-29/pages/267.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-268 — [archive page](../archive/expanded-2026-12-29/pages/268.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-269 — [archive page](../archive/expanded-2026-12-29/pages/269.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-270 — [archive page](../archive/expanded-2026-12-29/pages/270.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-271 — [archive page](../archive/expanded-2026-12-29/pages/271.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-272 — [archive page](../archive/expanded-2026-12-29/pages/272.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-273 — [archive page](../archive/expanded-2026-12-29/pages/273.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-274 — [archive page](../archive/expanded-2026-12-29/pages/274.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-275 — [archive page](../archive/expanded-2026-12-29/pages/275.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-276 — [archive page](../archive/expanded-2026-12-29/pages/276.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-277 — [archive page](../archive/expanded-2026-12-29/pages/277.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-278 — [archive page](../archive/expanded-2026-12-29/pages/278.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-279 — [archive page](../archive/expanded-2026-12-29/pages/279.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-280 — [archive page](../archive/expanded-2026-12-29/pages/280.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-281 — [archive page](../archive/expanded-2026-12-29/pages/281.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-282 — [archive page](../archive/expanded-2026-12-29/pages/282.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-283 — [archive page](../archive/expanded-2026-12-29/pages/283.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-284 — [archive page](../archive/expanded-2026-12-29/pages/284.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+- [ ] P-285 — [archive page](../archive/expanded-2026-12-29/pages/285.md): extract distinct actionable claims, map to existing IDs or add new IDs; record non-actionable content explicitly.
+
+## Calculator bridge
+
+- [ ] C-15 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-19 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-63 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-67 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-85 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-119 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-121 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-139 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-148 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-159 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-175 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-224 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+- [ ] C-259 — collect actual inputs and compare measured outcomes with reconstructed equation in PHASE-02-CALCULATORS.md; theoretical agreement is not runtime validation.
+
+Review figure index, source index, all 14 knowledge modules and new research for additional unique actionable claims; append stable IDs rather than silently omit them. Archive gaps remain open. Preserve private material locally.
