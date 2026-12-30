@@ -37,7 +37,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-029 — Quantization-aware training | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
 - [ ] T-030 — Neural architecture search | INFER | ModelSafety.VerifyAndPin | Compare pinned model variants on identical tasks; training methods offline only | OPEN
 - [ ] T-031 — Streaming visual tokenization | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
-- [ ] T-032 — Temporal feature reuse | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
+- [ ] T-032 — Temporal feature reuse | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | IN-PROGRESS 957f4c21 Live.RefreshFrame clears expired display identity. Three private display placements passed. Feature reuse accuracy still open.
 - [ ] T-033 — Dynamic token pruning | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-034 — Token merging | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
 - [ ] T-035 — Foveated perception | VISION | VisualCards.ClipLength | Evaluate adaptive visual processing, freshness and wrong-target rate | OPEN
@@ -86,7 +86,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-078 — Context distillation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-079 — Memory consolidation | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
 - [ ] T-080 — Temporal retrieval | INFER | Brain.GenerateCore | Evaluate context retention and retrieval; separate private memory permissions | OPEN
-- [ ] T-081 — Streaming transducers | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-081 — Streaming transducers | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS 957f4c21 Windows Release. Native startup recovery and six explicit synthetic toggles passed. Bare recall and live onset remain open. See Knowledge main evidence/RUNS.md under Native recovery and display expiry.
 - [ ] T-082 — Cache-aware acoustic inference | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
 - [ ] T-083 — Incremental decoding | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
 - [ ] T-084 — Voice activity detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
