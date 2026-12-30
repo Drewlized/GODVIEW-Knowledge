@@ -11,6 +11,17 @@
 | [llama.cpp multimodal guide](https://github.com/ggml-org/llama.cpp/blob/master/docs/multimodal.md) | Supported local models and projectors | Compare with the pinned GODVIEW runtime. |
 | [Windows ML guide](https://learn.microsoft.com/en-us/windows/ai/new-windows-ml/get-started) | ONNX setup and provider choices | Evaluate supported hardware placement on Windows. |
 
+## Check where a model comes from
+
+Apply these rules before downloading, loading or recommending any model:
+
+1. **Blocked accounts:** never download or load anything from the Hugging Face accounts `Mir2k` and `timdedid`, including copies of their models published elsewhere.
+2. Use the original publisher, or a well-established converter such as the runtime's own project. A familiar model name on an unknown account is not enough.
+3. Pin the exact repository revision (commit hash). Do not use `main`, because its files can change.
+4. Record the expected SHA-256 from the publisher and check the downloaded file against it before loading. A matching hash proves the file is the one selected. It does not prove the publisher is safe.
+
+Source for rule 1: a video report supplied by the person who owns this project on 30 December 2026. It names five models from those accounts as malware. The report was not independently verified here, and the files were not downloaded or inspected. Keep the block unless that person lifts it.
+
 ## Record a comparison
 
 1. Pin model identity, runtime version, hardware and input format.
