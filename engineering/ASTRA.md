@@ -20,3 +20,5 @@ Application-wide implementation and reviewed integration are authorized. No per-
 - [UPDATE](../knowledge/UPDATE.md)
 - [VISION](../knowledge/VISION.md)
 - [WHISPER](../knowledge/WHISPER.md)
+
+[Native recovery and display expiry](../evidence/RUNS.md#native-recovery-and-display-expiry)
