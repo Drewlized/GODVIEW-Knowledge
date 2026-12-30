@@ -19,6 +19,8 @@ The [OpenAI Skydive overview](https://openai.com/index/meet-skydive/) describes 
 
 ## When a technique does not fit
 
+See [Compatibility and alternatives](COMPATIBILITY-AND-ALTERNATIVES.md) for component-specific prerequisites and integration options.
+
 1. Identify the mismatch in the current code, runtime, model, hardware or data format.
 2. Check the upstream documentation and the [hardware policy](PHASE-02-HARDWARE-MODELS.md).
 3. Compare a configuration change, typed adapter, format conversion, separate worker or equivalent implementation. Consider a different backend only where supported.

@@ -8,6 +8,7 @@ Find the original research, a practical goal and the next implementation step fo
 
 | I need to | Open |
 |---|---|
+| Investigate adapters and alternatives | [Compatibility guide](engineering/COMPATIBILITY-AND-ALTERNATIVES.md) |
 | Understand the main goal and compatibility approach | [GODVIEW engineering goal](engineering/GODVIEW-NORTH-STAR.md) |
 | Browse the complete printed conversation | [285-page reading archive](archive/expanded-2026-12-29/README.md) |
 | Inspect original links and diagrams | [Source index](archive/expanded-2026-12-29/SOURCES.md) · [Figure index](archive/expanded-2026-12-29/FIGURES.md) |
