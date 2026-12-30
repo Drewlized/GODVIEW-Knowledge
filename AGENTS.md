@@ -8,6 +8,7 @@ This repository preserves research and implementation evidence. Preserve origina
 
 - Start with the [system architecture](engineering/SYSTEM-ARCHITECTURE.md) and [phase dashboard](PHASES.md) to locate the relevant component and its verification work.
 - Use the [machine learning lab](machine-learning/README.md) for model training and measured performance.
+- Use the [Skydive scorecard](engineering/SKYDIVE-SCORECARD.md) for measured targets and the [engineering directive](engineering/ENGINEERING-PROMPT.md) for the shared workflow.
 
 - Start with [Start here](START-HERE.md) and [Engineering index](INDEX.md).
 - Use the [research hub](RESEARCH-HUB.md) to find the relevant tutorial and original source.

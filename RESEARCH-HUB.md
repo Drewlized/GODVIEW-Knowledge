@@ -15,6 +15,8 @@ Find the original research, a practical goal and the next implementation step fo
 | Compare local and cloud models | [Model research guide](engineering/MODEL-RESEARCH-GUIDE.md) |
 | Train and measure a local model | [Machine learning lab](machine-learning/README.md) |
 | See topic diagrams | [Visual topic index](visuals/topics/README.md) |
+| Explore Skydive feedback and language choices | [Community research](engineering/SKYDIVE-COMMUNITY-RESEARCH.md) · [Language architecture](engineering/LANGUAGE-ARCHITECTURE.md) |
+| Measure progress or start engineering | [Scorecard](engineering/SKYDIVE-SCORECARD.md) · [Engineering directive](engineering/ENGINEERING-PROMPT.md) |
 | Investigate adapters and alternatives | [Compatibility guide](engineering/COMPATIBILITY-AND-ALTERNATIVES.md) |
 | Understand the main goal and compatibility approach | [GODVIEW engineering goal](engineering/GODVIEW-NORTH-STAR.md) |
 | Browse the complete printed conversation | [285-page reading archive](archive/expanded-2026-12-29/README.md) |

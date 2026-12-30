@@ -4,7 +4,7 @@
 
 Evaluate each technique and record its evidence-backed disposition. A checked item means the disposition is recorded.
 
-Completed in this view: 0 / 214.
+Completed in this view: 0 / 216.
 
 This view is generated from the execution ledger. Edit the ledger and its evidence first, then run the dashboard updater.
 
@@ -222,3 +222,5 @@ This view is generated from the execution ledger. Edit the ledger and its eviden
 - [ ] [R-002](../engineering/RESEARCH-EXECUTION-LEDGER.md#L534) — Partial-turn preparation
 - [ ] [R-003](../engineering/RESEARCH-EXECUTION-LEDGER.md#L535) — Decode speed reporting
 - [ ] [R-004](../engineering/RESEARCH-EXECUTION-LEDGER.md#L536) — Local model adaptation
+- [ ] [R-005](../engineering/RESEARCH-EXECUTION-LEDGER.md#L537) — Community interaction findings
+- [ ] [R-006](../engineering/RESEARCH-EXECUTION-LEDGER.md#L538) — Observable Skydive comparison

@@ -22,6 +22,9 @@ GODVIEW Knowledge connects the original research, technical tutorials and measur
 | Choose a goal and compare options | [Engineering goal map](engineering/goal-map/README.md) |
 | Apply a technique | [Implementation tutorials](engineering/tutorials/README.md) |
 | Train or measure a model | [Machine learning lab](machine-learning/README.md) |
+| Compare progress toward Skydive | [Skydive scorecard](engineering/SKYDIVE-SCORECARD.md) · [Community research](engineering/SKYDIVE-COMMUNITY-RESEARCH.md) |
+| Give an AI the engineering directive | [Complete engineering prompt](engineering/ENGINEERING-PROMPT.md) |
+| Understand programming language choices | [Language architecture](engineering/LANGUAGE-ARCHITECTURE.md) |
 | Track each finding | [Execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md) |
 | Check measured results | [Run evidence](evidence/RUNS.md) |
 
