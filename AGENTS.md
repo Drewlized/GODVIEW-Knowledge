@@ -7,6 +7,8 @@ This repository preserves research and implementation evidence. Preserve origina
 ## Find the relevant material
 
 - Start with [Start here](START-HERE.md) and [Engineering index](INDEX.md).
+- Use the [research hub](RESEARCH-HUB.md) to find the relevant tutorial and original source.
+- Use the [engineering goal](engineering/GODVIEW-NORTH-STAR.md) to compare compatibility options and measurable outcomes.
 - Use the [goal map](engineering/goal-map/README.md) and [phase workflow](engineering/RESEARCH-TO-PRODUCTION.md) to find topic sources and the next implementation step.
 - Search by symptom, capability, technique ID or source symbol. Run `python tools/lookup.py "query" --limit 3` for a targeted route.
 - Use [the execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md) for individual technique dispositions.

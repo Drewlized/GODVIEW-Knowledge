@@ -22,6 +22,9 @@ The application lives in the separate GODVIEW repository. Research proposals and
 
 | I want to | Open |
 |---|---|
+| Understand the main engineering goal | [GODVIEW engineering goal](engineering/GODVIEW-NORTH-STAR.md) |
+| Browse the visual research hub | [Research hub](RESEARCH-HUB.md) |
+| Find implementation tutorials | [Tutorial index](engineering/tutorials/README.md) |
 | See the goals and sources by topic | [Engineering goal map](engineering/goal-map/README.md) |
 | Work through the research phases | [Research to production](engineering/RESEARCH-TO-PRODUCTION.md) |
 | Choose a starting point | [Start here](START-HERE.md) |
