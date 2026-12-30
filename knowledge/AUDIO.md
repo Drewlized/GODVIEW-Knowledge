@@ -28,3 +28,9 @@ Related · [ASR](ASR.md) · [PLAYBACK](PLAYBACK.md) · [STARTUP](STARTUP.md)
 ## Packet timing and interruptions
 
 [ad34fb8525ac47cdbe58df0ddb086105f12c4851](https://github.com/Drewlized/Godview/commit/ad34fb8525ac47cdbe58df0ddb086105f12c4851) reports first-packet delay and maximum callback gap, and counts gaps of at least 100 ms. A gap of 500 ms or longer retires the live stream before the next block reaches speech processing. Callback scheduling can cause a false interruption, so test the threshold on actual endpoints under load. Nine synthetic cases and 225 Windows offline checks passed. Physical accuracy and reconnect remain unverified.
+# Audio device changes during settings checks
+
+[GODVIEW at 2658d9f](https://github.com/Drewlized/Godview/commit/2658d9f991770f0f7b70881adc22c9ddad4e7811) retains device-change notifications while a voice preview, microphone capture or speech check is active. Once idle, Audio settings coalesce the changes and re-enumerate endpoints using their saved identities. [Microsoft's WM_DEVICECHANGE documentation](https://learn.microsoft.com/en-us/windows/win32/devio/wm-devicechange) describes the notification.
+
+The Release build and six isolated queue checks passed. Verify actual USB and Bluetooth hot-plug behavior during each kind of check before closing P1-06.
+

@@ -4,7 +4,7 @@
 
 Track findings verified in production or verified as already present. Other dispositions remain unchecked here.
 
-Completed in this view: 0 / 221.
+Completed in this view: 0 / 222.
 
 This view is generated from the execution ledger. Edit the ledger and its evidence first, then run the dashboard updater.
 
@@ -229,3 +229,4 @@ This view is generated from the execution ledger. Edit the ledger and its eviden
 - [ ] [R-009](../engineering/RESEARCH-EXECUTION-LEDGER.md#L544) — Wide echo-delay correlation
 - [ ] [R-010](../engineering/RESEARCH-EXECUTION-LEDGER.md#L546) — Windows motion preferences
 - [ ] [R-011](../engineering/RESEARCH-EXECUTION-LEDGER.md#L548) — Relative window placement
+- [ ] [R-012](../engineering/RESEARCH-EXECUTION-LEDGER.md#L550) — Audio endpoint changes during checks
