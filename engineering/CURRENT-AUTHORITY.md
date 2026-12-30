@@ -1,7 +1,11 @@
-# Current owner directive — single lead Astra
+# Engineering guidance
 
-Astra has application-wide engineering authority. Historical worker reservations and Luna-only integration rules are superseded by [owner-directed PR 13 update](https://github.com/Drewlized/Godview/pull/13#issuecomment-8201565842). Brain.cs and AdapterBudget.cs if present (or justified new file), related production paths and focused tests are approved. Stop concurrent writers, reconcile existing diffs, preserve history, implement and verify, then integrate reviewed candidates. No blind overwrites, force pushes, deployment, external audio changes or weakened safety. No per-file AI reservation required. Earlier research and evidence remain valid as historical material.
+One engineering workflow covers the whole GODVIEW application and knowledge library. Select work by user outcome, dependencies and evidence. No subsystem assignment or separate worker is required.
 
-Phase 01: preserve original archive and recover missing material when available. Phase 02: use master specification, 200 opportunities, calculators and hardware policy. Phase 03: implement vertical slices against current application, prioritize actual failures, then perception, inference, action execution, voice and memory. Record exact source and measured results; continue through feasible failures. No requirement to finish archival recovery before engineering.
+1. Use the [phase dashboard](../PHASES.md) and [research hub](../RESEARCH-HUB.md) to select an open item.
+2. Read its source and inspect the current application revision.
+3. Compare compatible approaches, implement a useful change and run focused verification.
+4. Record the revision, result, limitations and next action in the [execution ledger](RESEARCH-EXECUTION-LEDGER.md).
+5. Update the phase dashboard and continue with the next actionable item.
 
-Latest evidence: [PR 27 handoff](https://github.com/Drewlized/Godview/pull/13#issuecomment-8200180125) reports mute 4/8, unmute 1/8, zero wrong bare controls on 289 fixtures (269 distinct inputs), native replay and Release builds passed. Low recall and physical acceptance remain unresolved. Reconcile Voice.cs deltas, not whole-file replacement.
+Keep original research intact. Record genuine technical constraints and alternatives when a result cannot yet be verified. Preserve working behavior and user settings.

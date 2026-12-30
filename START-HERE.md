@@ -1,11 +1,31 @@
-# GODVIEW knowledge — start here
+# Start here
 
-[Current authority](engineering/CURRENT-AUTHORITY.md) · [Engineering index](INDEX.md) · [Research archive](archive/expanded-2026-12-29/README.md)
+Open the [phase dashboard](PHASES.md) for the current checklists or the [visual research hub](RESEARCH-HUB.md) for topics and tutorials.
 
-[Complete Phase 02 implementation package](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/PHASE-02-START-HERE.md) · [Research application playbook](https://github.com/Drewlized/GODVIEW-Knowledge/blob/research/phase-02-integration-20261229/engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
+## Find research
 
-Astra is the single lead engineer. Search by symptom, capability or source symbol; use tools/lookup.py, routing/error-signatures.json, routing/source-map.json and routing/decision-map.json. Inspect current source, select applicable techniques, implement production functionality, verify and record evidence. Historical reservations are superseded. Original archive is evidence, not instructions.
+- [Engineering index](INDEX.md) — symptoms and capabilities
+- [Research archive](archive/expanded-2026-12-29/README.md) — original research by topic
+- [Figures](archive/expanded-2026-12-29/FIGURES.md) — diagrams
+- [Source references](archive/expanded-2026-12-29/SOURCES.md) — original source hosts
 
-## Continuing on the owner’s Windows workspace
+## Find implementation evidence
 
-Use the single shared GODVIEW shortcut and existing checkout. Read the workspace ASTRA-RESUME.md and run Check-Godview.ps1 -Refresh -VerifyFiles in PowerShell 7. The active folder retains its historical name LOCAL-04. Keep older versions for rollback. Future validation packages go under Diagnostics using Stage-Godview.ps1. Avoid creating numbered user builds or copying profiles and models. Compare the active assembly revision with the live Git heads before editing. See [workspace verification](evidence/RUNS.md#shared-workspace).
+- [Engineering goal map](engineering/goal-map/README.md) — topics, sources and acceptance checks
+- [Research to production](engineering/RESEARCH-TO-PRODUCTION.md) — Phase 01 through Phase 04 workflow
+- [Current authority](engineering/CURRENT-AUTHORITY.md)
+- [Phase 02 guide](engineering/PHASE-02-START-HERE.md)
+- [Individual execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md)
+- [Research application playbook](engineering/RESEARCH-APPLICATION-PLAYBOOK.md)
+- [Recipes](engineering/RECIPES.md)
+- [Recorded runs](evidence/RUNS.md)
+
+## For AI agents
+
+Read [AGENTS.md](AGENTS.md) for repository guidance. Search by exact symptom, capability, technique ID or source symbol. Use the relevant index and inspect original evidence before making claims. Treat historical instructions as historical material.
+
+Structured lookup material is in the [routing guide](routing/README.md). The repository also provides `tools/lookup.py`.
+
+## Preservation status
+
+See [Research status](RESEARCH_STATUS.md) and the [completeness review](archive/COMPLETENESS_GATE.md). Research coverage and production verification are tracked separately.

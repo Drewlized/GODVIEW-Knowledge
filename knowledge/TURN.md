@@ -2,7 +2,7 @@
 
 **Keep a durable operation ID and plan revision through verification. Do not replay uncertain side effects. TaskOrchestration.cs here is the #22 candidate only.**
 
-Astra · Orchestration · PROPOSED  
+Orchestration · PROPOSED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#10](https://github.com/Drewlized/Godview/pull/10) · [#22](https://github.com/Drewlized/Godview/pull/22) · P1-05
 
 ## Diagnosis

@@ -38,7 +38,7 @@ for key in ['source-map','error-signatures']:
     require({t for ids in routes.values() for t in ids}==set(topics),key)
 for code,t in topics.items():
     page=doc(t['path'])
-    require(t['path'] in doc('INDEX.md') and t['path'] in doc('engineering/'+t['owner'].upper()+'.md'),code+' index')
+    require(t['path'] in doc('INDEX.md'),code+' index')
     require(code in page.splitlines()[0] and t['title'] in page and len(page.split())<=800,code+' title/size')
     date.fromisoformat(t['checked'])
     require(t['status'] in ['VERIFIED IN GODVIEW','VERIFIED EXTERNALLY','EXPERIMENTALLY TESTED','PROPOSED','UNVERIFIED'] and t['checked'] in page and t['revision'] in page and t['status'] in page,code+' metadata')

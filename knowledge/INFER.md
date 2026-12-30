@@ -2,7 +2,7 @@
 
 **Separate missing runtime, failed file verification, worker replacement and device capacity. The canonical source contains ScreenUrlWriter and the verifier pin path.**
 
-Astra · Inference · EXPERIMENTALLY TESTED  
+Inference · EXPERIMENTALLY TESTED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#9](https://github.com/Drewlized/Godview/pull/9) · [#21](https://github.com/Drewlized/Godview/pull/21) · P0-16
 
 ## Diagnosis

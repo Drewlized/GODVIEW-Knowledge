@@ -1,0 +1,536 @@
+# Research execution ledger
+
+This ledger starts from the [recovered inventory](../techniques/200-technique-inventory.md) and [archived pages](../archive/expanded-2026-12-29/README.md). Inventory descriptions have the provenance and limitations noted in the archive. Existing application evidence is in [run history](../evidence/RUNS.md). No entry is marked verified by this initial import.
+
+For each entry, inspect the current application and original source. Record the revision, changed symbols, verification, results, limits and next action. Use VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WITH-EVIDENCE or NOT-APPLICABLE-WITH-REASON for a supported terminal disposition. Keep PENDING and IN-PROGRESS entries unchecked. Update the [phase views](../PHASES.md) after recording evidence.
+
+See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the current partial results and remaining checks.
+
+## Technique inventory
+
+- [ ] T-001 — Mixture of Experts | PENDING
+- [ ] T-002 — State-space models | PENDING
+- [ ] T-003 — Linear attention | PENDING
+- [ ] T-004 — Sparse attention | PENDING
+- [ ] T-005 — Grouped-query attention | PENDING
+- [ ] T-006 — Multi-head latent attention | PENDING
+- [ ] T-007 — Recurrent transformers | PENDING
+- [ ] T-008 — Adaptive computation time | PENDING
+- [ ] T-009 — Early-exit networks | PENDING
+- [ ] T-010 — Neuro-symbolic architecture | PENDING
+- [ ] T-011 — Speculative decoding | PENDING
+- [ ] T-012 — Medusa decoding | PENDING
+- [ ] T-013 — Multi-token prediction | PENDING
+- [ ] T-014 — FlashAttention | PENDING
+- [ ] T-015 — Flash-Decoding | PENDING
+- [ ] T-016 — PagedAttention | PENDING
+- [ ] T-017 — Continuous batching | PENDING
+- [ ] T-018 — Prefix caching | PENDING
+- [ ] T-019 — Disaggregated inference | PENDING
+- [ ] T-020 — Chunked prefill | PENDING
+- [ ] T-021 — Weight quantization | PENDING
+- [ ] T-022 — Activation quantization | PENDING
+- [ ] T-023 — KV-cache quantization | PENDING
+- [ ] T-024 — Knowledge distillation | PENDING
+- [ ] T-025 — Structured pruning | PENDING
+- [ ] T-026 — Unstructured sparsity | PENDING
+- [ ] T-027 — Low-rank factorization | PENDING
+- [ ] T-028 — Mixed-precision inference | PENDING
+- [ ] T-029 — Quantization-aware training | PENDING
+- [ ] T-030 — Neural architecture search | PENDING
+- [ ] T-031 — Streaming visual tokenization | PENDING
+- [ ] T-032 — Temporal feature reuse | PENDING
+- [ ] T-033 — Dynamic token pruning | PENDING
+- [ ] T-034 — Token merging | PENDING
+- [ ] T-035 — Foveated perception | PENDING
+- [ ] T-036 — Event-driven recognition | PENDING
+- [ ] T-037 — Multiscale feature pyramids | PENDING
+- [ ] T-038 — Temporal attention | PENDING
+- [ ] T-039 — Motion-compensated inference | PENDING
+- [ ] T-040 — Adaptive keyframe selection | PENDING
+- [ ] T-041 — Optical flow | PENDING
+- [ ] T-042 — Kalman filtering | PENDING
+- [ ] T-043 — Particle filtering | PENDING
+- [ ] T-044 — Appearance embeddings | PENDING
+- [ ] T-045 — Track-by-detection | PENDING
+- [ ] T-046 — Occlusion reasoning | PENDING
+- [ ] T-047 — Scene graphs | PENDING
+- [ ] T-048 — Visual SLAM adaptation | PENDING
+- [ ] T-049 — Visual servoing | PENDING
+- [ ] T-050 — Spatiotemporal correspondence | PENDING
+- [ ] T-051 — Real-time action chunking | PENDING
+- [ ] T-052 — Masked action chunking | PENDING
+- [ ] T-053 — Model predictive control | PENDING
+- [ ] T-054 — Inverse kinematics | PENDING
+- [ ] T-055 — Minimum-jerk trajectories | PENDING
+- [ ] T-056 — S-curve motion profiles | PENDING
+- [ ] T-057 — Behavior trees | PENDING
+- [ ] T-058 — Hierarchical task planning | PENDING
+- [ ] T-059 — Action primitives | PENDING
+- [ ] T-060 — Digital proprioception | PENDING
+- [ ] T-061 — World models | PENDING
+- [ ] T-062 — Latent dynamics models | PENDING
+- [ ] T-063 — Counterfactual simulation | PENDING
+- [ ] T-064 — Predictive coding | PENDING
+- [ ] T-065 — Active inference | PENDING
+- [ ] T-066 — Monte Carlo tree search | PENDING
+- [ ] T-067 — Beam search planning | PENDING
+- [ ] T-068 — Receding-horizon planning | PENDING
+- [ ] T-069 — Causal inference | PENDING
+- [ ] T-070 — Temporal abstraction | PENDING
+- [ ] T-071 — Attention sinks | PENDING
+- [ ] T-072 — Episodic memory | PENDING
+- [ ] T-073 — Semantic memory | PENDING
+- [ ] T-074 — Procedural memory | PENDING
+- [ ] T-075 — Hierarchical memory | PENDING
+- [ ] T-076 — Retrieval-augmented generation | PENDING
+- [ ] T-077 — Graph retrieval | PENDING
+- [ ] T-078 — Context distillation | PENDING
+- [ ] T-079 — Memory consolidation | PENDING
+- [ ] T-080 — Temporal retrieval | PENDING
+- [ ] T-081 — Streaming transducers | PENDING
+- [ ] T-082 — Cache-aware acoustic inference | PENDING
+- [ ] T-083 — Incremental decoding | PENDING
+- [ ] T-084 — Voice activity detection | PENDING
+- [ ] T-085 — Adaptive endpointing | PENDING
+- [ ] T-086 — Full-duplex interaction | PENDING
+- [ ] T-087 — Barge-in detection | PENDING
+- [ ] T-088 — Streaming neural synthesis | PENDING
+- [ ] T-089 — Phoneme-aware synthesis | PENDING
+- [ ] T-090 — Timestamp alignment | PENDING
+- [ ] T-091 — Kernel fusion | PENDING
+- [ ] T-092 — CUDA graphs | PENDING
+- [ ] T-093 — Tensor-core acceleration | PENDING
+- [ ] T-094 — Asynchronous GPU streams | PENDING
+- [ ] T-095 — GPU-resident pipelines | PENDING
+- [ ] T-096 — Persistent kernels | PENDING
+- [ ] T-097 — Memory coalescing | PENDING
+- [ ] T-098 — Warp specialization | PENDING
+- [ ] T-099 — Tensor tiling | PENDING
+- [ ] T-100 — Double buffering | PENDING
+- [ ] T-101 — SIMD vectorization | PENDING
+- [ ] T-102 — Profile-guided optimization | PENDING
+- [ ] T-103 — Link-time optimization | PENDING
+- [ ] T-104 — Cache-aware algorithms | PENDING
+- [ ] T-105 — Branch reduction | PENDING
+- [ ] T-106 — Structure of arrays | PENDING
+- [ ] T-107 — Allocation pooling | PENDING
+- [ ] T-108 — Escape analysis | PENDING
+- [ ] T-109 — Function multiversioning | PENDING
+- [ ] T-110 — Superoptimization | PENDING
+- [ ] T-111 — Graph partitioning | PENDING
+- [ ] T-112 — Static-shape specialization | PENDING
+- [ ] T-113 — Execution-provider routing | PENDING
+- [ ] T-114 — Hardware-aware quantization | PENDING
+- [ ] T-115 — Operator substitution | PENDING
+- [ ] T-116 — Accelerator admission control | PENDING
+- [ ] T-117 — Asynchronous device execution | PENDING
+- [ ] T-118 — Model residency scheduling | PENDING
+- [ ] T-119 — Hardware-aware architecture search | PENDING
+- [ ] T-120 — Dynamic workload migration | PENDING
+- [ ] T-121 — Early fusion | PENDING
+- [ ] T-122 — Late fusion | PENDING
+- [ ] T-123 — Cross-modal attention | PENDING
+- [ ] T-124 — Shared embedding spaces | PENDING
+- [ ] T-125 — Audio-visual synchronization | PENDING
+- [ ] T-126 — Modality-specific experts | PENDING
+- [ ] T-127 — Multimodal contrastive learning | PENDING
+- [ ] T-128 — Temporal grounding | PENDING
+- [ ] T-129 — Cross-modal verification | PENDING
+- [ ] T-130 — Adaptive modality selection | PENDING
+- [ ] T-131 — Supervised fine-tuning | IN-PROGRESS · See the local example in the implementation record.
+- [ ] T-132 — LoRA | IN-PROGRESS · Example prepared; training and evaluation remain open.
+- [ ] T-133 — QLoRA | PENDING
+- [ ] T-134 — Imitation learning | PENDING
+- [ ] T-135 — Offline reinforcement learning | PENDING
+- [ ] T-136 — Curriculum learning | PENDING
+- [ ] T-137 — Active learning | PENDING
+- [ ] T-138 — Self-supervised learning | PENDING
+- [ ] T-139 — Contrastive learning | PENDING
+- [ ] T-140 — Continual learning | PENDING
+- [ ] T-141 — Verifier-guided generation | PENDING
+- [ ] T-142 — Self-consistency | PENDING
+- [ ] T-143 — Process supervision | PENDING
+- [ ] T-144 — Outcome supervision | PENDING
+- [ ] T-145 — Test-time computation | PENDING
+- [ ] T-146 — Hierarchical reasoning | PENDING
+- [ ] T-147 — Constraint solving | PENDING
+- [ ] T-148 — Program synthesis | PENDING
+- [ ] T-149 — Symbolic planning | PENDING
+- [ ] T-150 — Adaptive model cascades | PENDING
+- [ ] T-151 — Earliest deadline first | PENDING
+- [ ] T-152 — Backpressure | PENDING
+- [ ] T-153 — Bounded queues | PENDING
+- [ ] T-154 — Latest-frame scheduling | PENDING
+- [ ] T-155 — Work stealing | PENDING
+- [ ] T-156 — Priority isolation | PENDING
+- [ ] T-157 — Deadline propagation | PENDING
+- [ ] T-158 — Lock-free data structures | PENDING
+- [ ] T-159 — Read-copy-update | PENDING
+- [ ] T-160 — Generation-based cancellation | PENDING
+- [ ] T-161 — QUIC multiplexing | PENDING
+- [ ] T-162 — WebRTC media transport | PENDING
+- [ ] T-163 — Zero-copy IPC | PENDING
+- [ ] T-164 — Shared-memory ring buffers | PENDING
+- [ ] T-165 — Delta encoding | PENDING
+- [ ] T-166 — Adaptive bitrate | PENDING
+- [ ] T-167 — Connection pooling | PENDING
+- [ ] T-168 — Binary serialization | PENDING
+- [ ] T-169 — Jitter buffering | PENDING
+- [ ] T-170 — Application-level flow control | PENDING
+- [ ] T-171 — Semantic entropy | PENDING
+- [ ] T-172 — Conformal prediction | PENDING
+- [ ] T-173 — Selective prediction | PENDING
+- [ ] T-174 — Out-of-distribution detection | PENDING
+- [ ] T-175 — Confidence calibration | PENDING
+- [ ] T-176 — Circuit breakers | PENDING
+- [ ] T-177 — Watchdog supervision | PENDING
+- [ ] T-178 — Fault injection | PENDING
+- [ ] T-179 — Systematic concurrency testing | PENDING
+- [ ] T-180 — Formal model checking | PENDING
+- [ ] T-181 — Abstract syntax tree transformation | PENDING
+- [ ] T-182 — Compiler intermediate representation analysis | PENDING
+- [ ] T-183 — Counterexample-guided synthesis | PENDING
+- [ ] T-184 — Symbolic execution | PENDING
+- [ ] T-185 — Differential testing | PENDING
+- [ ] T-186 — Property-based testing | PENDING
+- [ ] T-187 — Mutation testing | PENDING
+- [ ] T-188 — Automated program repair | PENDING
+- [ ] T-189 — Genetic improvement | PENDING
+- [ ] T-190 — Translation validation | PENDING
+- [ ] T-191 — Neuromorphic processing | PENDING
+- [ ] T-192 — Spiking neural networks | PENDING
+- [ ] T-193 — Reservoir computing | PENDING
+- [ ] T-194 — Liquid neural networks | PENDING
+- [ ] T-195 — Differentiable programming | PENDING
+- [ ] T-196 — Evolutionary architecture search | PENDING
+- [ ] T-197 — Bayesian optimization | PENDING
+- [ ] T-198 — Pareto optimization | PENDING
+- [ ] T-199 — Digital twin simulation | PENDING
+- [ ] T-200 — Self-healing architecture | PENDING
+
+## Archive page review
+
+- [ ] P-001 — [archive page](../archive/expanded-2026-12-29/pages/001.md): review distinct findings and record sources.
+- [ ] P-002 — [archive page](../archive/expanded-2026-12-29/pages/002.md): review distinct findings and record sources.
+- [ ] P-003 — [archive page](../archive/expanded-2026-12-29/pages/003.md): review distinct findings and record sources.
+- [ ] P-004 — [archive page](../archive/expanded-2026-12-29/pages/004.md): review distinct findings and record sources.
+- [ ] P-005 — [archive page](../archive/expanded-2026-12-29/pages/005.md): review distinct findings and record sources.
+- [ ] P-006 — [archive page](../archive/expanded-2026-12-29/pages/006.md): review distinct findings and record sources.
+- [ ] P-007 — [archive page](../archive/expanded-2026-12-29/pages/007.md): review distinct findings and record sources.
+- [ ] P-008 — [archive page](../archive/expanded-2026-12-29/pages/008.md): review distinct findings and record sources.
+- [ ] P-009 — [archive page](../archive/expanded-2026-12-29/pages/009.md): review distinct findings and record sources.
+- [ ] P-010 — [archive page](../archive/expanded-2026-12-29/pages/010.md): review distinct findings and record sources.
+- [ ] P-011 — [archive page](../archive/expanded-2026-12-29/pages/011.md): review distinct findings and record sources.
+- [ ] P-012 — [archive page](../archive/expanded-2026-12-29/pages/012.md): review distinct findings and record sources.
+- [ ] P-013 — [archive page](../archive/expanded-2026-12-29/pages/013.md): review distinct findings and record sources.
+- [ ] P-014 — [archive page](../archive/expanded-2026-12-29/pages/014.md): review distinct findings and record sources.
+- [ ] P-015 — [archive page](../archive/expanded-2026-12-29/pages/015.md): review distinct findings and record sources.
+- [ ] P-016 — [archive page](../archive/expanded-2026-12-29/pages/016.md): review distinct findings and record sources.
+- [ ] P-017 — [archive page](../archive/expanded-2026-12-29/pages/017.md): review distinct findings and record sources.
+- [ ] P-018 — [archive page](../archive/expanded-2026-12-29/pages/018.md): review distinct findings and record sources.
+- [ ] P-019 — [archive page](../archive/expanded-2026-12-29/pages/019.md): review distinct findings and record sources.
+- [ ] P-020 — [archive page](../archive/expanded-2026-12-29/pages/020.md): review distinct findings and record sources.
+- [ ] P-021 — [archive page](../archive/expanded-2026-12-29/pages/021.md): review distinct findings and record sources.
+- [ ] P-022 — [archive page](../archive/expanded-2026-12-29/pages/022.md): review distinct findings and record sources.
+- [ ] P-023 — [archive page](../archive/expanded-2026-12-29/pages/023.md): review distinct findings and record sources.
+- [ ] P-024 — [archive page](../archive/expanded-2026-12-29/pages/024.md): review distinct findings and record sources.
+- [ ] P-025 — [archive page](../archive/expanded-2026-12-29/pages/025.md): review distinct findings and record sources.
+- [ ] P-026 — [archive page](../archive/expanded-2026-12-29/pages/026.md): review distinct findings and record sources.
+- [ ] P-027 — [archive page](../archive/expanded-2026-12-29/pages/027.md): review distinct findings and record sources.
+- [ ] P-028 — [archive page](../archive/expanded-2026-12-29/pages/028.md): review distinct findings and record sources.
+- [ ] P-029 — [archive page](../archive/expanded-2026-12-29/pages/029.md): review distinct findings and record sources.
+- [ ] P-030 — [archive page](../archive/expanded-2026-12-29/pages/030.md): review distinct findings and record sources.
+- [ ] P-031 — [archive page](../archive/expanded-2026-12-29/pages/031.md): review distinct findings and record sources.
+- [ ] P-032 — [archive page](../archive/expanded-2026-12-29/pages/032.md): review distinct findings and record sources.
+- [ ] P-033 — [archive page](../archive/expanded-2026-12-29/pages/033.md): review distinct findings and record sources.
+- [ ] P-034 — [archive page](../archive/expanded-2026-12-29/pages/034.md): review distinct findings and record sources.
+- [ ] P-035 — [archive page](../archive/expanded-2026-12-29/pages/035.md): review distinct findings and record sources.
+- [ ] P-036 — [archive page](../archive/expanded-2026-12-29/pages/036.md): review distinct findings and record sources.
+- [ ] P-037 — [archive page](../archive/expanded-2026-12-29/pages/037.md): review distinct findings and record sources.
+- [ ] P-038 — [archive page](../archive/expanded-2026-12-29/pages/038.md): review distinct findings and record sources.
+- [ ] P-039 — [archive page](../archive/expanded-2026-12-29/pages/039.md): review distinct findings and record sources.
+- [ ] P-040 — [archive page](../archive/expanded-2026-12-29/pages/040.md): review distinct findings and record sources.
+- [ ] P-041 — [archive page](../archive/expanded-2026-12-29/pages/041.md): review distinct findings and record sources.
+- [ ] P-042 — [archive page](../archive/expanded-2026-12-29/pages/042.md): review distinct findings and record sources.
+- [ ] P-043 — [archive page](../archive/expanded-2026-12-29/pages/043.md): review distinct findings and record sources.
+- [ ] P-044 — [archive page](../archive/expanded-2026-12-29/pages/044.md): review distinct findings and record sources.
+- [ ] P-045 — [archive page](../archive/expanded-2026-12-29/pages/045.md): review distinct findings and record sources.
+- [ ] P-046 — [archive page](../archive/expanded-2026-12-29/pages/046.md): review distinct findings and record sources.
+- [ ] P-047 — [archive page](../archive/expanded-2026-12-29/pages/047.md): review distinct findings and record sources.
+- [ ] P-048 — [archive page](../archive/expanded-2026-12-29/pages/048.md): review distinct findings and record sources.
+- [ ] P-049 — [archive page](../archive/expanded-2026-12-29/pages/049.md): review distinct findings and record sources.
+- [ ] P-050 — [archive page](../archive/expanded-2026-12-29/pages/050.md): review distinct findings and record sources.
+- [ ] P-051 — [archive page](../archive/expanded-2026-12-29/pages/051.md): review distinct findings and record sources.
+- [ ] P-052 — [archive page](../archive/expanded-2026-12-29/pages/052.md): review distinct findings and record sources.
+- [ ] P-053 — [archive page](../archive/expanded-2026-12-29/pages/053.md): review distinct findings and record sources.
+- [ ] P-054 — [archive page](../archive/expanded-2026-12-29/pages/054.md): review distinct findings and record sources.
+- [ ] P-055 — [archive page](../archive/expanded-2026-12-29/pages/055.md): review distinct findings and record sources.
+- [ ] P-056 — [archive page](../archive/expanded-2026-12-29/pages/056.md): review distinct findings and record sources.
+- [ ] P-057 — [archive page](../archive/expanded-2026-12-29/pages/057.md): review distinct findings and record sources.
+- [ ] P-058 — [archive page](../archive/expanded-2026-12-29/pages/058.md): review distinct findings and record sources.
+- [ ] P-059 — [archive page](../archive/expanded-2026-12-29/pages/059.md): review distinct findings and record sources.
+- [ ] P-060 — [archive page](../archive/expanded-2026-12-29/pages/060.md): review distinct findings and record sources.
+- [ ] P-061 — [archive page](../archive/expanded-2026-12-29/pages/061.md): review distinct findings and record sources.
+- [ ] P-062 — [archive page](../archive/expanded-2026-12-29/pages/062.md): review distinct findings and record sources.
+- [ ] P-063 — [archive page](../archive/expanded-2026-12-29/pages/063.md): review distinct findings and record sources.
+- [ ] P-064 — [archive page](../archive/expanded-2026-12-29/pages/064.md): review distinct findings and record sources.
+- [ ] P-065 — [archive page](../archive/expanded-2026-12-29/pages/065.md): review distinct findings and record sources.
+- [ ] P-066 — [archive page](../archive/expanded-2026-12-29/pages/066.md): review distinct findings and record sources.
+- [ ] P-067 — [archive page](../archive/expanded-2026-12-29/pages/067.md): review distinct findings and record sources.
+- [ ] P-068 — [archive page](../archive/expanded-2026-12-29/pages/068.md): review distinct findings and record sources.
+- [ ] P-069 — [archive page](../archive/expanded-2026-12-29/pages/069.md): review distinct findings and record sources.
+- [ ] P-070 — [archive page](../archive/expanded-2026-12-29/pages/070.md): review distinct findings and record sources.
+- [ ] P-071 — [archive page](../archive/expanded-2026-12-29/pages/071.md): review distinct findings and record sources.
+- [ ] P-072 — [archive page](../archive/expanded-2026-12-29/pages/072.md): review distinct findings and record sources.
+- [ ] P-073 — [archive page](../archive/expanded-2026-12-29/pages/073.md): review distinct findings and record sources.
+- [ ] P-074 — [archive page](../archive/expanded-2026-12-29/pages/074.md): review distinct findings and record sources.
+- [ ] P-075 — [archive page](../archive/expanded-2026-12-29/pages/075.md): review distinct findings and record sources.
+- [ ] P-076 — [archive page](../archive/expanded-2026-12-29/pages/076.md): review distinct findings and record sources.
+- [ ] P-077 — [archive page](../archive/expanded-2026-12-29/pages/077.md): review distinct findings and record sources.
+- [ ] P-078 — [archive page](../archive/expanded-2026-12-29/pages/078.md): review distinct findings and record sources.
+- [ ] P-079 — [archive page](../archive/expanded-2026-12-29/pages/079.md): review distinct findings and record sources.
+- [ ] P-080 — [archive page](../archive/expanded-2026-12-29/pages/080.md): review distinct findings and record sources.
+- [ ] P-081 — [archive page](../archive/expanded-2026-12-29/pages/081.md): review distinct findings and record sources.
+- [ ] P-082 — [archive page](../archive/expanded-2026-12-29/pages/082.md): review distinct findings and record sources.
+- [ ] P-083 — [archive page](../archive/expanded-2026-12-29/pages/083.md): review distinct findings and record sources.
+- [ ] P-084 — [archive page](../archive/expanded-2026-12-29/pages/084.md): review distinct findings and record sources.
+- [ ] P-085 — [archive page](../archive/expanded-2026-12-29/pages/085.md): review distinct findings and record sources.
+- [ ] P-086 — [archive page](../archive/expanded-2026-12-29/pages/086.md): review distinct findings and record sources.
+- [ ] P-087 — [archive page](../archive/expanded-2026-12-29/pages/087.md): review distinct findings and record sources.
+- [ ] P-088 — [archive page](../archive/expanded-2026-12-29/pages/088.md): review distinct findings and record sources.
+- [ ] P-089 — [archive page](../archive/expanded-2026-12-29/pages/089.md): review distinct findings and record sources.
+- [ ] P-090 — [archive page](../archive/expanded-2026-12-29/pages/090.md): review distinct findings and record sources.
+- [ ] P-091 — [archive page](../archive/expanded-2026-12-29/pages/091.md): review distinct findings and record sources.
+- [ ] P-092 — [archive page](../archive/expanded-2026-12-29/pages/092.md): review distinct findings and record sources.
+- [ ] P-093 — [archive page](../archive/expanded-2026-12-29/pages/093.md): review distinct findings and record sources.
+- [ ] P-094 — [archive page](../archive/expanded-2026-12-29/pages/094.md): review distinct findings and record sources.
+- [ ] P-095 — [archive page](../archive/expanded-2026-12-29/pages/095.md): review distinct findings and record sources.
+- [ ] P-096 — [archive page](../archive/expanded-2026-12-29/pages/096.md): review distinct findings and record sources.
+- [ ] P-097 — [archive page](../archive/expanded-2026-12-29/pages/097.md): review distinct findings and record sources.
+- [ ] P-098 — [archive page](../archive/expanded-2026-12-29/pages/098.md): review distinct findings and record sources.
+- [ ] P-099 — [archive page](../archive/expanded-2026-12-29/pages/099.md): review distinct findings and record sources.
+- [ ] P-100 — [archive page](../archive/expanded-2026-12-29/pages/100.md): review distinct findings and record sources.
+- [ ] P-101 — [archive page](../archive/expanded-2026-12-29/pages/101.md): review distinct findings and record sources.
+- [ ] P-102 — [archive page](../archive/expanded-2026-12-29/pages/102.md): review distinct findings and record sources.
+- [ ] P-103 — [archive page](../archive/expanded-2026-12-29/pages/103.md): review distinct findings and record sources.
+- [ ] P-104 — [archive page](../archive/expanded-2026-12-29/pages/104.md): review distinct findings and record sources.
+- [ ] P-105 — [archive page](../archive/expanded-2026-12-29/pages/105.md): review distinct findings and record sources.
+- [ ] P-106 — [archive page](../archive/expanded-2026-12-29/pages/106.md): review distinct findings and record sources.
+- [ ] P-107 — [archive page](../archive/expanded-2026-12-29/pages/107.md): review distinct findings and record sources.
+- [ ] P-108 — [archive page](../archive/expanded-2026-12-29/pages/108.md): review distinct findings and record sources.
+- [ ] P-109 — [archive page](../archive/expanded-2026-12-29/pages/109.md): review distinct findings and record sources.
+- [ ] P-110 — [archive page](../archive/expanded-2026-12-29/pages/110.md): review distinct findings and record sources.
+- [ ] P-111 — [archive page](../archive/expanded-2026-12-29/pages/111.md): review distinct findings and record sources.
+- [ ] P-112 — [archive page](../archive/expanded-2026-12-29/pages/112.md): review distinct findings and record sources.
+- [ ] P-113 — [archive page](../archive/expanded-2026-12-29/pages/113.md): review distinct findings and record sources.
+- [ ] P-114 — [archive page](../archive/expanded-2026-12-29/pages/114.md): review distinct findings and record sources.
+- [ ] P-115 — [archive page](../archive/expanded-2026-12-29/pages/115.md): review distinct findings and record sources.
+- [ ] P-116 — [archive page](../archive/expanded-2026-12-29/pages/116.md): review distinct findings and record sources.
+- [ ] P-117 — [archive page](../archive/expanded-2026-12-29/pages/117.md): review distinct findings and record sources.
+- [ ] P-118 — [archive page](../archive/expanded-2026-12-29/pages/118.md): review distinct findings and record sources.
+- [ ] P-119 — [archive page](../archive/expanded-2026-12-29/pages/119.md): review distinct findings and record sources.
+- [ ] P-120 — [archive page](../archive/expanded-2026-12-29/pages/120.md): review distinct findings and record sources.
+- [ ] P-121 — [archive page](../archive/expanded-2026-12-29/pages/121.md): review distinct findings and record sources.
+- [ ] P-122 — [archive page](../archive/expanded-2026-12-29/pages/122.md): review distinct findings and record sources.
+- [ ] P-123 — [archive page](../archive/expanded-2026-12-29/pages/123.md): review distinct findings and record sources.
+- [ ] P-124 — [archive page](../archive/expanded-2026-12-29/pages/124.md): review distinct findings and record sources.
+- [ ] P-125 — [archive page](../archive/expanded-2026-12-29/pages/125.md): review distinct findings and record sources.
+- [ ] P-126 — [archive page](../archive/expanded-2026-12-29/pages/126.md): review distinct findings and record sources.
+- [ ] P-127 — [archive page](../archive/expanded-2026-12-29/pages/127.md): review distinct findings and record sources.
+- [ ] P-128 — [archive page](../archive/expanded-2026-12-29/pages/128.md): review distinct findings and record sources.
+- [ ] P-129 — [archive page](../archive/expanded-2026-12-29/pages/129.md): review distinct findings and record sources.
+- [ ] P-130 — [archive page](../archive/expanded-2026-12-29/pages/130.md): review distinct findings and record sources.
+- [ ] P-131 — [archive page](../archive/expanded-2026-12-29/pages/131.md): review distinct findings and record sources.
+- [ ] P-132 — [archive page](../archive/expanded-2026-12-29/pages/132.md): review distinct findings and record sources.
+- [ ] P-133 — [archive page](../archive/expanded-2026-12-29/pages/133.md): review distinct findings and record sources.
+- [ ] P-134 — [archive page](../archive/expanded-2026-12-29/pages/134.md): review distinct findings and record sources.
+- [ ] P-135 — [archive page](../archive/expanded-2026-12-29/pages/135.md): review distinct findings and record sources.
+- [ ] P-136 — [archive page](../archive/expanded-2026-12-29/pages/136.md): review distinct findings and record sources.
+- [ ] P-137 — [archive page](../archive/expanded-2026-12-29/pages/137.md): review distinct findings and record sources.
+- [ ] P-138 — [archive page](../archive/expanded-2026-12-29/pages/138.md): review distinct findings and record sources.
+- [ ] P-139 — [archive page](../archive/expanded-2026-12-29/pages/139.md): review distinct findings and record sources.
+- [ ] P-140 — [archive page](../archive/expanded-2026-12-29/pages/140.md): review distinct findings and record sources.
+- [ ] P-141 — [archive page](../archive/expanded-2026-12-29/pages/141.md): review distinct findings and record sources.
+- [ ] P-142 — [archive page](../archive/expanded-2026-12-29/pages/142.md): review distinct findings and record sources.
+- [ ] P-143 — [archive page](../archive/expanded-2026-12-29/pages/143.md): review distinct findings and record sources.
+- [ ] P-144 — [archive page](../archive/expanded-2026-12-29/pages/144.md): review distinct findings and record sources.
+- [ ] P-145 — [archive page](../archive/expanded-2026-12-29/pages/145.md): review distinct findings and record sources.
+- [ ] P-146 — [archive page](../archive/expanded-2026-12-29/pages/146.md): review distinct findings and record sources.
+- [ ] P-147 — [archive page](../archive/expanded-2026-12-29/pages/147.md): review distinct findings and record sources.
+- [ ] P-148 — [archive page](../archive/expanded-2026-12-29/pages/148.md): review distinct findings and record sources.
+- [ ] P-149 — [archive page](../archive/expanded-2026-12-29/pages/149.md): review distinct findings and record sources.
+- [ ] P-150 — [archive page](../archive/expanded-2026-12-29/pages/150.md): review distinct findings and record sources.
+- [ ] P-151 — [archive page](../archive/expanded-2026-12-29/pages/151.md): review distinct findings and record sources.
+- [ ] P-152 — [archive page](../archive/expanded-2026-12-29/pages/152.md): review distinct findings and record sources.
+- [ ] P-153 — [archive page](../archive/expanded-2026-12-29/pages/153.md): review distinct findings and record sources.
+- [ ] P-154 — [archive page](../archive/expanded-2026-12-29/pages/154.md): review distinct findings and record sources.
+- [ ] P-155 — [archive page](../archive/expanded-2026-12-29/pages/155.md): review distinct findings and record sources.
+- [ ] P-156 — [archive page](../archive/expanded-2026-12-29/pages/156.md): review distinct findings and record sources.
+- [ ] P-157 — [archive page](../archive/expanded-2026-12-29/pages/157.md): review distinct findings and record sources.
+- [ ] P-158 — [archive page](../archive/expanded-2026-12-29/pages/158.md): review distinct findings and record sources.
+- [ ] P-159 — [archive page](../archive/expanded-2026-12-29/pages/159.md): review distinct findings and record sources.
+- [ ] P-160 — [archive page](../archive/expanded-2026-12-29/pages/160.md): review distinct findings and record sources.
+- [ ] P-161 — [archive page](../archive/expanded-2026-12-29/pages/161.md): review distinct findings and record sources.
+- [ ] P-162 — [archive page](../archive/expanded-2026-12-29/pages/162.md): review distinct findings and record sources.
+- [ ] P-163 — [archive page](../archive/expanded-2026-12-29/pages/163.md): review distinct findings and record sources.
+- [ ] P-164 — [archive page](../archive/expanded-2026-12-29/pages/164.md): review distinct findings and record sources.
+- [ ] P-165 — [archive page](../archive/expanded-2026-12-29/pages/165.md): review distinct findings and record sources.
+- [ ] P-166 — [archive page](../archive/expanded-2026-12-29/pages/166.md): review distinct findings and record sources.
+- [ ] P-167 — [archive page](../archive/expanded-2026-12-29/pages/167.md): review distinct findings and record sources.
+- [ ] P-168 — [archive page](../archive/expanded-2026-12-29/pages/168.md): review distinct findings and record sources.
+- [ ] P-169 — [archive page](../archive/expanded-2026-12-29/pages/169.md): review distinct findings and record sources.
+- [ ] P-170 — [archive page](../archive/expanded-2026-12-29/pages/170.md): review distinct findings and record sources.
+- [ ] P-171 — [archive page](../archive/expanded-2026-12-29/pages/171.md): review distinct findings and record sources.
+- [ ] P-172 — [archive page](../archive/expanded-2026-12-29/pages/172.md): review distinct findings and record sources.
+- [ ] P-173 — [archive page](../archive/expanded-2026-12-29/pages/173.md): review distinct findings and record sources.
+- [ ] P-174 — [archive page](../archive/expanded-2026-12-29/pages/174.md): review distinct findings and record sources.
+- [ ] P-175 — [archive page](../archive/expanded-2026-12-29/pages/175.md): review distinct findings and record sources.
+- [ ] P-176 — [archive page](../archive/expanded-2026-12-29/pages/176.md): review distinct findings and record sources.
+- [ ] P-177 — [archive page](../archive/expanded-2026-12-29/pages/177.md): review distinct findings and record sources.
+- [ ] P-178 — [archive page](../archive/expanded-2026-12-29/pages/178.md): review distinct findings and record sources.
+- [ ] P-179 — [archive page](../archive/expanded-2026-12-29/pages/179.md): review distinct findings and record sources.
+- [ ] P-180 — [archive page](../archive/expanded-2026-12-29/pages/180.md): review distinct findings and record sources.
+- [ ] P-181 — [archive page](../archive/expanded-2026-12-29/pages/181.md): review distinct findings and record sources.
+- [ ] P-182 — [archive page](../archive/expanded-2026-12-29/pages/182.md): review distinct findings and record sources.
+- [ ] P-183 — [archive page](../archive/expanded-2026-12-29/pages/183.md): review distinct findings and record sources.
+- [ ] P-184 — [archive page](../archive/expanded-2026-12-29/pages/184.md): review distinct findings and record sources.
+- [ ] P-185 — [archive page](../archive/expanded-2026-12-29/pages/185.md): review distinct findings and record sources.
+- [ ] P-186 — [archive page](../archive/expanded-2026-12-29/pages/186.md): review distinct findings and record sources.
+- [ ] P-187 — [archive page](../archive/expanded-2026-12-29/pages/187.md): review distinct findings and record sources.
+- [ ] P-188 — [archive page](../archive/expanded-2026-12-29/pages/188.md): review distinct findings and record sources.
+- [ ] P-189 — [archive page](../archive/expanded-2026-12-29/pages/189.md): review distinct findings and record sources.
+- [ ] P-190 — [archive page](../archive/expanded-2026-12-29/pages/190.md): review distinct findings and record sources.
+- [ ] P-191 — [archive page](../archive/expanded-2026-12-29/pages/191.md): review distinct findings and record sources.
+- [ ] P-192 — [archive page](../archive/expanded-2026-12-29/pages/192.md): review distinct findings and record sources.
+- [ ] P-193 — [archive page](../archive/expanded-2026-12-29/pages/193.md): review distinct findings and record sources.
+- [ ] P-194 — [archive page](../archive/expanded-2026-12-29/pages/194.md): review distinct findings and record sources.
+- [ ] P-195 — [archive page](../archive/expanded-2026-12-29/pages/195.md): review distinct findings and record sources.
+- [ ] P-196 — [archive page](../archive/expanded-2026-12-29/pages/196.md): review distinct findings and record sources.
+- [ ] P-197 — [archive page](../archive/expanded-2026-12-29/pages/197.md): review distinct findings and record sources.
+- [ ] P-198 — [archive page](../archive/expanded-2026-12-29/pages/198.md): review distinct findings and record sources.
+- [ ] P-199 — [archive page](../archive/expanded-2026-12-29/pages/199.md): review distinct findings and record sources.
+- [ ] P-200 — [archive page](../archive/expanded-2026-12-29/pages/200.md): review distinct findings and record sources.
+- [ ] P-201 — [archive page](../archive/expanded-2026-12-29/pages/201.md): review distinct findings and record sources.
+- [ ] P-202 — [archive page](../archive/expanded-2026-12-29/pages/202.md): review distinct findings and record sources.
+- [ ] P-203 — [archive page](../archive/expanded-2026-12-29/pages/203.md): review distinct findings and record sources.
+- [ ] P-204 — [archive page](../archive/expanded-2026-12-29/pages/204.md): review distinct findings and record sources.
+- [ ] P-205 — [archive page](../archive/expanded-2026-12-29/pages/205.md): review distinct findings and record sources.
+- [ ] P-206 — [archive page](../archive/expanded-2026-12-29/pages/206.md): review distinct findings and record sources.
+- [ ] P-207 — [archive page](../archive/expanded-2026-12-29/pages/207.md): review distinct findings and record sources.
+- [ ] P-208 — [archive page](../archive/expanded-2026-12-29/pages/208.md): review distinct findings and record sources.
+- [ ] P-209 — [archive page](../archive/expanded-2026-12-29/pages/209.md): review distinct findings and record sources.
+- [ ] P-210 — [archive page](../archive/expanded-2026-12-29/pages/210.md): review distinct findings and record sources.
+- [ ] P-211 — [archive page](../archive/expanded-2026-12-29/pages/211.md): review distinct findings and record sources.
+- [ ] P-212 — [archive page](../archive/expanded-2026-12-29/pages/212.md): review distinct findings and record sources.
+- [ ] P-213 — [archive page](../archive/expanded-2026-12-29/pages/213.md): review distinct findings and record sources.
+- [ ] P-214 — [archive page](../archive/expanded-2026-12-29/pages/214.md): review distinct findings and record sources.
+- [ ] P-215 — [archive page](../archive/expanded-2026-12-29/pages/215.md): review distinct findings and record sources.
+- [ ] P-216 — [archive page](../archive/expanded-2026-12-29/pages/216.md): review distinct findings and record sources.
+- [ ] P-217 — [archive page](../archive/expanded-2026-12-29/pages/217.md): review distinct findings and record sources.
+- [ ] P-218 — [archive page](../archive/expanded-2026-12-29/pages/218.md): review distinct findings and record sources.
+- [ ] P-219 — [archive page](../archive/expanded-2026-12-29/pages/219.md): review distinct findings and record sources.
+- [ ] P-220 — [archive page](../archive/expanded-2026-12-29/pages/220.md): review distinct findings and record sources.
+- [ ] P-221 — [archive page](../archive/expanded-2026-12-29/pages/221.md): review distinct findings and record sources.
+- [ ] P-222 — [archive page](../archive/expanded-2026-12-29/pages/222.md): review distinct findings and record sources.
+- [ ] P-223 — [archive page](../archive/expanded-2026-12-29/pages/223.md): review distinct findings and record sources.
+- [ ] P-224 — [archive page](../archive/expanded-2026-12-29/pages/224.md): review distinct findings and record sources.
+- [ ] P-225 — [archive page](../archive/expanded-2026-12-29/pages/225.md): review distinct findings and record sources.
+- [ ] P-226 — [archive page](../archive/expanded-2026-12-29/pages/226.md): review distinct findings and record sources.
+- [ ] P-227 — [archive page](../archive/expanded-2026-12-29/pages/227.md): review distinct findings and record sources.
+- [ ] P-228 — [archive page](../archive/expanded-2026-12-29/pages/228.md): review distinct findings and record sources.
+- [ ] P-229 — [archive page](../archive/expanded-2026-12-29/pages/229.md): review distinct findings and record sources.
+- [ ] P-230 — [archive page](../archive/expanded-2026-12-29/pages/230.md): review distinct findings and record sources.
+- [ ] P-231 — [archive page](../archive/expanded-2026-12-29/pages/231.md): review distinct findings and record sources.
+- [ ] P-232 — [archive page](../archive/expanded-2026-12-29/pages/232.md): review distinct findings and record sources.
+- [ ] P-233 — [archive page](../archive/expanded-2026-12-29/pages/233.md): review distinct findings and record sources.
+- [ ] P-234 — [archive page](../archive/expanded-2026-12-29/pages/234.md): review distinct findings and record sources.
+- [ ] P-235 — [archive page](../archive/expanded-2026-12-29/pages/235.md): review distinct findings and record sources.
+- [ ] P-236 — [archive page](../archive/expanded-2026-12-29/pages/236.md): review distinct findings and record sources.
+- [ ] P-237 — [archive page](../archive/expanded-2026-12-29/pages/237.md): review distinct findings and record sources.
+- [ ] P-238 — [archive page](../archive/expanded-2026-12-29/pages/238.md): review distinct findings and record sources.
+- [ ] P-239 — [archive page](../archive/expanded-2026-12-29/pages/239.md): review distinct findings and record sources.
+- [ ] P-240 — [archive page](../archive/expanded-2026-12-29/pages/240.md): review distinct findings and record sources.
+- [ ] P-241 — [archive page](../archive/expanded-2026-12-29/pages/241.md): review distinct findings and record sources.
+- [ ] P-242 — [archive page](../archive/expanded-2026-12-29/pages/242.md): review distinct findings and record sources.
+- [ ] P-243 — [archive page](../archive/expanded-2026-12-29/pages/243.md): review distinct findings and record sources.
+- [ ] P-244 — [archive page](../archive/expanded-2026-12-29/pages/244.md): review distinct findings and record sources.
+- [ ] P-245 — [archive page](../archive/expanded-2026-12-29/pages/245.md): review distinct findings and record sources.
+- [ ] P-246 — [archive page](../archive/expanded-2026-12-29/pages/246.md): review distinct findings and record sources.
+- [ ] P-247 — [archive page](../archive/expanded-2026-12-29/pages/247.md): review distinct findings and record sources.
+- [ ] P-248 — [archive page](../archive/expanded-2026-12-29/pages/248.md): review distinct findings and record sources.
+- [ ] P-249 — [archive page](../archive/expanded-2026-12-29/pages/249.md): review distinct findings and record sources.
+- [ ] P-250 — [archive page](../archive/expanded-2026-12-29/pages/250.md): review distinct findings and record sources.
+- [ ] P-251 — [archive page](../archive/expanded-2026-12-29/pages/251.md): review distinct findings and record sources.
+- [ ] P-252 — [archive page](../archive/expanded-2026-12-29/pages/252.md): review distinct findings and record sources.
+- [ ] P-253 — [archive page](../archive/expanded-2026-12-29/pages/253.md): review distinct findings and record sources.
+- [ ] P-254 — [archive page](../archive/expanded-2026-12-29/pages/254.md): review distinct findings and record sources.
+- [ ] P-255 — [archive page](../archive/expanded-2026-12-29/pages/255.md): review distinct findings and record sources.
+- [ ] P-256 — [archive page](../archive/expanded-2026-12-29/pages/256.md): review distinct findings and record sources.
+- [ ] P-257 — [archive page](../archive/expanded-2026-12-29/pages/257.md): review distinct findings and record sources.
+- [ ] P-258 — [archive page](../archive/expanded-2026-12-29/pages/258.md): review distinct findings and record sources.
+- [ ] P-259 — [archive page](../archive/expanded-2026-12-29/pages/259.md): review distinct findings and record sources.
+- [ ] P-260 — [archive page](../archive/expanded-2026-12-29/pages/260.md): review distinct findings and record sources.
+- [ ] P-261 — [archive page](../archive/expanded-2026-12-29/pages/261.md): review distinct findings and record sources.
+- [ ] P-262 — [archive page](../archive/expanded-2026-12-29/pages/262.md): review distinct findings and record sources.
+- [ ] P-263 — [archive page](../archive/expanded-2026-12-29/pages/263.md): review distinct findings and record sources.
+- [ ] P-264 — [archive page](../archive/expanded-2026-12-29/pages/264.md): review distinct findings and record sources.
+- [ ] P-265 — [archive page](../archive/expanded-2026-12-29/pages/265.md): review distinct findings and record sources.
+- [ ] P-266 — [archive page](../archive/expanded-2026-12-29/pages/266.md): review distinct findings and record sources.
+- [ ] P-267 — [archive page](../archive/expanded-2026-12-29/pages/267.md): review distinct findings and record sources.
+- [ ] P-268 — [archive page](../archive/expanded-2026-12-29/pages/268.md): review distinct findings and record sources.
+- [ ] P-269 — [archive page](../archive/expanded-2026-12-29/pages/269.md): review distinct findings and record sources.
+- [ ] P-270 — [archive page](../archive/expanded-2026-12-29/pages/270.md): review distinct findings and record sources.
+- [ ] P-271 — [archive page](../archive/expanded-2026-12-29/pages/271.md): review distinct findings and record sources.
+- [ ] P-272 — [archive page](../archive/expanded-2026-12-29/pages/272.md): review distinct findings and record sources.
+- [ ] P-273 — [archive page](../archive/expanded-2026-12-29/pages/273.md): review distinct findings and record sources.
+- [ ] P-274 — [archive page](../archive/expanded-2026-12-29/pages/274.md): review distinct findings and record sources.
+- [ ] P-275 — [archive page](../archive/expanded-2026-12-29/pages/275.md): review distinct findings and record sources.
+- [ ] P-276 — [archive page](../archive/expanded-2026-12-29/pages/276.md): review distinct findings and record sources.
+- [ ] P-277 — [archive page](../archive/expanded-2026-12-29/pages/277.md): review distinct findings and record sources.
+- [ ] P-278 — [archive page](../archive/expanded-2026-12-29/pages/278.md): review distinct findings and record sources.
+- [ ] P-279 — [archive page](../archive/expanded-2026-12-29/pages/279.md): review distinct findings and record sources.
+- [ ] P-280 — [archive page](../archive/expanded-2026-12-29/pages/280.md): review distinct findings and record sources.
+- [ ] P-281 — [archive page](../archive/expanded-2026-12-29/pages/281.md): review distinct findings and record sources.
+- [ ] P-282 — [archive page](../archive/expanded-2026-12-29/pages/282.md): review distinct findings and record sources.
+- [ ] P-283 — [archive page](../archive/expanded-2026-12-29/pages/283.md): review distinct findings and record sources.
+- [ ] P-284 — [archive page](../archive/expanded-2026-12-29/pages/284.md): review distinct findings and record sources.
+- [ ] P-285 — [archive page](../archive/expanded-2026-12-29/pages/285.md): review distinct findings and record sources.
+
+## Calculator reviews
+
+- [ ] C-15 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/015.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-19 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/019.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-63 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/063.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-67 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/067.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-85 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/085.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-119 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/119.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-121 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/121.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-139 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/139.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-148 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/148.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-159 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/159.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-175 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/175.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-224 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/224.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+- [ ] C-259 — Inspect the corresponding [archive page](../archive/expanded-2026-12-29/pages/259.md) for applicable formulas. Record assumptions and compare predictions with measurements. | PENDING
+
+## GPU component research
+
+See the [GPU component map](GPU-COMPONENTS.md).
+
+- [ ] G-001 — Compute units | Map inference stages to device execution and compare stage timings. | PENDING
+- [ ] G-002 — Tensor acceleration | Compare supported precision and operators against output quality and latency. | PENDING
+- [ ] G-003 — Device memory | Compare model and buffer usage with the device memory budget. | PENDING
+- [ ] G-004 — Memory bandwidth | Measure bytes transferred and transfer time. | PENDING
+- [ ] G-005 — Copy and compute overlap | Measure elapsed time and synchronization on the target backend. | PENDING
+- [ ] G-006 — Capture surfaces | Count copies and measure frame age across capture and inference. | PENDING
+- [ ] G-007 — Shared memory | Measure task latency and memory pressure on integrated graphics. | PENDING
+- [ ] G-008 — Execution providers | Inspect actual model placement and fallback. | PENDING
+- [ ] G-009 — Model residency | Compare cold and warm latency against memory use. | PENDING
+- [ ] G-010 — Concurrent workloads | Measure interface and speech responsiveness under matched inference load. | PENDING
+
+## Supplemental findings
+
+- [ ] R-001 — Located screen text | IN-PROGRESS · Coordinate fixture passed; live OCR evaluation remains open.
+- [ ] R-002 — Partial-turn preparation | IN-PROGRESS · Prediction invalidation fixtures passed; live latency remains open.
+- [ ] R-003 — Decode speed reporting | IN-PROGRESS · Synthetic timing parsing passed; real throughput remains open.
+- [ ] R-004 — Local model adaptation | IN-PROGRESS · Dataset validation passed; training remains open.

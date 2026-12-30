@@ -2,7 +2,7 @@
 
 **Revalidate the active tab, document and intended editable field before each mutation. Check the requested result in that document after submission.**
 
-Astra · Browser targeting · EXPERIMENTALLY TESTED  
+Browser targeting · EXPERIMENTALLY TESTED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#7](https://github.com/Drewlized/Godview/pull/7) · [#12](https://github.com/Drewlized/Godview/pull/12) · [#15](https://github.com/Drewlized/Godview/pull/15) · [#16](https://github.com/Drewlized/Godview/pull/16) · [#17](https://github.com/Drewlized/Godview/pull/17) · [#18](https://github.com/Drewlized/Godview/pull/18) · [#19](https://github.com/Drewlized/Godview/pull/19) · P0-09 · P0-10
 
 ## Diagnosis

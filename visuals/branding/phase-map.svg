@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" role="img" aria-label="Four phases from research recovery through integrated optimization">
+  <title>GODVIEW engineering phases</title>
+  <defs>
+    <linearGradient id="back" x2="1" y2="1"><stop stop-color="#091425"/><stop offset="1" stop-color="#201536"/></linearGradient>
+    <linearGradient id="line"><stop stop-color="#4edeea"/><stop offset="1" stop-color="#ba9cff"/></linearGradient>
+  </defs>
+  <rect width="960" height="220" rx="22" fill="url(#back)"/>
+  <path d="M76 68H884" stroke="url(#line)" stroke-width="3" opacity=".65"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <g fill="#142139" stroke="#394867">
+      <rect x="16" y="20" width="220" height="180" rx="17"/>
+      <rect x="252" y="20" width="220" height="180" rx="17"/>
+      <rect x="488" y="20" width="220" height="180" rx="17"/>
+      <rect x="724" y="20" width="220" height="180" rx="17"/>
+    </g>
+    <g fill="#223451" stroke="url(#line)" stroke-width="2">
+      <circle cx="52" cy="58" r="21"/><circle cx="288" cy="58" r="21"/>
+      <circle cx="524" cy="58" r="21"/><circle cx="760" cy="58" r="21"/>
+    </g>
+    <g fill="#d6f6ff" font-size="15" font-weight="700" text-anchor="middle">
+      <text x="52" y="63">01</text><text x="288" y="63">02</text><text x="524" y="63">03</text><text x="760" y="63">04</text>
+    </g>
+    <g fill="#f1f5ff" font-size="19" font-weight="700">
+      <text x="32" y="111">Research</text><text x="268" y="111">Technical review</text>
+      <text x="504" y="111">Implementation</text><text x="740" y="111">Optimization</text>
+    </g>
+    <g fill="#b7c6df" font-size="14">
+      <text x="32" y="139">Recover and index sources</text><text x="268" y="139">Select and adapt findings</text>
+      <text x="504" y="139">Verify application changes</text><text x="740" y="139">Measure integrated results</text>
+    </g>
+    <g fill="url(#line)"><rect x="32" y="169" width="58" height="3" rx="1"/><rect x="268" y="169" width="58" height="3" rx="1"/><rect x="504" y="169" width="58" height="3" rx="1"/><rect x="740" y="169" width="58" height="3" rx="1"/></g>
+  </g>
+</svg>

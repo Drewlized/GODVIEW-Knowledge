@@ -1,4 +1,7 @@
-# Status
-Phase 01 active; Phase 02 blocked. Architectural research covers hardware, Windows, vision, robotics, speech, models, learning, optimization, prompts, safety and reliability. Source reconciliation, licensing, model comparisons and repository-specific benchmarks outstanding. The [expanded print](archive/expanded-2026-12-29/README.md) recovers previously missing replies. Original message metadata and interactive sources remain unverified. No lossless completion claim.
+# Research status
 
-[Phase 01 checklist and backup results](archive/reconciliation/README.md) · Original technique descriptions and independent review pending.
+The [Phase 01 gap register](archive/reconciliation/PHASE-01-GAPS.md) tracks preservation of original material. The [phase dashboard](PHASES.md) tracks work from research through integrated measurements.
+
+The 285-page print is searchable. Native conversation metadata, some original technique descriptions and interactive sources remain unverified. New research is labeled separately from recovered material.
+
+Use the [execution ledger](engineering/RESEARCH-EXECUTION-LEDGER.md) for individual findings and [run evidence](evidence/RUNS.md) for measured results.

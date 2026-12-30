@@ -2,7 +2,7 @@
 
 **Separate acoustic errors from rejected commands. The historical Parakeet job failed even though the speech job passed. Its per-input cause is unverified.**
 
-Luna · Speech recognition · EXPERIMENTALLY TESTED  
+Speech recognition · EXPERIMENTALLY TESTED
 Checked 2026-12-29 · [0.36.0-preview.1 · .NET 10 Windows x64 · 891f4d30](https://github.com/Drewlized/Godview/blob/891f4d30df01198ff995c2a65cba5cbddb1741d6/src/DrewOrbit.csproj) · [#4](https://github.com/Drewlized/Godview/pull/4) · [#13](https://github.com/Drewlized/Godview/pull/13) · P0-02
 
 ## Diagnosis

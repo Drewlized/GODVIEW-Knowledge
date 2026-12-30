@@ -1,0 +1,4 @@
+{"id":"v01","group":"inactive-toggle","messages":[{"role":"user","content":"The Notifications toggle is off. What is its current state?"},{"role":"assistant","content":"Notifications is off."}]}
+{"id":"v02","group":"overlapping-menu","messages":[{"role":"user","content":"A menu overlaps a row. The requested item is beneath the menu. What should happen next?"},{"role":"assistant","content":"Dismiss the menu if appropriate and check the row again."}]}
+{"id":"v03","group":"similar-numbers","messages":[{"role":"user","content":"The visible list contains 14 and 41. The user asks for 41. Is 14 a match?"},{"role":"assistant","content":"No. The matching value is 41."}]}
+{"id":"v04","group":"unreadable-text","messages":[{"role":"user","content":"The text under the icon is too blurry to read. What does it say?"},{"role":"assistant","content":"The text is unreadable in the current view. Use a clearer view before identifying it."}]}

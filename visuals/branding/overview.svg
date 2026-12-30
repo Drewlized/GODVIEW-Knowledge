@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-label="GODVIEW Knowledge at a glance">
+ <title>GODVIEW Knowledge at a glance</title>
+ <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1224"/><stop offset="1" stop-color="#11152c"/></linearGradient>
+ <linearGradient id="iconbg" x2="1" y2="1"><stop stop-color="#668bff" stop-opacity=".30"/><stop offset="1" stop-color="#c09cff" stop-opacity=".12"/></linearGradient></defs>
+ <rect width="960" height="180" rx="18" fill="url(#bg)"/>
+ <g font-family="Segoe UI,Arial,sans-serif"><g transform="translate(18 18)">
+   <rect width="292" height="144" rx="16" fill="#131d34" stroke="#33435e"/>
+   <rect x="16" y="16" width="48" height="48" rx="12" fill="url(#iconbg)"/>
+   <g transform="translate(23 23) scale(.81)" fill="none" stroke="#c09cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c-5-4-11-5-17-4v26c7-1 12 1 17 5 5-4 10-6 17-5V6c-6-1-12 0-17 4zm0 0v27M9 13l7 2m-7 5 7 2m10-7 7-2m-7 9 7-2"/></g>
+   <text x="268" y="34" text-anchor="end" fill="#c09cff" font-size="12" font-weight="600">01</text>
+   <text x="16" y="94" fill="#f0f5ff" font-size="22" font-weight="700">Source archive</text>
+   <text x="16" y="119" fill="#b8c6de" font-size="14">Preserve research and references.</text>
+  </g><g transform="translate(334 18)">
+   <rect width="292" height="144" rx="16" fill="#131d34" stroke="#33435e"/>
+   <rect x="16" y="16" width="48" height="48" rx="12" fill="url(#iconbg)"/>
+   <g transform="translate(23 23) scale(.81)" fill="none" stroke="#c09cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="11"/><path d="m25 25 12 12M11 17h12m-6-6v12"/></g>
+   <text x="268" y="34" text-anchor="end" fill="#c09cff" font-size="12" font-weight="600">02</text>
+   <text x="16" y="94" fill="#f0f5ff" font-size="22" font-weight="700">Topic indexes</text>
+   <text x="16" y="119" fill="#b8c6de" font-size="14">Find techniques, symbols and tasks.</text>
+  </g><g transform="translate(650 18)">
+   <rect width="292" height="144" rx="16" fill="#131d34" stroke="#33435e"/>
+   <rect x="16" y="16" width="48" height="48" rx="12" fill="url(#iconbg)"/>
+   <g transform="translate(23 23) scale(.81)" fill="none" stroke="#c09cff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v32h33M12 29l8-10 7 5 10-15"/><circle cx="20" cy="19" r="2"/><circle cx="27" cy="24" r="2"/></g>
+   <text x="268" y="34" text-anchor="end" fill="#c09cff" font-size="12" font-weight="600">03</text>
+   <text x="16" y="94" fill="#f0f5ff" font-size="22" font-weight="700">Evidence</text>
+   <text x="16" y="119" fill="#b8c6de" font-size="14">Track experiments and checkpoints.</text>
+  </g></g></svg>
