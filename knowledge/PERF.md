@@ -24,3 +24,7 @@ Alternate baseline and candidate. Use the same hardware, driver, power policy, m
 [Runs and boundaries](../evidence/RUNS.md) · [Reproduction](../engineering/RECIPES.md) · [Dispatcher · WPF fundamentals](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/advanced/threading-model?view=netdesktop-7.0) · [Figure 25](../archive/expanded-2026-12-29/figures/01-25.md)
 
 Related · [INFER](INFER.md) · [SCROLL](SCROLL.md) · [AUDIO](AUDIO.md)
+
+## Windows motion preferences
+
+[9588045d451a780f6d56f60f5a151d7002e10a73](https://github.com/Drewlized/Godview/commit/9588045d451a780f6d56f60f5a151d7002e10a73) adds a saved option to follow Windows animation settings. With client-area animations disabled, the orb holds its phase and redraws on state changes, while edge and label motion is reduced. [Microsoft's property](https://learn.microsoft.com/en-us/dotnet/api/system.windows.systemparameters.clientareaanimation?view=windowsdesktop-10.0) and [change event](https://learn.microsoft.com/en-us/dotnet/api/system.windows.systemparameters.staticpropertychanged?view=windowsdesktop-10.0) provide the platform signals. The Windows offline suite passed 243 checks and the published settings UI test passed save and restart. Test live OS changes and rendering on physical displays before closing P0-18.
