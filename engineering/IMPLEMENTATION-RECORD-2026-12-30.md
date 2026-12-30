@@ -219,3 +219,38 @@ At [eaaaa98](https://github.com/Drewlized/Godview/commit/eaaaa980726e380bd58a6e7
 [Windows trial 4](https://github.com/Drewlized/Godview/actions/runs/52797150864) passed on actual WinForms and WPF controls under a disposable standard account. Each framework blocked cancellation, motion and coverage with zero decoy hits. Each activated one restored button and one checkbox. The OS cursor remained unchanged. The pointer feedback callback was controlled, so this cannot establish rendered hotspot accuracy. Next repeat with a competing physical pointer and a cross-monitor target at differing scales.
 
 [Application evidence and commands](https://github.com/Drewlized/Godview/blob/70dcc4fb8c59fc83dbef56114087292cf39e7dc8/docs/verification/endpoint-and-pointer.md) cover these trials. The associated roadmap retains partial status. The two corpora generated for the model comparison have different aggregate hashes. Pair current and alternative recognizers within the same run.
+
+### Negation in paired recordings
+
+[Comparison 2](https://github.com/Drewlized/Godview/actions/runs/52793108337/job/163419564450) at [591d63d](https://github.com/Drewlized/Godview/commit/591d63dc83117aa876854dcf2c2b31c410a113cb) paired each streaming reading by clip index with a raw Parakeet pass. The final decoder ran once per clip. “Recovered” means a marker returned. “Exact” additionally requires the normalized word sequence to match the reference.
+
+| Stream | Set | Marked references | Stream lost | Recovered | Exact | Both lost | Only final lost |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Zipformer | LibriSpeech | 26 | 0 | 0 | 0 | 0 | 0 |
+| Zipformer | Clean | 30 | 8 | 3 | 3 | 5 | 1 |
+| Zipformer | Babble | 30 | 11 | 8 | 6 | 3 | 1 |
+| Nemotron | LibriSpeech | 26 | 0 | 0 | 0 | 0 | 0 |
+| Nemotron | Clean | 30 | 9 | 3 | 3 | 6 | 0 |
+| Nemotron | Babble | 30 | 12 | 8 | 6 | 4 | 0 |
+
+For Zipformer, Parakeet restored a marker in 11 of 19 synthetic misses. Only nine matched the full normalized reference. The eight shared losses include an unknown mix of requests and corrections. The metric counts “no”, “not” and “never” after normalization, including “no the blue button”. Shared loss does not establish agreement on a positive command. No command was dispatched in this comparison. Next replay the paired clips through actual routing with a recording executor and classify refusal, clarification, correct action and wrong action separately.
+
+### Repeated endpoint CPU comparison
+
+[Replay 4](https://github.com/Drewlized/Godview/actions/runs/52797364214/job/163425828870) at [e3930ce](https://github.com/Drewlized/Godview/commit/e3930cea94d98c31ed4597e3c6c5ea626f6fb3e2) ran the same 36 files in five fresh processes on one AMD EPYC 9V74 VM reporting two cores and four logical processors. Each pass canceled all 12 requests and none of 24 controls.
+
+| Threads | Warm success p95 (ms) | Batch wall (ms) | Process CPU (ms) | Peak working set (MiB) |
+|---:|---:|---:|---:|---:|
+| 5 | 855.6 | 29,276 | 112,688 | 914.4 |
+| 2 (production) | 536.9 | 16,078 | 61,016 | 913.6 |
+| 1 | 628.7 | 19,480 | 69,297 | 911.6 |
+| 2 (production) | 590.6 | 18,778 | 61,891 | 910.9 |
+| 5 | 1,097.7 | 28,498 | 110,703 | 911.4 |
+
+Both production passes used less process CPU and had lower p95 than either five-thread reference in this run. Neither reached 500 ms. This times a synthetic blank streaming endpoint through return, excluding audio capture and physical input quiescence. The sample size and host variation preclude a general latency claim.
+
+### Foreground capture and pointer history
+
+[0134477](https://github.com/Drewlized/Godview/commit/0134477abdc61e3f8de8822481b6f72249a75c25) moved window sampling from the 240 ms UI clock onto the selected 5–10 fps loop. LiveCapture.DelayMs accounts for setup and skips catch-up after overruns. WindowStats reports attempts, busy ticks, published frames and maximum age. [75b9204](https://github.com/Drewlized/Godview/commit/75b92043d8d96075619d327b4c15c766e26f10b6) changed VisualMemory.Push to thin dense intervals within twelve frames. [Windows 244](https://github.com/Drewlized/Godview/actions/runs/52798723328) passed 425 checks including five-second pointer coverage and title changes at each integer rate from 5 through 10.
+
+The [Windows capture trial](https://github.com/Drewlized/Godview/actions/runs/52838354315/job/163565330304) at [d02a7f3](https://github.com/Drewlized/Godview/commit/d02a7f3f1f401ced77a7e8506d88393059a54a1e) ran VirtualPointerTest.MeasureWindow on small real windows. Both rejected pre-move frames and recovered. At targets of 5 and 10 fps, WinForms delivered 4.96 and 9.65 fps with p95 ages of 78 and 63 ms. WPF delivered 4.96 and 9.78 fps with p95 ages of 47 and 62 ms. These were separate three-second serial capture loops. Test concurrent listening, full-size windows and changing display layouts before asserting live performance.
