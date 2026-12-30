@@ -44,3 +44,5 @@ Prioritize simultaneous listening, speech, desktop context, general conversation
 [Live gate allocations and transducer comparison](../evidence/RUNS.md#live-gate-allocations-and-transducer-comparison) records beam search results and listener memory use.
 
 [Speech-time visual history](../evidence/RUNS.md#speech-time-visual-history) covers delayed pointer references during animation.
+
+[Display sample consistency](../evidence/RUNS.md#display-sample-consistency) covers capture skew, OCR reuse and panel lifetime.
