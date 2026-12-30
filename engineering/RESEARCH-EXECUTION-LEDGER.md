@@ -91,11 +91,11 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-083 — Incremental decoding | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Feed caches gap classification by hypothesis and copies only the final 32k samples for partial speaker checks.
 - [ ] T-084 — Voice activity detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Speech avoids a repeated negative VAD pass at the identical PCM cursor. Native accuracy not measured.
 - [ ] T-085 — Adaptive endpointing | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [0c20899](recall-routing.md) Incomplete turn gap survives the former one-second timeout. Boundary fixture passed.
-- [ ] T-086 — Full-duplex interaction | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-087 — Barge-in detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-088 — Streaming neural synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-086 — Full-duplex interaction | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [3b65253](conversation-continuity.md) MicrophoneFilter skips impossible prehistory and keeps partially overlapped echo candidates. Synthetic post-gap levels 0.00000 and 0.10561.
+- [ ] T-087 — Barge-in detection | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [3b65253](conversation-continuity.md) HushPlayback recognizes trailing please and pause speaking. Noncontiguous echo words no longer block hold on.
+- [ ] T-088 — Streaming neural synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [cfc8906](conversation-continuity.md) SpeechTurn and Voice share sentence boundaries. Late PCM cancellation and multilingual boundary checks passed.
 - [ ] T-089 — Phoneme-aware synthesis | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
-- [ ] T-090 — Timestamp alignment | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | OPEN
+- [ ] T-090 — Timestamp alignment | ASR | Streaming.Feed | Measure onset/endpoint latency, accuracy, continuity and interruption | IN-PROGRESS [3b65253](conversation-continuity.md) PlaybackReference retires stale positions across a full 640 ms callback gap. Contiguous packets and clear cases passed.
 - [ ] T-091 — Kernel fusion | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
 - [ ] T-092 — CUDA graphs | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
 - [ ] T-093 — Tensor-core acceleration | PERF | Brain.Complete | Profile accelerator kernels and transfers before backend changes | OPEN
@@ -147,7 +147,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-139 — Contrastive learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
 - [ ] T-140 — Continual learning | ASR | Voice.Decode | Offline training research only; consented or synthetic datasets, frozen holdout | OPEN
 - [ ] T-141 — Verifier-guided generation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
-- [ ] T-142 — Self-consistency | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
+- [ ] T-142 — Self-consistency | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | IN-PROGRESS [1493cba](conversation-continuity.md) Streaming and final number conflicts ask for clarification. Overlay freshness and stop controls passed. Planner sampling still open.
 - [ ] T-143 — Process supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-144 — Outcome supervision | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
 - [ ] T-145 — Test-time computation | TURN | Live.Understand | Compare verifier and planner quality with bounded compute | OPEN
