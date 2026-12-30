@@ -32,3 +32,5 @@ For stop ending a conversation, stale pointer answers or overlapping capture aft
 Prioritize simultaneous listening, speech, desktop context, general conversation and verified application effects. Avoid optimizing isolated tokens at the expense of that experience. Focused tests and milestone verification have resumed. Keep unverified candidates separate from the active build.
 
 [Playback question freshness](../evidence/RUNS.md#playback-question-freshness) covers missed audio and question scheduling.
+
+[Motion tracking and W02](../evidence/RUNS.md#three-frame-motion-and-audio-gate) covers ambiguous motion, missing speech frames and microphone contention.

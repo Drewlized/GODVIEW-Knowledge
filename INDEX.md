@@ -20,3 +20,5 @@
 | [PERF](knowledge/PERF.md) | Astra | Profile latency without losing accuracy | PROPOSED |
 
 [Computer audio and stale caption answers](evidence/RUNS.md#playback-question-freshness)
+
+[Three-frame motion estimation](evidence/RUNS.md#three-frame-motion-and-audio-gate)
