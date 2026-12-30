@@ -180,7 +180,7 @@ See the [implementation record](IMPLEMENTATION-RECORD-2026-12-30.md) for the cur
 - [ ] T-170 — Application-level flow control | PENDING
 - [ ] T-171 — Semantic entropy | PENDING
 - [ ] T-172 — Conformal prediction | PENDING
-- [ ] T-173 — Selective prediction | IN-PROGRESS · [Desktop.MatchGuide](https://github.com/Drewlized/Godview/commit/24200011bbca1e7ee8e81259c6fdffcae7250380) abstains on tied controls even with history. Six substitute-scorer decisions passed. Test duplicate labels with a real UI Automation tree and measure hit and abstention rates. [DirectClick directional ties](IMPLEMENTATION-RECORD-2026-12-30.md#speech-disagreement-and-directional-targeting) are also under test. No calibrated confidence claim.
+- [ ] T-173 — Selective prediction | IN-PROGRESS · [Desktop.MatchGuide](https://github.com/Drewlized/Godview/commit/24200011bbca1e7ee8e81259c6fdffcae7250380) abstains on tied controls even with history. Six substitute-scorer decisions passed. Test duplicate labels with a real UI Automation tree and measure hit and abstention rates. [DirectClick directional ties](IMPLEMENTATION-RECORD-2026-12-30.md#speech-disagreement-and-directional-targeting) are also under test. No calibrated confidence claim. [ActivateCard.Recheck](https://github.com/Drewlized/Godview/commit/276a3f94a57bb6f72f145bce2eee6a04de4ba91f) compares titles and thumbnail rectangles again before activation. Six source checks only. In disposable Chrome retain URL and link identity while moving a thumbnail or renaming a card. Require no dispatch on drift and verified navigation on a stable control. [Application evidence](https://github.com/Drewlized/Godview/blob/2a7db53cff24e5a950a29cb2a0a77133dbdd47a5/docs/roadmap-evidence.json).
 - [ ] T-174 — Out-of-distribution detection | PENDING
 - [ ] T-175 — Confidence calibration | PENDING
 - [ ] T-176 — Circuit breakers | PENDING
@@ -530,7 +530,7 @@ See the [GPU component map](GPU-COMPONENTS.md).
 
 ## Supplemental findings
 
-- [ ] R-001 — Located screen text | IN-PROGRESS · Coordinate fixture passed; live OCR evaluation remains open.
+- [ ] R-001 — Located screen text | IN-PROGRESS · Coordinate fixture passed; live OCR evaluation remains open. [Clock parsing](https://github.com/Drewlized/Godview/commit/83b1848e4e6df854edbd2a5b98c9f89fdf53a60c) rejects fractional, double-colon and selected Unicode separators in card labels and clarification decisions. A JavaScript reproduction passed nine rejection and seven control cases. Run the [offline C# assertions](https://github.com/Drewlized/Godview/commit/07e0352cfeaa608437f603e78d862c279e184c19) on Windows and evaluate real OCR crops.
 - [ ] R-002 — Partial-turn preparation | IN-PROGRESS · [Recognizer disagreement](IMPLEMENTATION-RECORD-2026-12-30.md#speech-disagreement-and-directional-targeting) extends prediction invalidation. [Final turn guards](IMPLEMENTATION-RECORD-2026-12-30.md#negative-commands-and-audio-intent--2026-12-30) require live interruption and latency trials.
 - [ ] R-003 — Decode speed reporting | IN-PROGRESS · Synthetic timing parsing passed; real throughput remains open.
 - [ ] R-004 — Local model adaptation | IN-PROGRESS · Dataset validation passed; training remains open.
