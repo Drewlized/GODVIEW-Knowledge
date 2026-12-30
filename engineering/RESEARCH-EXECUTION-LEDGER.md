@@ -69,7 +69,7 @@ Allowed outcomes: VERIFIED-IN-PRODUCTION, ALREADY-PRESENT-VERIFIED, REJECTED-WIT
 - [ ] T-061 — World models | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
 - [ ] T-062 — Latent dynamics models | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
 - [ ] T-063 — Counterfactual simulation | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
-- [ ] T-064 — Predictive coding | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
+- [ ] T-064 — Predictive coding | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | IN-PROGRESS a75071b63999d52480e32ed1600f0d551e0e9667 Windows Release Live.InvalidateView resets LivePlanner on observed focus transitions. Previously the same HWND and history could match after switching back. Verify.cs 231 checks passed including rejection after return and reuse without transition. Pending forecasts only. Next check in-flight inference after Take.
 - [ ] T-065 — Active inference | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
 - [ ] T-066 — Monte Carlo tree search | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
 - [ ] T-067 — Beam search planning | TURN | Live.Understand | Evaluate planning on disposable fixtures; predictions are not observations | OPEN
