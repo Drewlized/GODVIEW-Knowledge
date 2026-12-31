@@ -62,3 +62,36 @@ On the five original gaps Zipformer covered 301, 302 and 307. Padding covered 30
 ### Next measurement
 
 Replay held-out speakers and overlapping speech on the chosen microphone and virtual cable separately. Include the two cases no original reader resolved even with padding, 293 and 319. Record cue-to-last-input and cue-to-silence, missed interruptions, false cancellations and recovery after a changed target. Repeat pointer questions on mixed-DPI monitors during a cold model load. No integrated score awarded.
+
+## Canceling pending provider requests
+
+[006f15b481173bbcb11662692e038661c879bfd9](https://github.com/Drewlized/Godview/commit/006f15b481173bbcb11662692e038661c879bfd9) extends the earlier provider selection checks. Brain.Generate links the caller and selection lifetimes before model admission. Brain.Use swaps choices, and ProviderChoice.Retire closes admission and awaits [CancelAsync](https://learn.microsoft.com/en-us/dotnet/api/system.threading.cancellationtokensource.cancelasync?view=net-10.0) before disposal. This avoids waiting for a cold model simply to reject a superseded question. The existing selection checks also protect result delivery. Popup.ShowTimeout distinguishes a changed provider from a timeout.
+
+[Targeting 97](https://github.com/Drewlized/Godview/actions/runs/52984988804/job/164053177024) and [Windows 291](https://github.com/Drewlized/Godview/actions/runs/52984988841/job/164053177265) each passed 569 offline checks. [Inference 63](https://github.com/Drewlized/Godview/actions/runs/52984988752/job/164053176390) reported 43 P0-16 checks, 46 message and timing checks, three percentile checks and 34 passing load tests.
+
+For the provider switch and the switch back to the original choice, client cancellation took 0.86 and 0.19 ms in Targeting, then 1.42 and 0.30 ms in Windows validation. The simulated HTTP request stalled before headers canceled in 5.69 and 15.79 ms respectively. Each value is one elapsed time from the first switch to observation of cancellation on the test dispatcher.
+
+See [fixture design and reproduction](https://github.com/Drewlized/Godview/blob/7c06b0f0ce6eb2dec6f80eb4df3a84451a61b126/docs/verification/interruptions-and-pointed-questions.md#cancel-pending-provider-work). The HTTP handler is synthetic. A client cancellation does not establish when remote computation ended. No integrated score changes. Next interrupt an actual stream after one spoken sentence, measure stale audio and caption delivery and verify a fresh request works on the newly selected model. Keep physical speech trials and mixed-DPI checks open.
+
+### Windows speech playback during cancellation
+
+[b56c62c6dedc6f45f6c87922863ba75c592effcc](https://github.com/Drewlized/Godview/commit/b56c62c6dedc6f45f6c87922863ba75c592effcc) changes Voice.Metered.Read to recheck playback after the meter callback, clear retired samples and return zero before logging those samples as played. Popup.Verify routes Windows system synthesis to a silent player and cancels with an open continuation. [Test scope and procedure](https://github.com/Drewlized/Godview/blob/7c06b0f0ce6eb2dec6f80eb4df3a84451a61b126/docs/verification/interruptions-and-pointed-questions.md#speech-output-interrupted-during-a-read).
+
+[Targeting 98](https://github.com/Drewlized/Godview/actions/runs/52985625108/job/164055299170) and [Windows 292](https://github.com/Drewlized/Godview/actions/runs/52985625110/job/164055299952) each passed 572 offline checks including all three playback assertions. The Chrome jobs recorded eight correct selections, 19 abstentions and zero wrong or unverified selections.
+
+The two cancellation-to-completion samples were 2.54 ms and 2.09 ms respectively. Both interrupted reads returned zero bytes with no remaining nonzero samples. Both subsequent replies played to completion in the silent sink.
+
+These are client cancellation samples under synthetic playback. Test the selected microphone and virtual cable separately during audible output. Record time from the spoken stop to the end of audio and to the last input. Include held-out variants of 293 and 319. Do not count callback measurements toward the integrated score.
+
+### Paired idle intervals
+
+[7c06b0f0ce6eb2dec6f80eb4df3a84451a61b126](https://github.com/Drewlized/Godview/commit/7c06b0f0ce6eb2dec6f80eb4df3a84451a61b126) adds a second three-second process sample to tests/lead/StartupPreview.ps1. It also checks Markdown section references in tools/roadmap.cjs. All 141 evidence file and section links resolved locally. The validator rejected mutations of all 35 section links present before these additions. [Roadmap 94](https://github.com/Drewlized/Godview/actions/runs/52986193336) passed.
+
+Each row comes from three tray launches with clean exits on a disposable four-logical-processor Windows host. CPU is shown in launch order. Tray readiness and working set are medians. All twelve sample durations, CPU percentages, private bytes and working sets were checked against the job logs.
+
+| Windows 293 | Tray ms | CPU % first | CPU % second | Working set MiB |
+|---|---:|---|---|---:|
+| [Candidate](https://github.com/Drewlized/Godview/actions/runs/52986193397/job/164057226534) | 710.72 | 1.82, 1.168, 1.302 | 0, 0.13, 0.26 | 139.08 → 139.09 |
+| [Baseline](https://github.com/Drewlized/Godview/actions/runs/52986193397/job/164057226837) | 1054.51 | 3.772, 0, 0 | 0, 0, 0 | 124.03 → 123.98 |
+
+On the candidate the normalized median CPU reading fell from 1.302% to 0.130% between samples, with a lower second reading on all three launches. This suggests early activity subsided in this run. The fixed reference was `a20618e17af29a633843891186ec13dbfaa568f2`. Within one launch, both samples use the same process. Across jobs the hosts differ. Shutdown now starts after both intervals. [Earlier single intervals](https://github.com/Drewlized/Godview/blob/7c06b0f0ce6eb2dec6f80eb4df3a84451a61b126/docs/verification/interruptions-and-pointed-questions.md#startup-and-shutdown-observations) used a shorter delay. No listening, GPU inference or decode rate was measured. Next alternate builds on one host and trace process CPU while idle and during the first real request.
