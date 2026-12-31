@@ -26,3 +26,19 @@
 ### Next action
 
 Use the selected microphone and VB-Cable separately to interrupt a queued click as its control changes. Record cue-to-last-input time, audio cessation, activation count, abstention and fresh-command recovery on mixed-DPI displays. Repeat with a benign media request. Collect at least 20 integrated trials per scorecard dimension. No acceptance boxes changed.
+
+## Focus changes and blank endpoints
+
+### Action primitives
+
+[3f9c194ef26ed91d8fac44d2aea503483add40f9](https://github.com/Drewlized/Godview/commit/3f9c194ef26ed91d8fac44d2aea503483add40f9) checks focus and draft contents after application callbacks. Desktop.Execute and InsertFocused now use both UI Automation identity and [Windows thread focus](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getguithreadinfo). Native handles alone cannot separate WPF fields in one window. A focus switch after validation is still possible.
+
+[Windows pointer 18](https://github.com/Drewlized/Godview/actions/runs/52935040957) blocked redirected input twice per window, preserved the user's draft, canceled a write and delivered exactly the expected text on retry in both frameworks. [Reproduction and limits](https://github.com/Drewlized/Godview/blob/83572ee47f16a716bc2dc6cfcee69277e42bcd1b/docs/verification/controls-and-retries.md#keyboard-focus-at-dispatch) include Windows 281 and Chrome and Explorer tab runs. Next use a temporary Windows 11 Notepad document to test the RichEditD2DPT route and selection changes.
+
+### Barge-in and fault injection
+
+[d6fcf4cfd6a7161d59c6c773281f25056dfaab63](https://github.com/Drewlized/Godview/commit/d6fcf4cfd6a7161d59c6c773281f25056dfaab63) shares explicit verbs from StopRequest.Whole with Popup.OnWords. Twelve noisy revisions kept input blocked and canceled before queue advance. Seven non-interruptions stayed outside the grammar. Windows callback times omit recognition and native completion.
+
+[a641949b3beef29e1a81282798abdfe515e9a499](https://github.com/Drewlized/Godview/commit/a641949b3beef29e1a81282798abdfe515e9a499) tests CheckSpeaker on paired final readings. Twelve of 17 empty Nemotron readings led to cancellation in text replay with the independent final, including three “Wait stop.” readings. The remaining five left work running. None added a new action. The tests used zeroed sample buffers, bypassed the speaker filter and measured no microphone latency. On clips 301, 302 and 307 Zipformer heard STOP. Neither alternative supplied a clear interruption for clips 293 and 315. Pair those five with new negative controls before evaluating any fallback decoder. See the [test method and missing cases](https://github.com/Drewlized/Godview/blob/83572ee47f16a716bc2dc6cfcee69277e42bcd1b/docs/verification/controls-and-retries.md#task-verbs-and-blank-endpoints). The [offline analyzer](https://github.com/Drewlized/Godview/blob/83572ee47f16a716bc2dc6cfcee69277e42bcd1b/tools/paired-speech.cjs) checks duration consistency and lists the paired interruption gaps separately. A final transcript match alone gives no action credit.
+
+Next measure these phrases on held-out speech with output active, comparing the named physical input and virtual cable at fixed gain. Retain missed stops in the denominator and measure from cue to last input and audio. Scorecard and phase completion remain unchanged.
