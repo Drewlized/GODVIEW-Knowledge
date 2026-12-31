@@ -1,0 +1,28 @@
+# Implementation record · 2026-12-31
+
+## Control replay and speech retries
+
+[Application evidence](https://github.com/Drewlized/Godview/blob/c143794ff14de6262d652b202135bd6e1e333668/docs/verification/controls-and-retries.md) records reproduction steps, raw counts and limits. [Earlier Windows checks](https://github.com/Drewlized/Godview/blob/c143794ff14de6262d652b202135bd6e1e333668/docs/verification/stream-and-input-replay.md) now include successful startup retirement, target switches and dispatcher reconnect results.
+
+### Settings on Windows
+
+[Windows 274](https://github.com/Drewlized/Godview/actions/runs/52907459773) at [213653ce01e9ae6661c7509b6ed95c0386113685](https://github.com/Drewlized/Godview/commit/213653ce01e9ae6661c7509b6ed95c0386113685) exposed outdated field access in two test paths and the renamed application executable in the startup comparison. [32f1058a8e4f821bc5601e383f17f36a6aaafead](https://github.com/Drewlized/Godview/commit/32f1058a8e4f821bc5601e383f17f36a6aaafead) reads both real settings properties in isolated profiles, exercises Voice.Loudness through Metered.Read and selects the old executable only for the pinned baseline. [Windows 275](https://github.com/Drewlized/Godview/actions/runs/52933005998) passed candidate and baseline startup, WPF device selection and recovery, persistence and fake audio callbacks. The queued second sample changed from −12000 to −6000 at 50 percent. No hardware was opened by that test.
+
+### Recognition and interruption
+
+[Speech comparison 4](https://github.com/Drewlized/Godview/actions/runs/52893783505) at [98b471236d8c02e4a42d2d4cdff6dda166b5225a](https://github.com/Drewlized/Godview/commit/98b471236d8c02e4a42d2d4cdff6dda166b5225a) completed. The Node scorer and independent Python checks agreed on 168 synthetic control readings across the two live models. The shared final recovered all eight Zipformer and three Nemotron substitutions of “mute” for “unmute”. Isolated “stop” was empty on 12/12 Nemotron clips despite lower babble word error (16.28% versus Zipformer 28.83%). Decode wall seconds per fed second on babble were 0.951 and 0.134 respectively. This does not justify switching the default. Compare the [speech tutorial](tutorials/speech/README.md) and [original model notes](../archive/expanded-2026-12-29/pages/220.md).
+
+[813912464db013d32fa714383111ab9be127c6b5](https://github.com/Drewlized/Godview/commit/813912464db013d32fa714383111ab9be127c6b5) preserves the full correction and gates the unverified retry separately. Popup.FallbackAgrees rejects opposite bare controls even when their spelling is close. [Windows 276](https://github.com/Drewlized/Godview/actions/runs/52933172395) passed 482 offline checks including three held raw pairs and two matching controls.
+
+[b503e9903199f294b98ab57a8e3a0420629e5469](https://github.com/Drewlized/Godview/commit/b503e9903199f294b98ab57a8e3a0420629e5469) keeps input suspended after a multiword stop while the live decoder revises it. [Windows 278](https://github.com/Drewlized/Godview/actions/runs/52933731516) passed 492 offline checks. In [targeting 91](https://github.com/Drewlized/Godview/actions/runs/52933731534/job/163882613245) six stamped final callbacks took 0.642–2.594 ms to drain the synthetic queue. Recognition time and physical cessation were excluded.
+
+### Visual grounding
+
+[fc95b45fcba24af07c9237199ac7b4ac31df383e](https://github.com/Drewlized/Godview/commit/fc95b45fcba24af07c9237199ac7b4ac31df383e) retains verified accessible names on wider controls without classifying an entire row as an icon. [Pointer 16](https://github.com/Drewlized/Godview/actions/runs/52933444526) passed two 330-pixel button tests, each with a text change in the same rectangle, stale refusal, cancellation and recovery. The three same-label replacements were also refused. The [original grounding notes](../archive/expanded-2026-12-29/pages/029.md) motivated comparing just the control region.
+
+[5504bfb248446f21d510d8843f30797ffb8b000d](https://github.com/Drewlized/Godview/commit/5504bfb248446f21d510d8843f30797ffb8b000d) compares channels in locked bitmap rows for 24-bit RGB and 32-bit ARGB. [Pointer 17](https://github.com/Drewlized/Godview/actions/runs/52934021194) passed. 330 × 45 equal crops on Windows, 31 paired samples per format and fixture. Median row comparison 4.6–8.0 µs versus 4154.6–10412.5 µs scalar. This excludes capture, UI Automation and dispatch. [Windows 279](https://github.com/Drewlized/Godview/actions/runs/52934021074) passed all three jobs including 492 offline checks.
+
+
+### Next action
+
+Use the selected microphone and VB-Cable separately to interrupt a queued click as its control changes. Record cue-to-last-input time, audio cessation, activation count, abstention and fresh-command recovery on mixed-DPI displays. Repeat with a benign media request. Collect at least 20 integrated trials per scorecard dimension. No acceptance boxes changed.
